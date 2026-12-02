@@ -26,4 +26,11 @@
 3.6.0.7 = Note: the old project website will be discontinued, please refer to our Github Wiki for up-to-date information: https://github.com/Cairo-Dock/cairo-dock-core/wiki
 3.6.0.8 = Please report any problems you find on our Github issues page: https://github.com/Cairo-Dock/cairo-dock-core/issues
 
-
+3.7.0 = <b>New version: <span color='red'>GLX-Dock 3.7</span>!</b>
+3.7.0.0 = - Support tracking window overlaps with the dock on Wayfire and Cosmic.
+3.7.0.1 = - Support setting keybindings on Wayfire.
+3.7.0.2 = - Improve setting the minimize positions of apps, especially when in subdocks.
+3.7.0.3 = - Option to scale docks' size differently on Wayland and X11.
+3.7.0.4 = - Some adjustments for better integration to your desktop, including MATE, Cinnamon and Xfce.
+3.7.0.5 = - Xgamma plugin: basic Wayland support (requires wlr_gamma_control).
+3.7.0.6 = - Many bugfixes and small improvements!
