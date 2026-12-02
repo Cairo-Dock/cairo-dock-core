@@ -175,6 +175,7 @@ static void _gldi_toplevel_state_cb (void *data, G_GNUC_UNUSED wfthandle *handle
 	gldi_wayland_wm_maximized_changed (wactor, maximized_pending, FALSE);
 	gldi_wayland_wm_minimized_changed (wactor, minimized_pending, FALSE);
 	gldi_wayland_wm_fullscreen_changed (wactor, fullscreen_pending, FALSE);
+	if (activated_pending) gldi_wayland_wm_stack_on_top ((GldiWindowActor*)wactor); // approximation, but useful for the switcher applet
 }
 
 static void _gldi_toplevel_done_cb (void *data, G_GNUC_UNUSED wfthandle *handle)
