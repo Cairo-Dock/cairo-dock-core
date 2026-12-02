@@ -160,18 +160,6 @@ void cairo_dock_load_current_theme (void);
 gboolean cairo_dock_is_loading (void);
 
 
-/** Decrypt a string (uses DES-encryption from libcrypt).
-*@param cEncryptedString the encrypted string.
-*@param cDecryptedString the decrypted string.
-*/
-void cairo_dock_decrypt_string( const gchar *cEncryptedString,  gchar **cDecryptedString );
-
-/** Encrypt a string (uses DES-encryption from libcrypt).
-*@param cDecryptedString the decrypted string.
-*@param cEncryptedString the encrypted string.
-*/
-void cairo_dock_encrypt_string( const gchar *cDecryptedString,  gchar **cEncryptedString );
-
 /** Check whether we can store passwords and other secrets. This function will block the first time it is called. */
 gboolean cairo_dock_can_store_secret (void);
 
