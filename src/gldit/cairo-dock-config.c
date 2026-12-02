@@ -28,22 +28,10 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+#include <libsecret/secret.h>
+
 #include "gldi-config.h"
 #include "cairo-dock-manager.h"
-
-#ifdef HAVE_LIBCRYPT
-#ifdef __FreeBSD__
-#include <unistd.h>  // on BSD, there is no crypt.h
-#else
-#include <crypt.h>
-#endif
-static char DES_crypt_key[64] =
-{
-    1,0,0,1,1,1,0,0, 1,0,1,1,1,0,1,1, 1,1,0,1,0,1,0,1, 1,1,0,0,0,0,0,1,
-    0,0,0,1,0,1,1,0, 1,1,1,0,1,1,1,0, 1,1,1,0,0,1,0,0, 1,0,1,0,1,0,1,1
-}; 
-#endif
-
 #include "cairo-dock-log.h"
 #include "cairo-dock-icon-manager.h"  // cairo_dock_hide_show_launchers_on_other_desktops
 #include "cairo-dock-applications-priv.h"  // cairo_dock_start_applications_manager
@@ -491,128 +479,81 @@ gboolean cairo_dock_is_loading (void)
 }
 
 
+static gboolean s_bHaveSecret = FALSE;
+static gboolean s_bSecretChecked = FALSE;
 
-void cairo_dock_decrypt_string( const gchar *cEncryptedString,  gchar **cDecryptedString )
+gboolean cairo_dock_can_store_secret (void)
 {
-	cd_return_if_fail (cDecryptedString != NULL);
-	if( !cEncryptedString || *cEncryptedString == '\0' )
+	if (! s_bSecretChecked)
 	{
-		*cDecryptedString = g_strdup( "" );
-		return;
-	}
-#ifdef HAVE_LIBCRYPT
-	guchar *input = (guchar *)g_strdup (cEncryptedString);
-	guchar *shifted_input = input;
-	guchar **output = (guchar **)cDecryptedString;
-	
-	guchar *current_output = NULL;
-	
-	*output = g_malloc( (strlen((char *)input)+1)/3+1 );
-	current_output = *output;
-
-  guchar *last_char_in_input = input + strlen((char *)input);
-//  g_print( "Password (before decrypt): %s\n", input );
-
-  for( ; shifted_input < last_char_in_input; shifted_input += 16+8, current_output += 8 )
-  {
-    guint block[8];
-    guchar txt[64];
-    gint i = 0, j = 0;
-    
-    memset( txt, 0, 64 );
-
-    shifted_input[16+8-1] = 0; // cut the string
-
-    sscanf( (char *)shifted_input, "%X-%X-%X-%X-%X-%X-%X-%X",
-    &block[0], &block[1], &block[2], &block[3], &block[4], &block[5], &block[6], &block[7] );
-
-    // process the eight first characters of "input"
-    for( i = 0; i < 8 ; i++ )
-      for ( j = 0; j < 8; j++ )
-        txt[i*8+j] = block[i] >> j & 1;
-    
-    setkey( DES_crypt_key );
-    encrypt( (gchar *)txt, 1 );  // decrypt
-
-    for ( i = 0; i < 8; i++ )
-    {
-      current_output[i] = 0;
-      for ( j = 0; j < 8; j++ )
-      {
-        current_output[i] |= txt[i*8+j] << j;
-      }
-    }
-  }
-
-  *current_output = 0;
-
-//  g_print( "Password (after decrypt): %s\n", *output );
-
-	g_free( input );
-
-#else
-	*cDecryptedString = g_strdup( cEncryptedString );
-#endif
-}
-
-void cairo_dock_encrypt_string( const gchar *cDecryptedString,  gchar **cEncryptedString )
-{
-	cd_return_if_fail (cEncryptedString != NULL);
-	if( !cDecryptedString || *cDecryptedString == '\0' )
-	{
-		*cEncryptedString = g_strdup( "" );
-		return;
+		GError *err = NULL;
+		SecretService *pService = secret_service_get_sync (SECRET_SERVICE_NONE, NULL, &err);
+		if (pService)
+		{
+			s_bHaveSecret = TRUE;
+			g_object_unref (pService);
+		}
+		else
+		{
+			cd_warning ("Cannot connect to a secret service backend, password storage will not be available:\n\t%s", err->message);
+			g_error_free (err);
+		}
 	}
 	
-#ifdef HAVE_LIBCRYPT
-	const guchar *input = (guchar *)cDecryptedString;
-	guchar **output = (guchar **)cEncryptedString;
-	
-	guchar *current_output = NULL;
-	// for each block of 8 characters, we need 24 bytes.
-	guint nbBlocks = strlen((char *)input)/8+1;
-	*output = g_malloc( nbBlocks*24+1 );
-	current_output = *output;
-
-  const guchar *last_char_in_input = input + strlen((char *)input);
-
-//  g_print( "Password (before encrypt): %s\n", input );
-
-  for( ; input < last_char_in_input; input += 8, current_output += 16+8 )
-  {
-    guchar txt[64];
-    guint i = 0, j = 0;
-    guchar current_letter = 0;
-    
-    memset( txt, 0, 64 );
-    
-    // process the eight first characters of "input"
-    for( i = 0; i < strlen((char *)input) && i < 8 ; i++ )
-      for ( j = 0; j < 8; j++ )
-        txt[i*8+j] = input[i] >> j & 1;
-    
-    setkey( DES_crypt_key );
-    encrypt( (char *)txt, 0 );  // encrypt
-
-    for ( i = 0; i < 8; i++ )
-    {
-      current_letter = 0;
-      for ( j = 0; j < 8; j++ )
-      {
-        current_letter |= txt[i*8+j] << j;
-      }
-      snprintf( (char *)current_output + i*3, 4, "%02X-", current_letter );
-    }
-  }
-
-  *(current_output-1) = 0;
-
-//  g_print( "Password (after encrypt): %s\n", *output );
-#else
-	*cEncryptedString = g_strdup( cDecryptedString );
-#endif
+	return s_bHaveSecret;
 }
 
+
+// Note: the SecretSchema struct contains an additional, "reserved" field that GCC complains about...
+#pragma GCC diagnostic push
+#pragma GCC diagnostic ignored "-Wmissing-field-initializers"
+static const SecretSchema *_get_secret_schema (void)
+{
+    static const SecretSchema cd_secret_schema = {
+        "org.cairodock.CairoDock", SECRET_SCHEMA_NONE,
+        {
+            {  "conf_file", SECRET_SCHEMA_ATTRIBUTE_STRING },
+            {  "group",     SECRET_SCHEMA_ATTRIBUTE_STRING },
+            {  "key",       SECRET_SCHEMA_ATTRIBUTE_STRING },
+            {  NULL, 0 },
+        }
+    };
+    return &cd_secret_schema;
+}
+#pragma GCC diagnostic push
+
+gboolean cairo_dock_store_secret (const gchar *cConfFile, const gchar *cSection, const gchar *cKey, const gchar *cSecret, GError **err)
+{
+	gchar *cLabel = g_strdup_printf ("Cairo-Dock configuration password: %s -- %s -- %s", cConfFile, cSection, cKey);
+	gboolean ret = secret_password_store_sync (_get_secret_schema (),
+		NULL, // collection -- use the default
+		cLabel, // label
+		cSecret, // the password to store
+		NULL, // GCancellable
+		err,
+		"conf_file", cConfFile, // attributes in the schema
+		"group", cSection,
+		"key", cKey,
+		NULL);
+	g_free (cLabel);
+	return ret;
+}
+
+gchar *cairo_dock_lookup_secret (const gchar *cConfFile, const gchar *cSection, const gchar *cKey, GError **err)
+{
+	return secret_password_lookup_sync (_get_secret_schema (),
+		NULL, // GCancellable
+		err,
+		"conf_file", cConfFile, // attributes in the schema
+		"group", cSection,
+		"key", cKey,
+		NULL);
+}
+
+void cairo_dock_free_secret_str (gchar *cSecret)
+{
+	secret_password_free (cSecret);
+}
 
 xmlDocPtr cairo_dock_open_xml_file (const gchar *cDataFilePath, const gchar *cRootNodeName, xmlNodePtr *root_node, GError **erreur)
 {
