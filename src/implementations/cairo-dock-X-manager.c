@@ -1481,7 +1481,7 @@ static void _update_polling_screen_edge (void)
 		if (s_iSidPollScreenEdge == 0)
 			s_iSidPollScreenEdge = g_timeout_add (MOUSE_POLLING_DT, (GSourceFunc) _cairo_dock_poll_screen_edge, NULL);
 	}
-	else
+	else if (s_iSidPollScreenEdge)
 	{
 		g_source_remove (s_iSidPollScreenEdge);
 		s_iSidPollScreenEdge = 0;
