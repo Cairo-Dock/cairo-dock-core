@@ -122,7 +122,8 @@ void _dock_size_update_opengl (CairoDock *pDock)
 
 static gboolean _on_expose (G_GNUC_UNUSED GtkWidget *pWidget, cairo_t *pCairoContext, CairoDock *pDock)
 {
-	gboolean bIsLoading = cairo_dock_is_loading ();
+	// note: w == h == 1 means that the WM has not propely configured the dock's window yet, drawing will likely fail anyway
+	gboolean bIsLoading = cairo_dock_is_loading () || (pDock->container.iWidth == 1 && pDock->container.iHeight == 1);
 	
 	if (g_bUseOpenGL && pDock->pRenderer->render_opengl != NULL)  // OpenGL rendering
 	{
