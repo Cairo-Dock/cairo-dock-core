@@ -36,7 +36,7 @@ fi
 for lang in `ls *.po`
 do
 	echo -n "${lang} :"
-	msgmerge ${lang} cairo-dock.pot -o ${lang}
+	msgmerge -N ${lang} cairo-dock.pot -o ${lang}
 	sed -i "/POT-Creation-Date/d" ${lang}
 done;
 
