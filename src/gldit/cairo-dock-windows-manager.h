@@ -22,6 +22,7 @@
 
 #include "cairo-dock-struct.h"
 #include "cairo-dock-manager.h"
+#include "cairo-dock-image-buffer.h"
 G_BEGIN_DECLS
 
 /**
@@ -91,6 +92,7 @@ struct _GldiWindowActor {
 	gboolean bIsTransientFor;  // TRUE if the window is transient (for a parent window).
 	gboolean bIsSticky;
 	GldiWindowDBusProperties *pDBusProps; // DBus properties (if set, can be NULL)
+	CairoDockImageBuffer thumbnail_image;
 	};
 
 
