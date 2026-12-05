@@ -18,12 +18,12 @@ msgstr ""
 "X-Generator: Launchpad (build 17196)\n"
 
 #: ../src/cairo-dock-gui-advanced.c:121 ../src/cairo-dock-widget-plugins.c:164
-#: ../data/messages:269
+#: ../data/messages:277
 msgid "Behaviour"
 msgstr "Gedrag"
 
-#: ../src/cairo-dock-gui-advanced.c:122 ../data/messages:113
-#: ../data/messages:849 ../data/messages:887 ../data/messages:959
+#: ../src/cairo-dock-gui-advanced.c:122 ../data/messages:117
+#: ../data/messages:869 ../data/messages:907 ../data/messages:979
 msgid "Appearance"
 msgstr "Uiterlijk"
 
@@ -45,7 +45,7 @@ msgstr "Accessoires"
 
 #: ../src/cairo-dock-gui-advanced.c:127 ../src/cairo-dock-gui-advanced.c:1526
 #: ../src/cairo-dock-gui-advanced.c:1527 ../src/cairo-dock-widget-plugins.c:154
-#: ../data/messages:119 ../data/messages:373 ../data/messages:891
+#: ../data/messages:123 ../data/messages:381 ../data/messages:911
 msgid "System"
 msgstr "Systeem"
 
@@ -53,8 +53,8 @@ msgstr "Systeem"
 msgid "Fun"
 msgstr "Lol"
 
-#: ../src/cairo-dock-gui-advanced.c:129 ../src/cairo-dock-gui-advanced.c:1803
-#: ../src/gldit/cairo-dock-gui-factory.c:786
+#: ../src/cairo-dock-gui-advanced.c:129 ../src/cairo-dock-gui-advanced.c:1806
+#: ../src/gldit/cairo-dock-gui-factory.c:790
 msgid "All"
 msgstr "Alles"
 
@@ -77,7 +77,7 @@ msgid "Set the position of the main dock."
 msgstr "Stel positie van het hoofd-dock in."
 
 #: ../src/cairo-dock-gui-advanced.c:1492 ../src/cairo-dock-gui-advanced.c:1493
-#: ../Help/data/messages:281 ../data/messages:153
+#: ../Help/data/messages:281 ../data/messages:157
 msgid "Position"
 msgstr "Positie"
 
@@ -92,7 +92,7 @@ msgstr ""
 "Configureer de toegankelijkheid van uw docks en sub-docks !"
 
 #: ../src/cairo-dock-gui-advanced.c:1501 ../src/cairo-dock-gui-advanced.c:1502
-#: ../src/cairo-dock-user-menu.c:2149 ../Help/data/messages:299
+#: ../src/cairo-dock-user-menu.c:2132 ../Help/data/messages:299
 msgid "Visibility"
 msgstr "Zichtbaarheid"
 
@@ -101,7 +101,7 @@ msgid "Display and interact with currently open windows."
 msgstr "Tonen en interactie uitvoeren met de huidig geopende vensters."
 
 #: ../src/cairo-dock-gui-advanced.c:1510 ../src/cairo-dock-gui-advanced.c:1511
-#: ../Help/data/messages:41 ../data/messages:65
+#: ../Help/data/messages:41 ../data/messages:69
 msgid "Taskbar"
 msgstr "Taakbalk"
 
@@ -109,7 +109,7 @@ msgstr "Taakbalk"
 msgid "Define all the keyboard shortcuts currently available."
 msgstr "Alle momenteel beschikbare toetsenbordsneltoetsen bepalen"
 
-#: ../src/cairo-dock-gui-advanced.c:1519 ../data/messages:149
+#: ../src/cairo-dock-gui-advanced.c:1519 ../data/messages:153
 msgid "Shortkeys"
 msgstr "Sneltoetsen"
 
@@ -117,54 +117,54 @@ msgstr "Sneltoetsen"
 msgid "All of the parameters you will never want to tweak."
 msgstr "Alle opties die u nooit wilt wijzigen."
 
-#: ../src/cairo-dock-gui-advanced.c:1537
+#: ../src/cairo-dock-gui-advanced.c:1540
 msgid "Configure the global style."
 msgstr "Algemene stijl configureren."
 
-#: ../src/cairo-dock-gui-advanced.c:1538 ../src/cairo-dock-gui-advanced.c:1539
-#: ../data/messages:115 ../data/messages:117 ../data/messages:465
-#: ../data/messages:555 ../data/messages:703 ../data/messages:745
-#: ../data/messages:817 ../data/messages:851 ../data/messages:885
-#: ../data/messages:889
+#: ../src/cairo-dock-gui-advanced.c:1541 ../src/cairo-dock-gui-advanced.c:1542
+#: ../data/messages:119 ../data/messages:121 ../data/messages:481
+#: ../data/messages:575 ../data/messages:723 ../data/messages:765
+#: ../data/messages:837 ../data/messages:871 ../data/messages:905
+#: ../data/messages:909
 msgid "Style"
 msgstr "Stijl"
 
-#: ../src/cairo-dock-gui-advanced.c:1546
+#: ../src/cairo-dock-gui-advanced.c:1549
 msgid "Configure docks appearance."
 msgstr "Dock-weergave configureren."
 
-#: ../src/cairo-dock-gui-advanced.c:1547 ../Help/data/messages:75
+#: ../src/cairo-dock-gui-advanced.c:1550 ../Help/data/messages:75
 msgid "Docks"
 msgstr "Docks"
 
-#: ../src/cairo-dock-gui-advanced.c:1548 ../data/messages:463
-#: ../data/messages:985
+#: ../src/cairo-dock-gui-advanced.c:1551 ../data/messages:479
+#: ../data/messages:1005
 msgid "Background"
 msgstr "Achtergrond"
 
-#: ../src/cairo-dock-gui-advanced.c:1549 ../data/messages:141
-#: ../data/messages:531 ../data/messages:979
+#: ../src/cairo-dock-gui-advanced.c:1552 ../data/messages:145
+#: ../data/messages:551 ../data/messages:999
 msgid "Views"
 msgstr "Weergave"
 
-#: ../src/cairo-dock-gui-advanced.c:1557
+#: ../src/cairo-dock-gui-advanced.c:1560
 msgid "Configure text bubble appearance."
 msgstr "Configureer het uiterlijk van de dialoogballonnen."
 
-#: ../src/cairo-dock-gui-advanced.c:1558 ../src/cairo-dock-gui-advanced.c:1559
+#: ../src/cairo-dock-gui-advanced.c:1561 ../src/cairo-dock-gui-advanced.c:1562
 msgid "Dialog boxes and Menus"
 msgstr "Dialoogvensters en menu´s"
 
-#: ../src/cairo-dock-gui-advanced.c:1566
+#: ../src/cairo-dock-gui-advanced.c:1569
 msgid "Applets can be displayed on your desktop as widgets."
 msgstr "De applets kunnen op uw bureablad geplaatst worden als widgets."
 
-#: ../src/cairo-dock-gui-advanced.c:1567 ../src/cairo-dock-gui-advanced.c:1568
-#: ../Help/data/messages:85 ../data/messages:593
+#: ../src/cairo-dock-gui-advanced.c:1570 ../src/cairo-dock-gui-advanced.c:1571
+#: ../Help/data/messages:85 ../data/messages:613
 msgid "Desklets"
 msgstr "Desklets"
 
-#: ../src/cairo-dock-gui-advanced.c:1575
+#: ../src/cairo-dock-gui-advanced.c:1578
 msgid ""
 "All about icons:\n"
 " size, reflection, icon theme,..."
@@ -172,101 +172,101 @@ msgstr ""
 "Alles over pictogrammen:\n"
 "grootte, reflectie, pictogramthema, ..."
 
-#: ../src/cairo-dock-gui-advanced.c:1576 ../src/cairo-dock-gui-advanced.c:1577
-#: ../Help/data/messages:11 ../data/messages:125 ../data/messages:649
-#: ../data/messages:961
+#: ../src/cairo-dock-gui-advanced.c:1579 ../src/cairo-dock-gui-advanced.c:1580
+#: ../Help/data/messages:11 ../data/messages:129 ../data/messages:669
+#: ../data/messages:981
 msgid "Icons"
 msgstr "Pictogrammen"
 
-#: ../src/cairo-dock-gui-advanced.c:1578 ../data/messages:741
+#: ../src/cairo-dock-gui-advanced.c:1581 ../data/messages:761
 msgid "Indicators"
 msgstr "Indicatoren"
 
-#: ../src/cairo-dock-gui-advanced.c:1586
+#: ../src/cairo-dock-gui-advanced.c:1589
 msgid "Define icon caption and quick-info style."
 msgstr "Bepaal de stijl van de pictogramlabels en snelinfo."
 
-#: ../src/cairo-dock-gui-advanced.c:1587 ../src/cairo-dock-gui-advanced.c:1588
+#: ../src/cairo-dock-gui-advanced.c:1590 ../src/cairo-dock-gui-advanced.c:1591
 msgid "Captions"
 msgstr "Captions"
 
-#: ../src/cairo-dock-gui-advanced.c:1595
+#: ../src/cairo-dock-gui-advanced.c:1598
 msgid "Try new themes and save your theme."
 msgstr "Probeer nieuwe thema's en sla uw thema op."
 
-#: ../src/cairo-dock-gui-advanced.c:1596 ../src/cairo-dock-gui-simple.c:115
+#: ../src/cairo-dock-gui-advanced.c:1599 ../src/cairo-dock-gui-simple.c:115
 #: ../src/cairo-dock-gui-simple.c:117
 msgid "Themes"
 msgstr "Thema´s"
 
-#: ../src/cairo-dock-gui-advanced.c:1602
+#: ../src/cairo-dock-gui-advanced.c:1605
 msgid "Current items in your dock(s)."
 msgstr "Huidige items in uw dock(s)."
 
-#: ../src/cairo-dock-gui-advanced.c:1603 ../src/cairo-dock-gui-simple.c:91
+#: ../src/cairo-dock-gui-advanced.c:1606 ../src/cairo-dock-gui-simple.c:91
 #: ../src/cairo-dock-gui-simple.c:93
 msgid "Current items"
 msgstr "Huidige items"
 
-#: ../src/cairo-dock-gui-advanced.c:1726
+#: ../src/cairo-dock-gui-advanced.c:1729
 msgid "Filter"
 msgstr "Filter"
 
-#: ../src/cairo-dock-gui-advanced.c:1765
+#: ../src/cairo-dock-gui-advanced.c:1768
 msgid "All words"
 msgstr "Alle woorden"
 
-#: ../src/cairo-dock-gui-advanced.c:1766
+#: ../src/cairo-dock-gui-advanced.c:1769
 msgid "Highlighted words"
 msgstr "Accentueer woorden"
 
-#: ../src/cairo-dock-gui-advanced.c:1767
+#: ../src/cairo-dock-gui-advanced.c:1770
 msgid "Hide others"
 msgstr "Verberg andere"
 
-#: ../src/cairo-dock-gui-advanced.c:1768
+#: ../src/cairo-dock-gui-advanced.c:1771
 msgid "Search in description"
 msgstr "Zoek in omschrijving"
 
-#: ../src/cairo-dock-gui-advanced.c:1772
+#: ../src/cairo-dock-gui-advanced.c:1775
 msgid "Hide disabled"
 msgstr "Uitgeschakelde verbergen"
 
-#: ../src/cairo-dock-gui-advanced.c:1781
+#: ../src/cairo-dock-gui-advanced.c:1784
 msgid "Categories"
 msgstr "Categorieën"
 
-#: ../src/cairo-dock-gui-advanced.c:1878
+#: ../src/cairo-dock-gui-advanced.c:1881
 msgid "Enable this module"
 msgstr "Activeer deze module"
 
-#: ../src/cairo-dock-gui-advanced.c:1905 ../src/cairo-dock-gui-simple.c:204
-#: ../src/cairo-dock-user-menu.c:197 ../src/cairo-dock-user-menu.c:1990
-#: ../src/cairo-dock-user-menu.c:1992 ../data/messages:345
+#: ../src/cairo-dock-gui-advanced.c:1908 ../src/cairo-dock-gui-simple.c:204
+#: ../src/cairo-dock-user-menu.c:197 ../src/cairo-dock-user-menu.c:1973
+#: ../src/cairo-dock-user-menu.c:1975 ../data/messages:353
 msgid "Close"
 msgstr "Afsluiten"
 
-#: ../src/cairo-dock-gui-advanced.c:1913
+#: ../src/cairo-dock-gui-advanced.c:1916
 msgid "Back"
 msgstr "Terug"
 
-#: ../src/cairo-dock-gui-advanced.c:1921 ../src/cairo-dock-gui-simple.c:212
+#: ../src/cairo-dock-gui-advanced.c:1924 ../src/cairo-dock-gui-simple.c:212
 msgid "Apply"
 msgstr "Toepassen"
 
-#: ../src/cairo-dock-gui-advanced.c:1937
+#: ../src/cairo-dock-gui-advanced.c:1940
 msgid "More applets"
 msgstr "Meer applets"
 
-#: ../src/cairo-dock-gui-advanced.c:1938
+#: ../src/cairo-dock-gui-advanced.c:1941
 msgid "Get more applets online !"
 msgstr "Meer applets online verkrijgen !"
 
-#: ../src/cairo-dock-gui-advanced.c:2030 ../src/cairo-dock-gui-simple.c:355
+#: ../src/cairo-dock-gui-advanced.c:2033 ../src/cairo-dock-gui-simple.c:355
 msgid "Cairo-Dock configuration"
 msgstr "Configureren van Cairo-Dock"
 
-#: ../src/cairo-dock-gui-advanced.c:2609
+#: ../src/cairo-dock-gui-advanced.c:2612
 msgid "Simple Mode"
 msgstr "Eenvoudige modus"
 
@@ -325,7 +325,7 @@ msgstr "Website ontwikkelaar"
 msgid "Find the latest version of Cairo-Dock here !"
 msgstr "Vind hier de nieuwste versie van Cairo-Dock !"
 
-#: ../src/cairo-dock-user-menu.c:232 ../src/cairo-dock-user-menu.c:1140
+#: ../src/cairo-dock-user-menu.c:232 ../src/cairo-dock-user-menu.c:1123
 #: ../src/cairo-dock-widget-plugins.c:280
 msgid "Get more applets!"
 msgstr "Meer applets verkrijgen!"
@@ -429,15 +429,15 @@ msgstr "Bedankt"
 msgid "Technical info"
 msgstr ""
 
-#: ../src/cairo-dock-user-menu.c:445
+#: ../src/cairo-dock-user-menu.c:424
 msgid "Quit Cairo-Dock?"
 msgstr "Cairo-Dock afsluiten ?"
 
-#: ../src/cairo-dock-user-menu.c:475 ../src/cairo-dock-user-menu.c:619
+#: ../src/cairo-dock-user-menu.c:454 ../src/cairo-dock-user-menu.c:598
 msgid "Separator"
 msgstr "Scheiding"
 
-#: ../src/cairo-dock-user-menu.c:581
+#: ../src/cairo-dock-user-menu.c:560
 msgid ""
 "The new dock has been created.\n"
 "Now move some launchers or applets into it by right-clicking on the icon -> "
@@ -448,33 +448,33 @@ msgstr ""
 "hun pictogram te klikken, en dan -> 'Verplaatsen naar een ander dock' te "
 "selecteren"
 
-#: ../src/cairo-dock-user-menu.c:613
+#: ../src/cairo-dock-user-menu.c:592
 msgid "Add"
 msgstr "Toevoegen"
 
-#: ../src/cairo-dock-user-menu.c:615
+#: ../src/cairo-dock-user-menu.c:594
 msgid "Sub-dock"
 msgstr "Sub-dock"
 
-#: ../src/cairo-dock-user-menu.c:617
+#: ../src/cairo-dock-user-menu.c:596
 msgid "Main dock"
 msgstr "Hoofd-dock"
 
-#: ../src/cairo-dock-user-menu.c:621
+#: ../src/cairo-dock-user-menu.c:600
 msgid "Custom launcher"
 msgstr "Aangepaste starter"
 
-#: ../src/cairo-dock-user-menu.c:622
+#: ../src/cairo-dock-user-menu.c:601
 msgid ""
 "Usually you would drag a launcher from the menu and drop it on the dock."
 msgstr ""
 "Normaal kunt u een starter vanuit het toepassingenmenu naar het dock slepen."
 
-#: ../src/cairo-dock-user-menu.c:625
+#: ../src/cairo-dock-user-menu.c:604
 msgid "Applet"
 msgstr "Applet"
 
-#: ../src/cairo-dock-user-menu.c:642
+#: ../src/cairo-dock-user-menu.c:621
 msgid ""
 "Do you want to re-dispatch the icons contained inside this container into "
 "the dock?\n"
@@ -483,20 +483,20 @@ msgstr ""
 "Wilt u de pictogrammen uit dit sub-dock in uw dock plaatsen ?\n"
 "(anders worden ze verwijderd)"
 
-#: ../src/cairo-dock-user-menu.c:665
+#: ../src/cairo-dock-user-menu.c:644
 msgid "separator"
 msgstr "scheiding"
 
-#: ../src/cairo-dock-user-menu.c:669
+#: ../src/cairo-dock-user-menu.c:648
 #, c-format
 msgid "You're about to remove this icon (%s) from the dock. Are you sure?"
 msgstr "U wilt het pictogram (%s) uit het dock verwijderen. Weet u het zeker ?"
 
-#: ../src/cairo-dock-user-menu.c:685
+#: ../src/cairo-dock-user-menu.c:664
 msgid "Sorry, this icon doesn't have a configuration file."
 msgstr "Sorry, dit pictogram heeft geen configuratiebestand."
 
-#: ../src/cairo-dock-user-menu.c:725
+#: ../src/cairo-dock-user-menu.c:704
 msgid ""
 "The new dock has been created.\n"
 "You can customize it by right-clicking on it -> cairo-dock -> configure this "
@@ -506,15 +506,15 @@ msgstr ""
 "U kunt het aanpassen door er met rechts op te klikken, daarna selecteert u -"
 "> Cairo-Dock -> Configureren."
 
-#: ../src/cairo-dock-user-menu.c:731
+#: ../src/cairo-dock-user-menu.c:710
 msgid "Move to another dock"
 msgstr "Verplaatsen naar een ander dock"
 
-#: ../src/cairo-dock-user-menu.c:733 ../src/gldit/cairo-dock-gui-factory.c:1213
+#: ../src/cairo-dock-user-menu.c:712 ../src/gldit/cairo-dock-gui-factory.c:1218
 msgid "New main dock"
 msgstr "Een nieuw hoofd-dock"
 
-#: ../src/cairo-dock-user-menu.c:801
+#: ../src/cairo-dock-user-menu.c:780
 msgid ""
 "Sorry, couldn't find the corresponding description file.\n"
 "Consider dragging and dropping the launcher from the Applications Menu."
@@ -522,105 +522,105 @@ msgstr ""
 "Sorry, kon het bijbehorende bestand niet vinden.\n"
 "U kunt ook proberen om de starter vanuit het toepassingenmenu te verslepen."
 
-#: ../src/cairo-dock-user-menu.c:850
+#: ../src/cairo-dock-user-menu.c:829
 #, c-format
 msgid "You're about to remove this applet (%s) from the dock. Are you sure?"
 msgstr "U wilt het applet (%s) uit het dock verwijderen. Weet u het zeker ?"
 
-#: ../src/cairo-dock-user-menu.c:923 ../src/gldit/cairo-dock-gui-factory.c:749
+#: ../src/cairo-dock-user-menu.c:906 ../src/gldit/cairo-dock-gui-factory.c:753
 msgid "Pick up an image"
 msgstr "Selecteer een afbeelding"
 
-#: ../src/cairo-dock-user-menu.c:926 ../src/gldit/cairo-dock-gui-factory.c:752
+#: ../src/cairo-dock-user-menu.c:909 ../src/gldit/cairo-dock-gui-factory.c:756
 msgid "Ok"
 msgstr "Ok"
 
-#: ../src/cairo-dock-user-menu.c:928 ../src/cairo-dock-widget-shortkeys.c:131
+#: ../src/cairo-dock-user-menu.c:911 ../src/cairo-dock-widget-shortkeys.c:131
 #: ../src/cairo-dock-widget-themes.c:236
-#: ../src/gldit/cairo-dock-gui-factory.c:754
+#: ../src/gldit/cairo-dock-gui-factory.c:758
 msgid "Cancel"
 msgstr "Annuleren"
 
-#: ../src/cairo-dock-user-menu.c:940 ../src/gldit/cairo-dock-gui-factory.c:793
-#: ../data/messages:469 ../data/messages:475 ../data/messages:749
-#: ../data/messages:991
+#: ../src/cairo-dock-user-menu.c:923 ../src/gldit/cairo-dock-gui-factory.c:797
+#: ../data/messages:485 ../data/messages:491 ../data/messages:769
+#: ../data/messages:1011
 msgid "Image"
 msgstr "Afbeelding"
 
-#: ../src/cairo-dock-user-menu.c:1021 ../src/cairo-dock-user-menu.c:1103
+#: ../src/cairo-dock-user-menu.c:1004 ../src/cairo-dock-user-menu.c:1086
 msgid "This will (un)lock the position of the icons."
 msgstr "Hiermee kunt u de positie van de pictogrammen (ont-)vergrendelen."
 
-#: ../src/cairo-dock-user-menu.c:1054
+#: ../src/cairo-dock-user-menu.c:1037
 msgid "Configure"
 msgstr "Configureren"
 
-#: ../src/cairo-dock-user-menu.c:1056
+#: ../src/cairo-dock-user-menu.c:1039
 msgid "Configure behaviour, appearance, and applets."
 msgstr "Configureer het gedrag, het uiterlijk en de applets."
 
-#: ../src/cairo-dock-user-menu.c:1064
+#: ../src/cairo-dock-user-menu.c:1047
 msgid "Configure this dock"
 msgstr "Dit dock instellen"
 
-#: ../src/cairo-dock-user-menu.c:1066
+#: ../src/cairo-dock-user-menu.c:1049
 msgid "Customize the position, visibility and appearance of this main dock."
 msgstr "De positie, zichtbaarheid en weergave van dit hoofd-dock aanpassen."
 
-#: ../src/cairo-dock-user-menu.c:1069
+#: ../src/cairo-dock-user-menu.c:1052
 msgid "Delete this dock"
 msgstr "Dit dock verwijderen"
 
-#: ../src/cairo-dock-user-menu.c:1080
+#: ../src/cairo-dock-user-menu.c:1063
 msgid "Manage themes"
 msgstr "Thema's beheren"
 
-#: ../src/cairo-dock-user-menu.c:1082
+#: ../src/cairo-dock-user-menu.c:1065
 msgid ""
 "Choose from amongst many themes on the server or save your current theme."
 msgstr "Kies tussen vele thema´s op de server en bewaar uw huidige thema."
 
-#: ../src/cairo-dock-user-menu.c:1096
+#: ../src/cairo-dock-user-menu.c:1079
 msgid "Lock icons position"
 msgstr "Pictogramposities vergrendelen"
 
-#: ../src/cairo-dock-user-menu.c:1110
+#: ../src/cairo-dock-user-menu.c:1093
 msgid "Quick-Hide"
 msgstr "Snel verbergen"
 
-#: ../src/cairo-dock-user-menu.c:1112
+#: ../src/cairo-dock-user-menu.c:1095
 msgid "This will hide the dock until you hover over it with the mouse."
 msgstr "Het dock zal verborgen worden totdat u de muis eroverheen beweegt."
 
-#: ../src/cairo-dock-user-menu.c:1128
+#: ../src/cairo-dock-user-menu.c:1111
 msgid "Launch Cairo-Dock on startup"
 msgstr "Start Cairo-Dock op tijdens het opstarten"
 
-#: ../src/cairo-dock-user-menu.c:1142
+#: ../src/cairo-dock-user-menu.c:1125
 msgid "Third-party applets provide integration with many programs, like Pidgin"
 msgstr ""
 "Applets van derden die integratie bevatten voor vele toepassingen zoals "
 "Pidgin"
 
-#: ../src/cairo-dock-user-menu.c:1148 ../Help/src/applet-init.c:28
+#: ../src/cairo-dock-user-menu.c:1131 ../Help/src/applet-init.c:28
 #: ../Help/src/applet-notifications.c:101
 msgid "Help"
 msgstr "Hulp"
 
-#: ../src/cairo-dock-user-menu.c:1150
+#: ../src/cairo-dock-user-menu.c:1133
 msgid "There are no problems, only solutions (and a lot of useful hints!)"
 msgstr ""
 "Er zijn geen problemen, maar alleen oplossingen (en veel bruikbare hints !)."
 
-#: ../src/cairo-dock-user-menu.c:1156
+#: ../src/cairo-dock-user-menu.c:1139
 msgid "About"
 msgstr "Info"
 
-#: ../src/cairo-dock-user-menu.c:1166
+#: ../src/cairo-dock-user-menu.c:1149
 msgid "Quit"
 msgstr "Afsluiten"
 
-#: ../src/cairo-dock-user-menu.c:1168
+#: ../src/cairo-dock-user-menu.c:1151
 msgid ""
 "You're using a Cairo-Dock Session!\n"
 "It's not advised to quit the dock but you can press Shift to unlock this "
@@ -630,209 +630,209 @@ msgstr ""
 "Het wordt niet aangeraden om het dock te sluiten, maar u kunt op de Shift-"
 "toets drukken om deze menu-invoer te ontgrendelen."
 
-#: ../src/cairo-dock-user-menu.c:1200 ../src/cairo-dock-user-menu.c:1213
+#: ../src/cairo-dock-user-menu.c:1183 ../src/cairo-dock-user-menu.c:1196
 msgid "Launch a new (Shift+clic)"
 msgstr "Een nieuwe openen (Shift+klik)"
 
-#: ../src/cairo-dock-user-menu.c:1205 ../src/cairo-dock-user-menu.c:1287
+#: ../src/cairo-dock-user-menu.c:1188 ../src/cairo-dock-user-menu.c:1270
 msgid "Applet's handbook"
 msgstr "Applet's handleiding"
 
-#: ../src/cairo-dock-user-menu.c:1220 ../src/cairo-dock-user-menu.c:1266
+#: ../src/cairo-dock-user-menu.c:1203 ../src/cairo-dock-user-menu.c:1249
 msgid "Edit"
 msgstr "Bewerken"
 
-#: ../src/cairo-dock-user-menu.c:1222 ../src/cairo-dock-user-menu.c:1273
+#: ../src/cairo-dock-user-menu.c:1205 ../src/cairo-dock-user-menu.c:1256
 msgid "Remove"
 msgstr "Verwijderen"
 
-#: ../src/cairo-dock-user-menu.c:1223
+#: ../src/cairo-dock-user-menu.c:1206
 msgid ""
 "You can remove a launcher by dragging it out of the dock with the mouse ."
 msgstr ""
 "U kunt een starter uit het dock verwijderen, door deze met de muis uit het "
 "dock te slepen."
 
-#: ../src/cairo-dock-user-menu.c:1233
+#: ../src/cairo-dock-user-menu.c:1216
 msgid "Make it a launcher"
 msgstr "Maak hier een starter van"
 
-#: ../src/cairo-dock-user-menu.c:1256
+#: ../src/cairo-dock-user-menu.c:1239
 msgid "Remove custom icon"
 msgstr "Aangepast pictogram verwijderen"
 
-#: ../src/cairo-dock-user-menu.c:1260
+#: ../src/cairo-dock-user-menu.c:1243
 msgid "Set a custom icon"
 msgstr "Aangepast pictogram instellen"
 
-#: ../src/cairo-dock-user-menu.c:1270
+#: ../src/cairo-dock-user-menu.c:1253
 msgid "Detach"
 msgstr "Loskoppelen"
 
-#: ../src/cairo-dock-user-menu.c:1270
+#: ../src/cairo-dock-user-menu.c:1253
 msgid "Return to the dock"
 msgstr "Terugplaatsen in dock"
 
-#: ../src/cairo-dock-user-menu.c:1277
+#: ../src/cairo-dock-user-menu.c:1260
 msgid "Duplicate"
 msgstr "Duplicaat maken"
 
-#: ../src/cairo-dock-user-menu.c:1451
+#: ../src/cairo-dock-user-menu.c:1434
 #, c-format
 msgid "Move all to desktop %d - face %d"
 msgstr "Verplaats alles naar bureaublad %d - weergave %d"
 
-#: ../src/cairo-dock-user-menu.c:1451
+#: ../src/cairo-dock-user-menu.c:1434
 #, c-format
 msgid "Move to desktop %d - face %d"
 msgstr "Verplaats naar bureaublad %d - weergave %d"
 
-#: ../src/cairo-dock-user-menu.c:1453
+#: ../src/cairo-dock-user-menu.c:1436
 #, c-format
 msgid "Move all to desktop %d"
 msgstr "Verplaats alles naar bureaublad %d"
 
-#: ../src/cairo-dock-user-menu.c:1453
+#: ../src/cairo-dock-user-menu.c:1436
 #, c-format
 msgid "Move to desktop %d"
 msgstr "Verplaats naar bureaublad %d"
 
-#: ../src/cairo-dock-user-menu.c:1455
+#: ../src/cairo-dock-user-menu.c:1438
 #, c-format
 msgid "Move all to face %d"
 msgstr "Wissel alles naar weergave %d"
 
-#: ../src/cairo-dock-user-menu.c:1455
+#: ../src/cairo-dock-user-menu.c:1438
 #, c-format
 msgid "Move to face %d"
 msgstr "Wissel naar weergave %d"
 
-#: ../src/cairo-dock-user-menu.c:1984
+#: ../src/cairo-dock-user-menu.c:1967
 msgid "Window"
 msgstr "Venster"
 
-#: ../src/cairo-dock-user-menu.c:1990 ../src/cairo-dock-user-menu.c:2013
-#: ../src/cairo-dock-user-menu.c:2058 ../src/cairo-dock-user-menu.c:2103
-#: ../src/cairo-dock-user-menu.c:2113 ../Help/src/applet-notifications.c:95
+#: ../src/cairo-dock-user-menu.c:1973 ../src/cairo-dock-user-menu.c:1996
+#: ../src/cairo-dock-user-menu.c:2041 ../src/cairo-dock-user-menu.c:2086
+#: ../src/cairo-dock-user-menu.c:2096 ../Help/src/applet-notifications.c:95
 msgid "middle-click"
 msgstr "middelklikken"
 
-#: ../src/cairo-dock-user-menu.c:2005
+#: ../src/cairo-dock-user-menu.c:1988
 msgid "Unmaximise"
 msgstr "Verkleinen"
 
-#: ../src/cairo-dock-user-menu.c:2005
+#: ../src/cairo-dock-user-menu.c:1988
 msgid "Maximise"
 msgstr "Maximaliseren"
 
-#: ../src/cairo-dock-user-menu.c:2013 ../src/cairo-dock-user-menu.c:2015
+#: ../src/cairo-dock-user-menu.c:1996 ../src/cairo-dock-user-menu.c:1998
 msgid "Minimise"
 msgstr "Minimaliseren"
 
-#: ../src/cairo-dock-user-menu.c:2029
+#: ../src/cairo-dock-user-menu.c:2012
 msgid "Show"
 msgstr "Tonen"
 
-#: ../src/cairo-dock-user-menu.c:2042 ../src/cairo-dock-user-menu.c:2128
+#: ../src/cairo-dock-user-menu.c:2025 ../src/cairo-dock-user-menu.c:2111
 msgid "Other actions"
 msgstr "Andere acties"
 
-#: ../src/cairo-dock-user-menu.c:2045
+#: ../src/cairo-dock-user-menu.c:2028
 msgid "Move to this desktop"
 msgstr "Verplaats naar dit bureaublad"
 
-#: ../src/cairo-dock-user-menu.c:2051
+#: ../src/cairo-dock-user-menu.c:2034
 msgid "Not Fullscreen"
 msgstr "Geen volledig scherm"
 
-#: ../src/cairo-dock-user-menu.c:2051
+#: ../src/cairo-dock-user-menu.c:2034
 msgid "Fullscreen"
 msgstr "Volledig scherm"
 
-#: ../src/cairo-dock-user-menu.c:2058 ../src/cairo-dock-user-menu.c:2060
+#: ../src/cairo-dock-user-menu.c:2041 ../src/cairo-dock-user-menu.c:2043
 msgid "Below other windows"
 msgstr "Onder andere vensters"
 
-#: ../src/cairo-dock-user-menu.c:2069
+#: ../src/cairo-dock-user-menu.c:2052
 msgid "Don't keep above"
 msgstr "Niet bovenop houden"
 
-#: ../src/cairo-dock-user-menu.c:2069 ../Help/data/messages:309
+#: ../src/cairo-dock-user-menu.c:2052 ../Help/data/messages:309
 msgid "Keep above"
 msgstr "Bovenop houden"
 
-#: ../src/cairo-dock-user-menu.c:2074
+#: ../src/cairo-dock-user-menu.c:2057
 msgid "Visible only on this desktop"
 msgstr "Alleen zichtbaar op dit bureaublad"
 
-#: ../src/cairo-dock-user-menu.c:2074
+#: ../src/cairo-dock-user-menu.c:2057
 msgid "Visible on all desktops"
 msgstr "Zichtbaar op alle bureaubladen"
 
-#: ../src/cairo-dock-user-menu.c:2084
+#: ../src/cairo-dock-user-menu.c:2067
 msgid "Kill"
 msgstr "Afsluiten"
 
-#: ../src/cairo-dock-user-menu.c:2099
+#: ../src/cairo-dock-user-menu.c:2082
 msgid "Windows"
 msgstr "Vensters"
 
-#: ../src/cairo-dock-user-menu.c:2103 ../src/cairo-dock-user-menu.c:2105
+#: ../src/cairo-dock-user-menu.c:2086 ../src/cairo-dock-user-menu.c:2088
 msgid "Close all"
 msgstr "Alles sluiten"
 
-#: ../src/cairo-dock-user-menu.c:2113 ../src/cairo-dock-user-menu.c:2115
+#: ../src/cairo-dock-user-menu.c:2096 ../src/cairo-dock-user-menu.c:2098
 msgid "Minimise all"
 msgstr "Minimaliseer alles"
 
-#: ../src/cairo-dock-user-menu.c:2123
+#: ../src/cairo-dock-user-menu.c:2106
 msgid "Show all"
 msgstr "Alles tonen"
 
-#: ../src/cairo-dock-user-menu.c:2130
+#: ../src/cairo-dock-user-menu.c:2113
 msgid "Move all to this desktop"
 msgstr "Verplaats alles naar dit bureaublad"
 
-#: ../src/cairo-dock-user-menu.c:2157 ../Help/data/messages:307
+#: ../src/cairo-dock-user-menu.c:2140 ../Help/data/messages:307
 msgid "Normal"
 msgstr "Normaal"
 
-#: ../src/cairo-dock-user-menu.c:2163 ../data/messages:23 ../data/messages:195
-#: ../data/messages:937
+#: ../src/cairo-dock-user-menu.c:2146 ../data/messages:23 ../data/messages:199
+#: ../data/messages:957
 msgid "Always on top"
 msgstr "Altijd bovenop"
 
-#: ../src/cairo-dock-user-menu.c:2170
+#: ../src/cairo-dock-user-menu.c:2153
 msgid "Always below"
 msgstr "Altijd onderop"
 
-#: ../src/cairo-dock-user-menu.c:2187 ../Help/data/messages:315
+#: ../src/cairo-dock-user-menu.c:2170 ../Help/data/messages:315
 msgid "Reserve space"
 msgstr "Ruimte reserveren"
 
-#: ../src/cairo-dock-user-menu.c:2194
+#: ../src/cairo-dock-user-menu.c:2177
 msgid "On all desktops"
 msgstr "Op alle bureaubladen"
 
-#: ../src/cairo-dock-user-menu.c:2200
+#: ../src/cairo-dock-user-menu.c:2183
 msgid "Lock position"
 msgstr "Positie vergrendelen"
 
-#: ../src/cairo-dock-widget-config.c:334
+#: ../src/cairo-dock-widget-config.c:345
 msgid "Animation:"
 msgstr "Animatie:"
 
-#: ../src/cairo-dock-widget-config.c:351
+#: ../src/cairo-dock-widget-config.c:362
 msgid "Effects:"
 msgstr "Effecten:"
 
-#: ../src/cairo-dock-widget-items.c:244
+#: ../src/cairo-dock-widget-items.c:253
 msgid "Main dock's parameters are available in the main configuration window."
 msgstr ""
 "De instellingen van het hoof-dock zijn beschikbaar in het "
 "hoofdconfiguratievenster."
 
-#: ../src/cairo-dock-widget-items.c:711
+#: ../src/cairo-dock-widget-items.c:721
 msgid "Remove this item"
 msgstr "Dit item verwijderen"
 
@@ -879,7 +879,7 @@ msgid "Shortkey"
 msgstr "Sneltoets"
 
 #: ../src/cairo-dock-widget-shortkeys.c:267
-#: ../src/gldit/cairo-dock-gui-factory.c:3030
+#: ../src/gldit/cairo-dock-gui-factory.c:3053
 msgid ""
 "You are running Cairo-Dock in a session where setting global keyboard "
 "shortcuts is not supported; currently, this is the case for most Wayland "
@@ -922,7 +922,7 @@ msgid "Delete this theme"
 msgstr "Dit thema verwijderen"
 
 #: ../src/cairo-dock-widget-themes.c:486
-#: ../src/gldit/cairo-dock-gui-factory.c:2311
+#: ../src/gldit/cairo-dock-gui-factory.c:2317
 #, c-format
 msgid "Listing themes in '%s' ..."
 msgstr "Themalijst maken in '%s' ..."
@@ -943,28 +943,28 @@ msgstr "Soberheid"
 msgid "Save as:"
 msgstr "Opslaan als :"
 
-#: ../src/cairo-dock-widget-themes.c:667
+#: ../src/cairo-dock-widget-themes.c:668
 msgid "Importing theme ..."
 msgstr "Thema importeren…"
 
-#: ../src/cairo-dock-widget-themes.c:675
+#: ../src/cairo-dock-widget-themes.c:676
 msgid "Theme has been saved"
 msgstr "Thema is opgeslagen"
 
-#: ../src/cairo-dock.c:167
+#: ../src/cairo-dock.c:171
 #, c-format
 msgid "Happy new year %d !!!"
 msgstr "Gelukkig nieuwjaar %d !!!"
 
-#: ../src/cairo-dock.c:380
+#: ../src/cairo-dock.c:409
 msgid "Use Cairo backend."
 msgstr "Cairo gebruiken."
 
-#: ../src/cairo-dock.c:383
+#: ../src/cairo-dock.c:412
 msgid "Use OpenGL backend."
 msgstr "OpenGL gebruiken."
 
-#: ../src/cairo-dock.c:386
+#: ../src/cairo-dock.c:415
 msgid ""
 "Use OpenGL backend with indirect rendering. There are very few case where "
 "this option should be used."
@@ -972,24 +972,24 @@ msgstr ""
 "OpenGL gebruiken met indirecte rendering. Er zijn maar heel weinig gevallen "
 "waar deze optie gebruikt zou moeten worden."
 
-#: ../src/cairo-dock.c:389
+#: ../src/cairo-dock.c:418
 msgid "Ask again on startup which backend to use."
 msgstr "Bij opstarten opnieuw vragen welk backend te gebruiken."
 
-#: ../src/cairo-dock.c:392
+#: ../src/cairo-dock.c:421
 msgid "Force the dock to consider this environment - use it with care."
 msgstr ""
 "Het dock forceren om deze omgeving te overwegen - wees voorzichtig met het "
 "gebruik ervan."
 
-#: ../src/cairo-dock.c:395
+#: ../src/cairo-dock.c:424
 msgid ""
 "Force the dock to load from this directory, instead of ~/.config/cairo-dock."
 msgstr ""
 "Het dock forceren om te laden vanuit deze map, in plaats vanuit de map ~/."
 "config/cairo-dock."
 
-#: ../src/cairo-dock.c:398
+#: ../src/cairo-dock.c:427
 msgid ""
 "Address of a server containing additional themes. This will overwrite the "
 "default server address."
@@ -997,7 +997,7 @@ msgstr ""
 "Adres van server die extra thema's bevat. Dit zal het standaard serveradres "
 "overschrijven."
 
-#: ../src/cairo-dock.c:401
+#: ../src/cairo-dock.c:430
 msgid ""
 "Wait for N seconds before starting; this is useful if you notice some "
 "problems when the dock starts with the session."
@@ -1005,7 +1005,7 @@ msgstr ""
 "Wacht N seconden voor het opstarten; dit is bruikbaar als u merkt dat het "
 "dock problemen heeft met de start van de sessie."
 
-#: ../src/cairo-dock.c:404
+#: ../src/cairo-dock.c:433
 msgid ""
 "Allow to edit the config before the dock is started and show the config "
 "panel on start."
@@ -1013,50 +1013,50 @@ msgstr ""
 "Toestaan om de configuratie te bewerken voordat het dock is opgestart en "
 "toon het configuratiepaneel bij het opstarten."
 
-#: ../src/cairo-dock.c:407
+#: ../src/cairo-dock.c:436
 msgid "Exclude a given plug-in from activating (it is still loaded though)."
 msgstr "Een bepaalde plug-in niet activeren (plug-in wordt nog wel geladen)."
 
-#: ../src/cairo-dock.c:410
+#: ../src/cairo-dock.c:439
 msgid "Don't load any plug-ins."
 msgstr "Geen plug-ins laden."
 
-#: ../src/cairo-dock.c:413
+#: ../src/cairo-dock.c:442
 msgid "Work around potential glitches when dialogs or sub-docks appear"
 msgstr ""
 
-#: ../src/cairo-dock.c:416
+#: ../src/cairo-dock.c:445
 msgid ""
 "Log verbosity (debug,message,warning,critical,error); default is warning."
 msgstr ""
 "Uitgebreid loggen (foutopsporing, bericht, waarschuwing, kritieke fout); "
 "standaard is dit waarschuwing."
 
-#: ../src/cairo-dock.c:419
+#: ../src/cairo-dock.c:448
 msgid "Force to display some output messages with colors."
 msgstr "Forceer weergeven sommige uitvoerberichten in kleur."
 
-#: ../src/cairo-dock.c:422
+#: ../src/cairo-dock.c:451
 msgid "Print version and quit."
 msgstr "Versie tonen en afsluiten."
 
-#: ../src/cairo-dock.c:425
+#: ../src/cairo-dock.c:454
 msgid "Lock the dock so that any modification is impossible for users."
 msgstr "Het dock vergrendelen zodat gebruikers geen aanpassingen kunnen doen."
 
-#: ../src/cairo-dock.c:429
+#: ../src/cairo-dock.c:458
 msgid "Keep the dock above other windows."
 msgstr "Het dock altijd boven andere vensters houden."
 
-#: ../src/cairo-dock.c:432
+#: ../src/cairo-dock.c:461
 msgid "Don't make the dock appear on all desktops."
 msgstr "Het dock niet tonen op alle bureaubladen."
 
-#: ../src/cairo-dock.c:435 ../src/cairo-dock.c:501
+#: ../src/cairo-dock.c:464 ../src/cairo-dock.c:538
 msgid "Cairo-Dock makes anything, including coffee !"
 msgstr "Cairo-Dock kan alles maken, zelfs koffie !"
 
-#: ../src/cairo-dock.c:438
+#: ../src/cairo-dock.c:467
 msgid ""
 "Ask the dock to load additional modules contained in this directory (though "
 "it is unsafe for your dock to load unofficial modules)."
@@ -1064,7 +1064,7 @@ msgstr ""
 "Vraag het dock om extra modules uit deze map te laden (hoewel het gevaarlijk "
 "is voor uw dock om onofficiële modules te laden)."
 
-#: ../src/cairo-dock.c:441
+#: ../src/cairo-dock.c:470
 msgid ""
 "For debugging purpose only. The crash manager will not be started to hunt "
 "down the bugs."
@@ -1072,7 +1072,7 @@ msgstr ""
 "Alleen voor foutopsporing. De crash-manager zal niet gestart worden om "
 "fouten op te sporen."
 
-#: ../src/cairo-dock.c:444
+#: ../src/cairo-dock.c:473
 msgid ""
 "For debugging purpose only. Some hidden and still unstable options will be "
 "activated."
@@ -1080,82 +1080,82 @@ msgstr ""
 "Alleen voor foutopsporing. Sommige verborgen en nog onstabiele opties zullen "
 "geactiveerd worden."
 
-#: ../src/cairo-dock.c:447
+#: ../src/cairo-dock.c:476
 msgid "Force using the Wayland backends (disable X11 backends)."
 msgstr ""
 
-#: ../src/cairo-dock.c:450
+#: ../src/cairo-dock.c:479
 msgid "Force using the X11 backend (disable any Wayland functionality)."
 msgstr ""
 
-#: ../src/cairo-dock.c:453
+#: ../src/cairo-dock.c:482
 msgid "Allow multiple instances of Cairo-Dock to run."
 msgstr ""
 
-#: ../src/cairo-dock.c:456
+#: ../src/cairo-dock.c:485
 msgid ""
 "Do not try to own the \"org.cairodock.CairoDock\" DBus name (DBus interface "
 "will be unavailable)."
 msgstr ""
 
-#: ../src/cairo-dock.c:459
+#: ../src/cairo-dock.c:489
 msgid "Use EGL on X11."
 msgstr ""
 
-#: ../src/cairo-dock.c:462
+#: ../src/cairo-dock.c:493
 msgid "For debugging purpose only. Disable gtk-layer-shell support."
 msgstr ""
 
-#: ../src/cairo-dock.c:465
+#: ../src/cairo-dock.c:496
 msgid ""
 "For debugging purpose only. Do not blacklist incompatible plugins on Wayland."
 msgstr ""
 
-#: ../src/cairo-dock.c:468
+#: ../src/cairo-dock.c:499
 msgid ""
 "For debugging purposes. Fail loading the specified plugin module after "
 "opening it. Multiple modules can be specified by repeating this option "
 "multiple times."
 msgstr ""
 
-#: ../src/cairo-dock.c:471
+#: ../src/cairo-dock.c:502
 msgid ""
 "For debugging purposes only. Fail loading all plugin modules (after opening)."
 msgstr ""
 
-#: ../src/cairo-dock.c:474
+#: ../src/cairo-dock.c:505
 msgid ""
 "For debugging purposes only. Do not check version compatibility after "
 "loading a plugin module."
 msgstr ""
 
-#: ../src/cairo-dock.c:477
+#: ../src/cairo-dock.c:508
 msgid "For debugging purposes only. Do not use systemd to launch apps."
 msgstr ""
 
-#: ../src/cairo-dock.c:480
+#: ../src/cairo-dock.c:511
 msgid "For debugging purposes only. Do not use DBus activation to launch apps."
 msgstr ""
 
-#: ../src/cairo-dock.c:483
+#: ../src/cairo-dock.c:514
 msgid ""
 "For debugging purposes only. Rely on GIO to launch apps instead of our own "
 "implementation (implies --disable-systemd)."
 msgstr ""
 
-#: ../src/cairo-dock.c:630
+#: ../src/cairo-dock.c:667
 msgid "Use OpenGL in Cairo-Dock"
 msgstr "OpenGL in Cairo-Dock gebruiken ?"
 
-#: ../src/cairo-dock.c:633 ../src/cairo-dock.c:878
+#: ../src/cairo-dock.c:670 ../src/cairo-dock.c:917
 msgid "Yes"
 msgstr "Ja"
 
-#: ../src/cairo-dock.c:635 ../src/cairo-dock.c:879 ../data/messages:837
+#: ../src/cairo-dock.c:672 ../src/cairo-dock.c:918 ../data/messages:857
 msgid "No"
 msgstr "Nee"
 
-#: ../src/cairo-dock.c:638
+#: ../src/cairo-dock.c:675
 msgid ""
 "OpenGL allows you to use the hardware acceleration, reducing the CPU load to "
 "the minimum.\n"
@@ -1177,11 +1177,11 @@ msgstr ""
 "Toepassingenmenu,\n"
 "  of met de -o optie om OpenGL te forceren en -c om cairo te forceren.)"
 
-#: ../src/cairo-dock.c:645
+#: ../src/cairo-dock.c:682
 msgid "Remember this choice"
 msgstr "Onthoud deze keuze"
 
-#: ../src/cairo-dock.c:808 ../src/cairo-dock.c:1030
+#: ../src/cairo-dock.c:850 ../src/cairo-dock.c:1069
 #, c-format
 msgid ""
 "The module '%s' has been deactivated because it may have caused some "
@@ -1195,19 +1195,19 @@ msgstr ""
 "dan a.u.b. rapporteren op https://github.com/Cairo-Dock/cairo-dock-core/"
 "issues"
 
-#: ../src/cairo-dock.c:819
+#: ../src/cairo-dock.c:861
 msgid "< Maintenance mode >"
 msgstr "< Onderhoudsmodus >"
 
-#: ../src/cairo-dock.c:821
+#: ../src/cairo-dock.c:863
 msgid "Something went wrong with this applet:"
 msgstr "Er is iets fout gegaan met dit applet:"
 
-#: ../src/cairo-dock.c:875
+#: ../src/cairo-dock.c:914
 msgid "You're using our Cairo-Dock session"
 msgstr "U gebruikt nu een Cairo-Dock-sessie"
 
-#: ../src/cairo-dock.c:881
+#: ../src/cairo-dock.c:920
 msgid ""
 "It can be interesting to use an adapted theme for this session.\n"
 "\n"
@@ -1224,7 +1224,7 @@ msgstr ""
 "Opmerking: uw huidige thema zal opgeslagen worden en kan later via de "
 "themabeheerder weer geïmporteerd worden"
 
-#: ../src/cairo-dock.c:926
+#: ../src/cairo-dock.c:965
 msgid ""
 "No plug-in were found.\n"
 "Plug-ins provide most of the functionalities (animations, applets, views, "
@@ -1246,7 +1246,7 @@ msgstr ""
 "Maar als u het dock echt zonder deze plug-ins wilt gebruiken, kunt u het "
 "dock starten met de optie '-f' om dit bericht niet langer te krijgen.\n"
 
-#: ../src/cairo-dock.c:938
+#: ../src/cairo-dock.c:977
 msgid ""
 "Cairo-Dock is running in a Wayland session, but the compositor does not seem "
 "to support the wlr-layer-shell protocol. This is required for properly "
@@ -1261,7 +1261,7 @@ msgid ""
 "command line option)"
 msgstr ""
 
-#: ../src/cairo-dock.c:938
+#: ../src/cairo-dock.c:977
 msgid ""
 "Cairo-Dock is running in a Wayland session, but it was not compiled with gtk-"
 "layer-shell support. This is required for properly positioning the dock on "
@@ -1275,7 +1275,7 @@ msgid ""
 "command line option)"
 msgstr ""
 
-#: ../src/cairo-dock.c:946
+#: ../src/cairo-dock.c:985
 msgid ""
 "You are running Cairo-Dock in a Wayland session. Please note the support for "
 "Wayland is still experimental: not all features and plugins work yet.\n"
@@ -1284,7 +1284,7 @@ msgid ""
 "you!"
 msgstr ""
 
-#: ../src/cairo-dock.c:1028
+#: ../src/cairo-dock.c:1067
 #, c-format
 msgid ""
 "The module '%s' may have encountered a problem.\n"
@@ -1317,9 +1317,9 @@ msgstr ""
 " U kunt dit wijzigen door de configuratie van deze module te openen; wilt u "
 "dat nu doen ?"
 
-#: ../src/gldit/cairo-dock-desklet-manager.c:812 ../data/messages:467
-#: ../data/messages:557 ../data/messages:705 ../data/messages:747
-#: ../data/messages:819 ../data/messages:853
+#: ../src/gldit/cairo-dock-desklet-manager.c:812 ../data/messages:483
+#: ../data/messages:577 ../data/messages:725 ../data/messages:767
+#: ../data/messages:839 ../data/messages:873
 msgid "Automatic"
 msgstr "Automatisch"
 
@@ -1327,28 +1327,65 @@ msgstr "Automatisch"
 msgid "_custom decoration_"
 msgstr "_Aangepaste decoraties_"
 
-#: ../src/gldit/cairo-dock-dock-factory.c:1469
+#: ../src/gldit/cairo-dock-dock-factory.c:1471
 msgid "Sorry but the dock is locked"
 msgstr "Sorry, maar het dock is vergrendeld"
 
-#: ../src/gldit/cairo-dock-dock-manager.c:227
+#: ../src/gldit/cairo-dock-dock-manager.c:232
 msgid "Bottom dock"
 msgstr "Onderste dock"
 
-#: ../src/gldit/cairo-dock-dock-manager.c:229
+#: ../src/gldit/cairo-dock-dock-manager.c:234
 msgid "Top dock"
 msgstr "Bovenste dock"
 
-#: ../src/gldit/cairo-dock-dock-manager.c:234
+#: ../src/gldit/cairo-dock-dock-manager.c:239
 msgid "Right dock"
 msgstr "Rechter-dock"
 
-#: ../src/gldit/cairo-dock-dock-manager.c:236
+#: ../src/gldit/cairo-dock-dock-manager.c:241
 msgid "Left dock"
 msgstr "Linker-dock"
 
-#: ../src/gldit/cairo-dock-dock-manager.c:1580
-#: ../src/gldit/cairo-dock-dock-manager.c:1678
+#: ../src/gldit/cairo-dock-dock-manager.c:1825
+#: ../src/gldit/cairo-dock-gui-factory.c:1080 ../data/messages:13
+#: ../data/messages:169 ../data/messages:175 ../data/messages:943
+msgid "left"
+msgstr "Links"
+
+#: ../src/gldit/cairo-dock-dock-manager.c:1827
+#: ../src/gldit/cairo-dock-gui-factory.c:1082 ../data/messages:11
+#: ../data/messages:167 ../data/messages:177 ../data/messages:941
+msgid "right"
+msgstr "Rechts"
+
+#: ../src/gldit/cairo-dock-dock-manager.c:1829
+#: ../src/gldit/cairo-dock-dock-manager.c:1839
+#: ../src/gldit/cairo-dock-gui-factory.c:1084
+#: ../src/gldit/cairo-dock-gui-factory.c:1094
+msgid "middle"
+msgstr "midden"
+
+#: ../src/gldit/cairo-dock-dock-manager.c:1835
+#: ../src/gldit/cairo-dock-gui-factory.c:1090 ../data/messages:9
+#: ../data/messages:165 ../data/messages:939
+msgid "top"
+msgstr "Boven"
+
+#: ../src/gldit/cairo-dock-dock-manager.c:1837
+#: ../src/gldit/cairo-dock-gui-factory.c:1092 ../data/messages:7
+#: ../data/messages:163 ../data/messages:937
+msgid "bottom"
+msgstr "Onder"
+
+#: ../src/gldit/cairo-dock-dock-manager.c:1843
+#: ../src/gldit/cairo-dock-gui-factory.c:1097
+#: ../src/gldit/cairo-dock-gui-factory.c:1103
+msgid "Screen"
+msgstr "Scherm"
+
+#: ../src/gldit/cairo-dock-dock-manager.c:1994
+#: ../src/gldit/cairo-dock-dock-manager.c:2119
 msgid "Pop up the main dock"
 msgstr "Hoofd-dock tonen"
 
@@ -1385,49 +1422,19 @@ msgstr "Nieuw"
 msgid "Updated"
 msgstr "Bijgewerkt"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:749
+#: ../src/gldit/cairo-dock-gui-factory.c:753
 msgid "Pick up a file"
 msgstr "Selecteer een bestand"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:749
+#: ../src/gldit/cairo-dock-gui-factory.c:753
 msgid "Pick up a directory"
 msgstr "Selecteer een map"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:1037
+#: ../src/gldit/cairo-dock-gui-factory.c:1042
 msgid "_Custom Icons_"
 msgstr "_Aangepaste pictogrammen_"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:1075 ../data/messages:13
-#: ../data/messages:165 ../data/messages:171 ../data/messages:923
-msgid "left"
-msgstr "Links"
-
-#: ../src/gldit/cairo-dock-gui-factory.c:1077 ../data/messages:11
-#: ../data/messages:163 ../data/messages:173 ../data/messages:921
-msgid "right"
-msgstr "Rechts"
-
-#: ../src/gldit/cairo-dock-gui-factory.c:1079
-#: ../src/gldit/cairo-dock-gui-factory.c:1089
-msgid "middle"
-msgstr "midden"
-
-#: ../src/gldit/cairo-dock-gui-factory.c:1085 ../data/messages:9
-#: ../data/messages:161 ../data/messages:919
-msgid "top"
-msgstr "Boven"
-
-#: ../src/gldit/cairo-dock-gui-factory.c:1087 ../data/messages:7
-#: ../data/messages:159 ../data/messages:917
-msgid "bottom"
-msgstr "Onder"
-
-#: ../src/gldit/cairo-dock-gui-factory.c:1092
-#: ../src/gldit/cairo-dock-gui-factory.c:1098
-msgid "Screen"
-msgstr "Scherm"
-
-#: ../src/gldit/cairo-dock-gui-factory.c:1386
+#: ../src/gldit/cairo-dock-gui-factory.c:1391
 #, c-format
 msgid ""
 "The '%s' module was not found.\n"
@@ -1438,7 +1445,7 @@ msgstr ""
 "Installeer dezelfde versie als de versie van het dock om gebruik te kunnen "
 "maken van deze mogelijkheden."
 
-#: ../src/gldit/cairo-dock-gui-factory.c:1395
+#: ../src/gldit/cairo-dock-gui-factory.c:1400
 #, c-format
 msgid ""
 "The '%s' plug-in is not active.\n"
@@ -1447,21 +1454,34 @@ msgstr ""
 "De plug-in '%s' is niet actief.\n"
 "Nu activeren?"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:2172
+#: ../src/gldit/cairo-dock-gui-factory.c:2178
 msgid ""
 "You are running Cairo-Dock in a Wayland session.\n"
 "Setting a horizontal offset is not supported on Wayland yet."
 msgstr ""
 
-#: ../src/gldit/cairo-dock-gui-factory.c:2944
+#: ../src/gldit/cairo-dock-gui-factory.c:2950
 msgid "link"
 msgstr "Link"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:3006
+#: ../src/gldit/cairo-dock-gui-factory.c:2984
+msgid ""
+"This configuration panel cannot store or retrieve passwords. This is likely "
+"a bug in Cairo-Dock; please report it at https://github.com/Cairo-Dock/cairo-"
+"dock-core/issues."
+msgstr ""
+
+#: ../src/gldit/cairo-dock-gui-factory.c:2990
+msgid ""
+"Cannot connect to the secret store of your desktop session, password storage "
+"is not available."
+msgstr ""
+
+#: ../src/gldit/cairo-dock-gui-factory.c:3029
 msgid "Grab"
 msgstr "Selecteer"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:3143
+#: ../src/gldit/cairo-dock-gui-factory.c:3166
 msgid ""
 "Cairo-Dock has been built with the icon zoom effect disabled. See here for "
 "more info: "
@@ -1475,68 +1495,68 @@ msgstr "Voer een opdracht in"
 msgid "New launcher"
 msgstr "Nieuwe starter"
 
-#: ../src/gldit/cairo-dock-module-instance-manager.c:350
+#: ../src/gldit/cairo-dock-module-instance-manager.c:354
 msgid "by"
 msgstr "door"
 
-#: ../src/gldit/cairo-dock-module-manager.c:231
+#: ../src/gldit/cairo-dock-module-manager.c:233
 msgid ""
 "You are running Cairo-dock in a Wayland session, but this plug-in does not "
 "support Wayland."
 msgstr ""
 
-#: ../src/gldit/cairo-dock-module-manager.c:238
+#: ../src/gldit/cairo-dock-module-manager.c:240
 msgid ""
 "You are running Cairo-dock in an X11 session, but this plug-in does not "
 "support X11."
 msgstr ""
 
-#: ../src/gldit/cairo-dock-module-manager.c:245
+#: ../src/gldit/cairo-dock-module-manager.c:247
 msgid "This plug-in requires OpenGL, but it is not enabled."
 msgstr ""
 
-#: ../src/gldit/cairo-dock-module-manager.c:382
+#: ../src/gldit/cairo-dock-module-manager.c:390
 msgid ""
 "Could not create a configuration directory for this module.\n"
 "Please check that Cairo-Dock's configuration directory exists and is "
 "writable."
 msgstr ""
 
-#: ../src/gldit/cairo-dock-module-manager.c:399
-#: ../src/gldit/cairo-dock-module-manager.c:448
+#: ../src/gldit/cairo-dock-module-manager.c:407
+#: ../src/gldit/cairo-dock-module-manager.c:456
 msgid "Cannot open module configuration directory:"
 msgstr ""
 
-#: ../src/gldit/cairo-dock-module-manager.c:400
-#: ../src/gldit/cairo-dock-module-manager.c:449
+#: ../src/gldit/cairo-dock-module-manager.c:408
+#: ../src/gldit/cairo-dock-module-manager.c:457
 msgid "Please check that it exists and is writable."
 msgstr ""
 
-#: ../src/gldit/cairo-dock-struct.h:526 ../data/messages:1077
-#: ../data/messages:1085
+#: ../src/gldit/cairo-dock-struct.h:532 ../data/messages:1097
+#: ../data/messages:1105
 msgid "Default"
 msgstr "Standaard"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:196
+#: ../src/gldit/cairo-dock-themes-manager.c:202
 #, c-format
 msgid "Are you sure you want to overwrite theme %s?"
 msgstr "Weet u zeker dat u het thema %s wilt overschrijven ?"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:273
+#: ../src/gldit/cairo-dock-themes-manager.c:264
 msgid "Last modification on:"
 msgstr "Laatste verandering op:"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:347
+#: ../src/gldit/cairo-dock-themes-manager.c:337
 msgid "Your theme should now be available in this directory:"
 msgstr "Uw thema zal nu beschikbaar zijn in deze map:"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:352
+#: ../src/gldit/cairo-dock-themes-manager.c:342
 msgid "Error when launching 'cairo-dock-package-theme' script"
 msgstr ""
 "Er is een fout opgetreden tijdens het uitvoeren van het 'cairo-dock-package-"
 "theme' script"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:373
+#: ../src/gldit/cairo-dock-themes-manager.c:363
 #, c-format
 msgid ""
 "Could not access remote file %s. Maybe the server is down.\n"
@@ -1548,42 +1568,42 @@ msgstr ""
 "Probeer het later opnieuw of neem contact met ons op, op https://github.com/"
 "Cairo-Dock/cairo-dock-core/issues"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:387
+#: ../src/gldit/cairo-dock-themes-manager.c:377
 #, c-format
 msgid "Are you sure you want to delete theme %s?"
 msgstr "Weet u zeker dat u het thema %s wilt verwijderen ?"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:389
+#: ../src/gldit/cairo-dock-themes-manager.c:379
 msgid "Are you sure you want to delete these themes?"
 msgstr "Weet u zeker dat u deze thema´s wilt verwijderen ?"
 
-#: ../src/implementations/cairo-dock-gio-vfs.c:345
-#: ../src/implementations/cairo-dock-gio-vfs.c:530
+#: ../src/implementations/cairo-dock-gio-vfs.c:341
+#: ../src/implementations/cairo-dock-gio-vfs.c:528
 msgid "File System"
 msgstr ""
 
-#: ../src/implementations/cairo-dock-hiding-effect.c:593 ../data/messages:41
-#: ../data/messages:213
+#: ../src/implementations/cairo-dock-hiding-effect.c:594 ../data/messages:41
+#: ../data/messages:217
 msgid "Move down"
 msgstr "Omlaag"
 
-#: ../src/implementations/cairo-dock-hiding-effect.c:601 ../data/messages:43
-#: ../data/messages:103 ../data/messages:215
+#: ../src/implementations/cairo-dock-hiding-effect.c:602 ../data/messages:43
+#: ../data/messages:107 ../data/messages:219
 msgid "Fade out"
 msgstr "Vervagen"
 
-#: ../src/implementations/cairo-dock-hiding-effect.c:609 ../data/messages:45
-#: ../data/messages:217
+#: ../src/implementations/cairo-dock-hiding-effect.c:610 ../data/messages:45
+#: ../data/messages:221
 msgid "Semi transparent"
 msgstr "Half-doorzichtig"
 
-#: ../src/implementations/cairo-dock-hiding-effect.c:618 ../data/messages:47
-#: ../data/messages:219
+#: ../src/implementations/cairo-dock-hiding-effect.c:619 ../data/messages:47
+#: ../data/messages:223
 msgid "Zoom out"
 msgstr "Verkleinen"
 
-#: ../src/implementations/cairo-dock-hiding-effect.c:626 ../data/messages:49
-#: ../data/messages:221
+#: ../src/implementations/cairo-dock-hiding-effect.c:627 ../data/messages:49
+#: ../data/messages:225
 msgid "Folding"
 msgstr "Opvouwen"
 
@@ -2673,8 +2693,8 @@ msgstr ""
 msgid "https://launchpad.net/~cairo-dock-team/+archive/ubuntu/weekly"
 msgstr ""
 
-#: ../Help/data/messages:263 ../Help/data/messages:265 ../data/messages:1039
-#: ../data/messages:1071 ../data/messages:1111
+#: ../Help/data/messages:263 ../Help/data/messages:265 ../data/messages:1059
+#: ../data/messages:1091 ../data/messages:1131
 msgid "Icon"
 msgstr "Pictogram"
 
@@ -2767,8 +2787,8 @@ msgstr ""
 "voor CompizFusion's \"widget layer\", stel gedrag in Compiz in op: "
 "(class=Cairo-dock & type=Utility)"
 
-#: ../Help/data/messages:305 ../data/messages:21 ../data/messages:59
-#: ../data/messages:193 ../data/messages:253 ../data/messages:935
+#: ../Help/data/messages:305 ../data/messages:21 ../data/messages:63
+#: ../data/messages:197 ../data/messages:261 ../data/messages:955
 msgid "Visibility:"
 msgstr "Zichtbaarheid :"
 
@@ -2784,7 +2804,7 @@ msgstr "Op Widget Layer laten"
 msgid "Should be visible on all desktops?"
 msgstr "Zichtbaar zijn op alle bureaubladen ?"
 
-#: ../Help/data/messages:319 ../data/messages:595
+#: ../Help/data/messages:319 ../data/messages:615
 msgid "Decorations"
 msgstr "Decoraties"
 
@@ -2865,33 +2885,33 @@ msgstr "Voorgrondafbeelding :"
 msgid "Foreground tansparency:"
 msgstr "Doorzichtigheid voorgrond:"
 
-#: ../data/messages:1 ../data/messages:911
+#: ../data/messages:1 ../data/messages:931
 msgid "Behavior"
 msgstr "Gedrag"
 
-#: ../data/messages:3 ../data/messages:155 ../data/messages:913
+#: ../data/messages:3 ../data/messages:159 ../data/messages:933
 msgid "Position on the screen"
 msgstr "Positie op het scherm"
 
-#: ../data/messages:5 ../data/messages:157 ../data/messages:915
+#: ../data/messages:5 ../data/messages:161 ../data/messages:935
 msgid "Choose which border of the screen the dock will be placed on:"
 msgstr "Kies de kant van het scherm waar u het dock wilt plaatsen :"
 
-#: ../data/messages:15 ../data/messages:175 ../data/messages:929
+#: ../data/messages:15 ../data/messages:179 ../data/messages:949
 msgid "Multi-screens"
 msgstr "Multi-schermen"
 
-#: ../data/messages:17 ../data/messages:189
+#: ../data/messages:17 ../data/messages:193
 msgid "Visibility of the main dock"
 msgstr "Zichtbaarheid van het hoofd-dock"
 
-#: ../data/messages:19 ../data/messages:191 ../data/messages:933
+#: ../data/messages:19 ../data/messages:195
 msgid ""
 "Modes are sorted from the most intrusive to the less intrusive.\n"
 "When the dock is hidden or below a window, place the mouse on the screen's "
 "border to call it back.\n"
-"When the dock pops up on shortcut, it will appear at the position of your "
-"mouse. The rest of the time, it stays invisible, thus acting like a menu."
+"When the dock pops up on shortcut, it will only appear when recalled. The "
+"rest of the time, it stays invisible, thus acting like a menu."
 msgstr ""
 "De modi zijn ingedeeld van het minst verschijnend tot het meest "
 "verschijnend.\n"
@@ -2901,57 +2921,66 @@ msgstr ""
 "uw muis. De rest van de tijd blijft het onzichtbaar, het gedraagt zich dan "
 "dus als een menu."
 
-#: ../data/messages:25 ../data/messages:197 ../data/messages:939
+#: ../data/messages:25 ../data/messages:201 ../data/messages:959
 msgid "Reserve space for the dock"
 msgstr "Ruimte reserveren voor het dock"
 
-#: ../data/messages:27 ../data/messages:199 ../data/messages:941
+#: ../data/messages:27 ../data/messages:203 ../data/messages:961
 msgid "Keep the dock below"
 msgstr "Het dock onderop houden"
 
-#: ../data/messages:29 ../data/messages:201 ../data/messages:943
+#: ../data/messages:29 ../data/messages:205 ../data/messages:963
 msgid "Hide the dock when it overlaps the current window"
 msgstr "Dock verbergen wanneer het het huidige venster overlapt"
 
-#: ../data/messages:31 ../data/messages:203 ../data/messages:945
+#: ../data/messages:31 ../data/messages:207 ../data/messages:965
 msgid "Hide the dock whenever it overlaps any window"
 msgstr "Het dock verbergen wanneer het een venster overlapt"
 
-#: ../data/messages:33 ../data/messages:205 ../data/messages:947
+#: ../data/messages:33 ../data/messages:209 ../data/messages:967
 msgid "Keep the dock hidden"
 msgstr "Het dock verborgen houden"
 
-#: ../data/messages:35 ../data/messages:207
+#: ../data/messages:35 ../data/messages:211
 msgid "Pop-up on shortcut"
 msgstr "Verschijnen d.m.v. sneltoets"
 
-#: ../data/messages:37 ../data/messages:209
+#: ../data/messages:37 ../data/messages:213
 msgid "Effect used to hide the dock:"
 msgstr "Te gebruiken effect voor het verbergen van het dock:"
 
-#: ../data/messages:39 ../data/messages:71 ../data/messages:211
+#: ../data/messages:39 ../data/messages:75 ../data/messages:215
 msgid "None"
 msgstr "Geen"
 
-#: ../data/messages:51 ../data/messages:245
+#: ../data/messages:51 ../data/messages:249
 msgid ""
-"When you press the shortcut, the dock will show itself at the potition of "
-"your mouse. The rest of the time, it stays invisible, thus acting like a "
-"menu."
+"When you press the shortcut, the dock will show itself. The rest of the "
+"time, it stays invisible, thus acting like a menu."
 msgstr ""
 "Wanneer u op de sneltoets drukt, zal het dock verschijnen op de positie van "
 "uw muis. De rest van de tijd blijft het onzichtbaar, het gedraagt zich dan "
 "dus als een menu."
 
-#: ../data/messages:53 ../data/messages:247
+#: ../data/messages:53 ../data/messages:251
 msgid "Keyboard shortcut to pop-up the dock:"
 msgstr "Sneltoets om het dock te laten verschijnen :"
 
-#: ../data/messages:55
+#: ../data/messages:55 ../data/messages:253
+msgid ""
+"When you press the shortcut, the dock will show itself at the potition of "
+"your mouse instead of its usual position. Only available on X11."
+msgstr ""
+
+#: ../data/messages:57 ../data/messages:255
+msgid "Pop-up the dock at the current mouse position:"
+msgstr ""
+
+#: ../data/messages:59
 msgid "Visibility of sub-docks"
 msgstr "Zichtbaarheid van de sub-docks"
 
-#: ../data/messages:57 ../data/messages:251
+#: ../data/messages:61 ../data/messages:259
 msgid ""
 "they will appear either when you click or when you linger over the icon "
 "pointing on it."
@@ -2959,15 +2988,15 @@ msgstr ""
 "ze zullen zichtbaar worden als u op het pictogram klikt, of over het "
 "pictogram rolt dat ernaar verwijst."
 
-#: ../data/messages:61 ../data/messages:255
+#: ../data/messages:65 ../data/messages:263
 msgid "Appear on mouse over"
 msgstr "Verschijnen wanneer uw muis erover gaat"
 
-#: ../data/messages:63 ../data/messages:257
+#: ../data/messages:67 ../data/messages:265
 msgid "Appear on click"
 msgstr "Verschijnen bij aanklikken"
 
-#: ../data/messages:67
+#: ../data/messages:71
 msgid ""
 "None       : Don't show opened windows in the dock.\n"
 "Minimalistic: Mix applications with its launcher, show other windows only if "
@@ -2985,136 +3014,136 @@ msgstr ""
 "Gescheiden : De taakbalk scheiden van de starters en alleen vensters tonen "
 "die zich op het huidige bureaublad bevinden."
 
-#: ../data/messages:69
+#: ../data/messages:73
 msgid "Behaviour of the Taskbar:"
 msgstr "Gedrag van de taakbalk :"
 
-#: ../data/messages:73
+#: ../data/messages:77
 msgid "Minimalistic"
 msgstr "Minimaal"
 
-#: ../data/messages:75
+#: ../data/messages:79
 msgid "Integrated"
 msgstr "Geïntegreerd"
 
-#: ../data/messages:77
+#: ../data/messages:81
 msgid "Separated"
 msgstr "Gescheiden"
 
-#: ../data/messages:79 ../data/messages:283
+#: ../data/messages:83 ../data/messages:291
 msgid "Place new icons"
 msgstr "Nieuwe pictogrammen plaatsen"
 
-#: ../data/messages:81 ../data/messages:285
+#: ../data/messages:85 ../data/messages:293
 msgid "At the beginning of the dock"
 msgstr "Aan het begin van het dock"
 
-#: ../data/messages:83 ../data/messages:287
+#: ../data/messages:87 ../data/messages:295
 msgid "Before the launchers"
 msgstr "Voor de starters"
 
-#: ../data/messages:85 ../data/messages:289
+#: ../data/messages:89 ../data/messages:297
 msgid "After the launchers"
 msgstr "Na de starters"
 
-#: ../data/messages:87 ../data/messages:291
+#: ../data/messages:91 ../data/messages:299
 msgid "At the end of the dock"
 msgstr "Aan het einde van het dock"
 
-#: ../data/messages:89 ../data/messages:293
+#: ../data/messages:93 ../data/messages:301
 msgid "After a given icon"
 msgstr "Na een bepaald pictogram"
 
-#: ../data/messages:91 ../data/messages:295
+#: ../data/messages:95 ../data/messages:303
 msgid "Place new icons after this one"
 msgstr "Nieuwe pictogrammen plaatsen na deze"
 
-#: ../data/messages:93
+#: ../data/messages:97
 msgid "Icons' animations and effects"
 msgstr "Pictogramanimaties en effecten"
 
-#: ../data/messages:95
+#: ../data/messages:99
 msgid "On mouse hover:"
 msgstr "Wanneer u de muis eroverheen beweegt:"
 
-#: ../data/messages:97
+#: ../data/messages:101
 msgid "On click:"
 msgstr "Bij het aanklikken:"
 
-#: ../data/messages:99
+#: ../data/messages:103
 msgid "On appearance/disappearance:"
 msgstr "Bij verschijnen/verdwijnen:"
 
-#: ../data/messages:101
+#: ../data/messages:105
 msgid "Evaporate"
 msgstr "Verdampen"
 
-#: ../data/messages:105
+#: ../data/messages:109
 msgid "Explode"
 msgstr "Explosie"
 
-#: ../data/messages:107
+#: ../data/messages:111
 msgid "Break"
 msgstr "Breken"
 
-#: ../data/messages:109
+#: ../data/messages:113
 msgid "Black Hole"
 msgstr "Zwarte gat"
 
-#: ../data/messages:111
+#: ../data/messages:115
 msgid "Random"
 msgstr "Willekeurig"
 
-#: ../data/messages:121 ../data/messages:559 ../data/messages:707
-#: ../data/messages:821 ../data/messages:855 ../data/messages:893
+#: ../data/messages:125 ../data/messages:579 ../data/messages:727
+#: ../data/messages:841 ../data/messages:875 ../data/messages:913
 msgid "Custom"
 msgstr "Aangepast"
 
-#: ../data/messages:123 ../data/messages:761
+#: ../data/messages:127 ../data/messages:781
 msgid "Colour"
 msgstr "Kleur"
 
-#: ../data/messages:127
+#: ../data/messages:131
 msgid "Choose a theme of icons :"
 msgstr "Selecteer een pictogramthema :"
 
-#: ../data/messages:129 ../data/messages:963
+#: ../data/messages:133 ../data/messages:983
 msgid "Icons size:"
 msgstr "Pictogramgrootte :"
 
-#: ../data/messages:131 ../data/messages:969
+#: ../data/messages:135 ../data/messages:989
 msgid "Very small"
 msgstr "Zeer klein"
 
-#: ../data/messages:133 ../data/messages:971
+#: ../data/messages:137 ../data/messages:991
 msgid "Small"
 msgstr "Klein"
 
-#: ../data/messages:135 ../data/messages:973
+#: ../data/messages:139 ../data/messages:993
 msgid "Medium"
 msgstr "Gemiddeld"
 
-#: ../data/messages:137 ../data/messages:975
+#: ../data/messages:141 ../data/messages:995
 msgid "Big"
 msgstr "Groot"
 
-#: ../data/messages:139 ../data/messages:977
+#: ../data/messages:143 ../data/messages:997
 msgid "Very Big"
 msgstr "Zeer groot"
 
-#: ../data/messages:143 ../data/messages:535
+#: ../data/messages:147 ../data/messages:555
 msgid "Choose the default view for main docks :"
 msgstr "Standaardweergave voor hoofd-docks :"
 
-#: ../data/messages:145 ../data/messages:539
+#: ../data/messages:149 ../data/messages:559
 msgid "You can overwrite this parameter for each sub-dock."
 msgstr "U kunt dit veranderen voor elk sub-dock."
 
-#: ../data/messages:147 ../data/messages:541
+#: ../data/messages:151 ../data/messages:561
 msgid "Choose the default view for sub-docks :"
 msgstr "Standaardweergave voor de sub-docks :"
 
-#: ../data/messages:151
+#: ../data/messages:155
 msgid ""
 "Many applets provide shortkeys for their actions. As soon as an applet is "
 "enabled, its shortkeys become available.\n"
@@ -3126,7 +3155,7 @@ msgstr ""
 "Dubbelklik op een regel en druk op de sneltoets die u wilt gebruiken voor de "
 "corresponderende actie."
 
-#: ../data/messages:167 ../data/messages:925
+#: ../data/messages:171 ../data/messages:945
 msgid ""
 "When set to 0 the dock will position itself relative to the left corner if "
 "horizontal and the top corner if vertical. When set to 1 it will position "
@@ -3138,15 +3167,15 @@ msgstr ""
 "in de bovenhoek indien verticaal. Bij 1 in de rechterhoek indien horizontaal "
 "en in de benedenhoek indien verticaal, bij 0.5 in het midden."
 
-#: ../data/messages:169 ../data/messages:927
+#: ../data/messages:173 ../data/messages:947
 msgid "Relative alignment:"
 msgstr "Relatieve uitlijning :"
 
-#: ../data/messages:177 ../data/messages:949
+#: ../data/messages:181 ../data/messages:969
 msgid "Offset from the screen's edge"
 msgstr "Marge ten opzichte van de beeldschermrand"
 
-#: ../data/messages:179 ../data/messages:951
+#: ../data/messages:183 ../data/messages:971
 msgid ""
 "Gap from the absolute position on the screen's edge, in pixels. You can also "
 "move the dock by holding the ALT or CTRL key and the left mouse button."
@@ -3155,11 +3184,11 @@ msgstr ""
 "ook verslepen met de linkermuisknop terwijl u de ALT- of CTRL-toets "
 "ingedrukt houdt."
 
-#: ../data/messages:181 ../data/messages:953
+#: ../data/messages:185 ../data/messages:973
 msgid "Lateral offset:"
 msgstr "Ruimte aan de zijkanten van dock :"
 
-#: ../data/messages:183 ../data/messages:955
+#: ../data/messages:187 ../data/messages:975
 msgid ""
 "in pixels. You can also move the dock by holding the ALT or CTRL key and the "
 "left mouse button."
@@ -3167,79 +3196,79 @@ msgstr ""
 "In pixels. U kunt het dock ook verslepen met de linkermuisknop terwijl u de "
 "ALT- of CTRL-toets ingedrukt houdt."
 
-#: ../data/messages:185 ../data/messages:957
+#: ../data/messages:189 ../data/messages:977
 msgid "Distance to the screen edge:"
 msgstr "Ruimte onderkant dock tot beeldschermrand :"
 
-#: ../data/messages:187
+#: ../data/messages:191
 msgid "Accessibility"
 msgstr "Toegankelijkheid"
 
-#: ../data/messages:223
+#: ../data/messages:227
 msgid "The higher, the faster the dock will appear"
 msgstr "Hoe hoger hoe sneller het dock zal verschijnen"
 
-#: ../data/messages:225
+#: ../data/messages:229
 msgid "Callback sensitivity:"
 msgstr "Terugroepgevoeligheid:"
 
-#: ../data/messages:227
+#: ../data/messages:231
 msgid "high"
 msgstr "hoog"
 
-#: ../data/messages:229
+#: ../data/messages:233
 msgid "low"
 msgstr "laag"
 
-#: ../data/messages:231
+#: ../data/messages:235
 msgid "How to call the dock back:"
 msgstr "Wanneer wilt u het dock tevoorschijn laten komen:"
 
-#: ../data/messages:233
+#: ../data/messages:237
 msgid "Hit the screen's border"
 msgstr "Als de beeldschermrand geraakt wordt"
 
-#: ../data/messages:235
+#: ../data/messages:239
 msgid "Hit where the dock is"
 msgstr "Als het dock geraakt wordt"
 
-#: ../data/messages:237
+#: ../data/messages:241
 msgid "Hit the screen's corner"
 msgstr "Als een hoek van het scherm geraakt wordt"
 
-#: ../data/messages:239
+#: ../data/messages:243
 msgid "Hit a zone"
 msgstr "Als de terugroepzone geraakt wordt"
 
-#: ../data/messages:241
+#: ../data/messages:245
 msgid "Size of the zone :"
 msgstr "Grootte van de terugroepzone :"
 
-#: ../data/messages:243
+#: ../data/messages:247
 msgid "Image to display on the zone :"
 msgstr "Afbeelding om weer te geven op de terugroepzone :"
 
-#: ../data/messages:249
+#: ../data/messages:257
 msgid "Sub-docks' visibility"
 msgstr "Zichtbaarheid sub-dock"
 
-#: ../data/messages:259 ../data/messages:263
+#: ../data/messages:267 ../data/messages:271
 msgid "in ms."
 msgstr "In ms"
 
-#: ../data/messages:261
+#: ../data/messages:269
 msgid "Delay before displaying a sub-dock:"
 msgstr "Vertraging voordat een sub-dock zichtbaar wordt :"
 
-#: ../data/messages:265
+#: ../data/messages:273
 msgid "Delay before leaving a sub-dock takes effect:"
 msgstr "Vertraging voordat het verlaten van een sub-dock effect heeft:"
 
-#: ../data/messages:267
+#: ../data/messages:275
 msgid "TaskBar"
 msgstr "Taakbalk"
 
-#: ../data/messages:271
+#: ../data/messages:279
 msgid ""
 "Cairo-Dock will then act as your taskbar. It is recommended to remove any "
 "other taskbars."
@@ -3247,11 +3276,11 @@ msgstr ""
 "Cairo-Dock zal dan uw taakbalk zijn. Het is aanbevolen om elke andere "
 "taakbalk te verwijderen."
 
-#: ../data/messages:273
+#: ../data/messages:281
 msgid "Show currently opened applications in the dock?"
 msgstr "Geopende toepassingen in het dock tonen ?"
 
-#: ../data/messages:275
+#: ../data/messages:283
 msgid ""
 "Allows launchers to act as applications when their programs are running and "
 "displays a marker on icons to indicate this. You can launch other occurences "
@@ -3261,23 +3290,23 @@ msgstr ""
 "toepassing en een indicator op hun pictogram mogen tonen om dit aan te "
 "geven. U kunt de toepassing nog een keer openen met SHIFT+klik."
 
-#: ../data/messages:277
+#: ../data/messages:285
 msgid "Mix launchers and applications"
 msgstr "Starters en toepassingen mixen ?"
 
-#: ../data/messages:279
+#: ../data/messages:287
 msgid "Only show applications on current desktop"
 msgstr "Alleen toepassingen op huidige bureaublad tonen ?"
 
-#: ../data/messages:281
+#: ../data/messages:289
 msgid "Only show icons whose windows are minimised"
 msgstr "Alleen pictogrammen tonen van geminimaliseerde vensters ?"
 
-#: ../data/messages:297
+#: ../data/messages:305
 msgid "Automatically add a separator"
 msgstr "Automatisch een scheiding toevoegen"
 
-#: ../data/messages:299
+#: ../data/messages:307
 msgid ""
 "This allows you to group all the windows of a given application into a "
 "unique sub-dock, and to act on all of the windows at the same time."
@@ -3286,24 +3315,24 @@ msgstr ""
 "enkel sub-dock, en kunt u interactie uitvoeren op alle vensters "
 "tegelijkertijd."
 
-#: ../data/messages:301
+#: ../data/messages:309
 msgid "Group windows from the same application in a sub-dock ?"
 msgstr "Vensters van dezelfde toepassing groeperen in een sub-dock ?"
 
-#: ../data/messages:303 ../data/messages:313
+#: ../data/messages:311 ../data/messages:321
 msgid "Enter the class of the applications, separated by a semi-colon ';'"
 msgstr ""
 "Voer de klasse van de toepassingen in, gescheiden door een puntkomma ';'"
 
-#: ../data/messages:305 ../data/messages:315
+#: ../data/messages:313 ../data/messages:323
 msgid "\t\tExcept the following classes:"
 msgstr "\t\tUitgezonderd de volgende klassen:"
 
-#: ../data/messages:307
+#: ../data/messages:315
 msgid "Representation"
 msgstr "Representatie"
 
-#: ../data/messages:309
+#: ../data/messages:317
 msgid ""
 "If not set, the icon provided by X for each application will be used. If "
 "set, the same icon as the corresponding launcher will be used for each "
@@ -3313,11 +3342,11 @@ msgstr ""
 "toepassingen. Indien wel ingesteld zullen de pictogrammen van de "
 "overeenkomstige starters gebruikt worden voor de toepassingen."
 
-#: ../data/messages:311
+#: ../data/messages:319
 msgid "Overwrite the X icon with the launchers' icon?"
 msgstr "X-pictogrammen overschrijven met die van de starter ?"
 
-#: ../data/messages:317
+#: ../data/messages:325
 msgid ""
 "A composite manager is required to display the thumbnail.\n"
 "OpenGL is required to draw the icon bent backwards."
@@ -3326,81 +3355,81 @@ msgstr ""
 "tonen.\n"
 "U heeft OpenGL nodig om het pictogram achterover gebogen te kunnen tekenen."
 
-#: ../data/messages:319
+#: ../data/messages:327
 msgid "How to draw minimised windows ?"
 msgstr "Hoe geminimaliseerde vensters te tekenen ?"
 
-#: ../data/messages:321
+#: ../data/messages:329
 msgid "Make the icon transparent"
 msgstr "Pictogram doorzichtig maken ?"
 
-#: ../data/messages:323
+#: ../data/messages:331
 msgid "Show a window's thumbnail"
 msgstr "Vensterminiatuurafbeelding tonen voor geminimaliseerde vensters"
 
-#: ../data/messages:325
+#: ../data/messages:333
 msgid "Draw it bent backwards"
 msgstr "Achterover gebogen tekenen"
 
-#: ../data/messages:327
+#: ../data/messages:335
 msgid "Transparency of icons whose window is minimised:"
 msgstr ""
 "Doorzichtigheid van pictogrammen van vensters die wel of niet "
 "geminimaliseerd zijn:"
 
-#: ../data/messages:329 ../data/messages:483 ../data/messages:609
-#: ../data/messages:635 ../data/messages:733
+#: ../data/messages:337 ../data/messages:499 ../data/messages:629
+#: ../data/messages:655 ../data/messages:753
 msgid "Opaque"
 msgstr "Ondoorzichtig"
 
-#: ../data/messages:331 ../data/messages:481 ../data/messages:607
-#: ../data/messages:633 ../data/messages:731
+#: ../data/messages:339 ../data/messages:497 ../data/messages:627
+#: ../data/messages:653 ../data/messages:751
 msgid "Transparent"
 msgstr "Doorzichtig"
 
-#: ../data/messages:333
+#: ../data/messages:341
 msgid "Play a short animation of the icon when its window becomes active"
 msgstr ""
 "Een korte animatie van het pictogram afspelen als het venster weer actief "
 "wordt ?"
 
-#: ../data/messages:335
+#: ../data/messages:343
 msgid "\"...\" will be added at the end if the name is too long."
 msgstr "\"...\" zal toegevoegd worden aan het eind als de naam te lang is."
 
-#: ../data/messages:337
+#: ../data/messages:345
 msgid "Maximum number of characters in application name:"
 msgstr "Maximum aantal tekens in naam toepassing :"
 
-#: ../data/messages:339
+#: ../data/messages:347
 msgid "Interaction"
 msgstr "Interactie"
 
-#: ../data/messages:341
+#: ../data/messages:349
 msgid "Action on middle-click on the related application"
 msgstr "Actie bij middelklikken op bijbehorende toepassing"
 
-#: ../data/messages:343
+#: ../data/messages:351
 msgid "Nothing"
 msgstr "Geen"
 
-#: ../data/messages:347
+#: ../data/messages:355
 msgid "Minimize"
 msgstr "Minimaliseren"
 
-#: ../data/messages:349
+#: ../data/messages:357
 msgid "Launch new"
 msgstr "Open nieuw"
 
-#: ../data/messages:351
+#: ../data/messages:359
 msgid "Lower"
 msgstr "Lager"
 
-#: ../data/messages:353
+#: ../data/messages:361
 msgid "This is the default behaviour of most taskbars."
 msgstr "Dit is het standaardgedrag van de meeste taakbalken."
 
-#: ../data/messages:355
+#: ../data/messages:363
 msgid ""
 "Minimise the window when its icon is clicked, if it was already the active "
 "window ?"
@@ -3408,32 +3437,32 @@ msgstr ""
 "Venster minimaliseren wanneer het pictogram aangeklikt wordt, als het reeds "
 "het actieve venster is ?"
 
-#: ../data/messages:357
+#: ../data/messages:365
 msgid "Only if your Window Manager supports it."
 msgstr "Alleen als uw vensterbeheerder dit ondersteunt."
 
-#: ../data/messages:359
+#: ../data/messages:367
 msgid ""
 "Present windows preview on click when several windows are grouped together"
 msgstr ""
 "Venstervoorbeeld weergeven bij het aanklikken wanneer meerdere vensters "
 "gegroepeerd zijn"
 
-#: ../data/messages:361
+#: ../data/messages:369
 msgid "Highlight applications requiring your attention with a dialog bubble"
 msgstr ""
 "Wilt u dat de toepassingen die uw aandacht vragen een signaal geven met een "
 "dialoogballon ?"
 
-#: ../data/messages:363
+#: ../data/messages:371
 msgid "in seconds"
 msgstr "In seconden"
 
-#: ../data/messages:365
+#: ../data/messages:373
 msgid "Duration of the dialog:"
 msgstr "Tijdsduur van de dialoog :"
 
-#: ../data/messages:367
+#: ../data/messages:375
 msgid ""
 "It will notify you even if, for instance, you are watching a movie in full "
 "screen or you are on another desktop.\n"
@@ -3441,33 +3470,88 @@ msgstr ""
 "Het geeft u zelfs een melding wanneer u bijvoorbeeld een film bekijkt in een "
 "volledig scherm of wanneer u bezig bent op een ander bureaublad.\n"
 
-#: ../data/messages:369
+#: ../data/messages:377
 msgid "Force the following applications to demand your attention"
 msgstr "De volgende toepassingen forceren om uw aandacht te vragen ?"
 
-#: ../data/messages:371
+#: ../data/messages:379
 msgid "Highlight applications demanding your attention with an animation"
 msgstr ""
 "Wilt u dat de toepassingen die uw aandacht vragen een signaal geven met een "
 "animatie ?"
 
-#: ../data/messages:375
+#: ../data/messages:383
 msgid "Enable new code paths on X11 to test for regressions."
 msgstr ""
 
-#: ../data/messages:377
+#: ../data/messages:385
 msgid "Experimental drawing code (X11)"
 msgstr ""
 
-#: ../data/messages:379
+#: ../data/messages:387
+msgid "Additional UI scaling"
+msgstr ""
+
+#: ../data/messages:389
+msgid ""
+"Scale the UI additionally by this factor. You can use this as a workaround "
+"if the dock appears too small or too large."
+msgstr ""
+
+#: ../data/messages:391
+msgid "UI scaling factor :"
+msgstr ""
+
+#: ../data/messages:393 ../data/messages:567 ../data/messages:689
+#: ../data/messages:811
+msgid "smaller"
+msgstr "Kleiner"
+
+#: ../data/messages:395 ../data/messages:691 ../data/messages:813
+msgid "bigger"
+msgstr "Groter"
+
+#: ../data/messages:397
+msgid ""
+"Select to only apply the above scaling factor when running in an environment "
+"with a specific display server."
+msgstr ""
+
+#: ../data/messages:399
+msgid "Apply scaling on display server:"
+msgstr ""
+
+#: ../data/messages:401
+msgid "X11"
+msgstr ""
+
+#: ../data/messages:403
+msgid "Wayland"
+msgstr ""
+
+#: ../data/messages:405
+msgid "Always"
+msgstr ""
+
+#: ../data/messages:407
+msgid ""
+"Select this if fonts in menus are already scaled by GTK (\"Scaling factor\" "
+"setting on the \"Fonts\" tab of GNOME Tweaks)."
+msgstr ""
+
+#: ../data/messages:409
+msgid "Do not scale fonts in menus"
+msgstr ""
+
+#: ../data/messages:411
 msgid "Animations speed"
 msgstr "Animatiesnelheid"
 
-#: ../data/messages:381
+#: ../data/messages:413
 msgid "Animate sub-docks when they appear"
 msgstr "Sub-docks animeren wanneer ze verschijnen ?"
 
-#: ../data/messages:383
+#: ../data/messages:415
 msgid ""
 "Icons will appear folded on themselves and will then unfold until they fill "
 "the whole dock. The smaller this value, the faster this will be."
@@ -3476,54 +3560,54 @@ msgstr ""
 "totdat ze het hele dock vullen. Hoe kleiner deze waarde, hoe sneller dit zal "
 "gaan."
 
-#: ../data/messages:385
+#: ../data/messages:417
 msgid "Animation unfolding duration:"
 msgstr "Ontvouwanimatieduur :"
 
-#: ../data/messages:387 ../data/messages:395 ../data/messages:399
-#: ../data/messages:407 ../data/messages:411
+#: ../data/messages:419 ../data/messages:427 ../data/messages:431
+#: ../data/messages:439 ../data/messages:443
 msgid "fast"
 msgstr "Snel"
 
-#: ../data/messages:389 ../data/messages:397 ../data/messages:401
-#: ../data/messages:409 ../data/messages:413
+#: ../data/messages:421 ../data/messages:429 ../data/messages:433
+#: ../data/messages:441 ../data/messages:445
 msgid "slow"
 msgstr "Langzaam"
 
-#: ../data/messages:391 ../data/messages:403
+#: ../data/messages:423 ../data/messages:435
 msgid "The more there are, the slower it will be"
 msgstr "Hoe meer er zijn, hoe trager het zal gaan"
 
-#: ../data/messages:393
+#: ../data/messages:425
 msgid "Number of steps in the zoom animation (grow/shrink):"
 msgstr "Aantal stappen voor wijzigen afmetingen pictogram (groter/kleiner) :"
 
-#: ../data/messages:405
+#: ../data/messages:437
 msgid "Number of steps in the auto-hide animation (move up/move down):"
 msgstr ""
 "Aantal stappen voor de ´Automatisch verbergen ´animatie (omhoog/omlaag) :"
 
-#: ../data/messages:415
+#: ../data/messages:447
 msgid "Refresh rate"
 msgstr "Vernieuwingsfrequentie"
 
-#: ../data/messages:417 ../data/messages:421 ../data/messages:425
+#: ../data/messages:449 ../data/messages:453 ../data/messages:457
 msgid "in Hz. This is to adjust behaviour relative to your CPU power."
 msgstr "In Hz. Dit is om het processorgebruik aan te passen."
 
-#: ../data/messages:419
+#: ../data/messages:451
 msgid "Refresh rate when moving cursor into the dock:"
 msgstr "Vernieuwingstijd bij verplaatsen van muisaanwijzer naar het dock"
 
-#: ../data/messages:423
+#: ../data/messages:455
 msgid "Animation frequency for the OpenGL backend:"
 msgstr "Animatiefrequentie voor OpenGL:"
 
-#: ../data/messages:427
+#: ../data/messages:459
 msgid "Animation frequency for the Cairo backend:"
 msgstr "Animatiefrequentie voor Cairo:"
 
-#: ../data/messages:429
+#: ../data/messages:461
 msgid ""
 "The transparency gradation pattern will then be re-calculated in real time. "
 "May need more CPU power."
@@ -3531,15 +3615,15 @@ msgstr ""
 "Het doorzichtigheidsgradatiepatroon zal dan in real-time herberekend worden. "
 "Mogelijk is meer processorkracht vereist."
 
-#: ../data/messages:431
+#: ../data/messages:463
 msgid "Reflections should be calculated in real-time?"
 msgstr "Reflecties berekenen in real-time?"
 
-#: ../data/messages:433
+#: ../data/messages:465
 msgid "Connection to the Internet"
 msgstr "Verbinding met het internet"
 
-#: ../data/messages:435
+#: ../data/messages:467
 msgid ""
 "Maximum time in seconds that you allow the connection to the server to take. "
 "This only limits the connection phase,  once the dock has connected this "
@@ -3549,11 +3633,11 @@ msgstr ""
 "alleen voor de verbindingsfase, want als het dock eenmaal verbonden is dan "
 "is deze optie niet meer van toepassing."
 
-#: ../data/messages:437
+#: ../data/messages:469
 msgid "Connection timeout :"
 msgstr "Verbindingstime-out :"
 
-#: ../data/messages:439
+#: ../data/messages:471
 msgid ""
 "Maximum time in seconds that you allow the whole operation to last. Some "
 "themes can be up to a few MB."
@@ -3561,161 +3645,136 @@ msgstr ""
 "Maximale tijd in seconden voor het downloaden van een thema. Sommige thema's "
 "zijn wel een paar MB groot."
 
-#: ../data/messages:441
+#: ../data/messages:473
 msgid "Maximum time to download a file:"
 msgstr "Maximale tijd om een bestand te downloaden:"
 
-#: ../data/messages:443
+#: ../data/messages:475
 msgid "Use this option if you experience problems to connect."
 msgstr "Gebruik deze optie wanneer u problemen heeft met de verbinding."
 
-#: ../data/messages:445
+#: ../data/messages:477
 msgid "Force IPv4 ?"
 msgstr "IPv4 forceren?"
 
-#: ../data/messages:447
-msgid "Use this option if you connect to the Internet through a proxy."
-msgstr ""
-"Gebruik deze optie als u verbinding maakt met het internet door middel van "
-"een proxy."
-
-#: ../data/messages:449
-msgid "Are you behind a proxy ?"
-msgstr "Zit u achter een proxy ?"
-
-#: ../data/messages:451
-msgid "Proxy name :"
-msgstr "Proxy-naam :"
-
-#: ../data/messages:453
-msgid "Port :"
-msgstr "Poort :"
-
-#: ../data/messages:455 ../data/messages:459
-msgid ""
-"Let empty if you don't need to log-in to the proxy with a user/password."
-msgstr ""
-"Laat leeg als u geen gebruikersnaam/wachtwoord nodig heeft voor het inloggen "
-"bij de proxy."
-
-#: ../data/messages:457
-msgid "User :"
-msgstr "Gebruiker :"
-
-#: ../data/messages:461
-msgid "Password :"
-msgstr "Wachtwoord :"
-
-#: ../data/messages:471 ../data/messages:489 ../data/messages:993
+#: ../data/messages:487 ../data/messages:505 ../data/messages:1013
 msgid "Colour gradation"
 msgstr "Kleurgradatie"
 
-#: ../data/messages:473
+#: ../data/messages:489
 msgid "Use a background image."
 msgstr "Gebruik een achtergrondafbeelding."
 
-#: ../data/messages:477 ../data/messages:699 ../data/messages:753
-#: ../data/messages:773 ../data/messages:811
+#: ../data/messages:493 ../data/messages:719 ../data/messages:773
+#: ../data/messages:793 ../data/messages:831
 msgid "Image file:"
 msgstr "Afbeeldingsbestand :"
 
-#: ../data/messages:479
+#: ../data/messages:495
 msgid "Image's transparency :"
 msgstr "Doorzichtigheid afbeelding :"
 
-#: ../data/messages:485 ../data/messages:999
+#: ../data/messages:501 ../data/messages:1019
 msgid "Repeat image as a pattern to fill background?"
 msgstr "Afbeelding herhalen in een patroon om achtergrond te vullen ?"
 
-#: ../data/messages:487
+#: ../data/messages:503
 msgid "Use a colour gradation."
 msgstr "Gebruik een kleurgradatie."
 
-#: ../data/messages:491 ../data/messages:1001
+#: ../data/messages:507 ../data/messages:1021
 msgid "Bright colour:"
 msgstr "Lichte kleur :"
 
-#: ../data/messages:493 ../data/messages:1003
+#: ../data/messages:509 ../data/messages:1023
 msgid "Dark colour:"
 msgstr "Donkere kleur :"
 
-#: ../data/messages:495
+#: ../data/messages:511
 msgid "In degrees, in relation to the vertical"
 msgstr "In graden, ten opzichte van verticaal"
 
-#: ../data/messages:497
+#: ../data/messages:513
 msgid "Angle of the gradation :"
 msgstr "Hoek van de gradatie :"
 
-#: ../data/messages:499
+#: ../data/messages:515
 msgid "If not nul, it will form stripes."
 msgstr "Indien niet nul, zullen het strepen vormen."
 
-#: ../data/messages:501
+#: ../data/messages:517
 msgid "Repeat the gradation this number of times:"
 msgstr "Aantal keren om gradatie te herhalen :"
 
-#: ../data/messages:503
+#: ../data/messages:519
 msgid "Percentage of the bright colour:"
 msgstr "Percentage van de lichte kleur :"
 
-#: ../data/messages:505
+#: ../data/messages:521
 msgid "Background when hidden"
 msgstr "Achtergrond indien verborgen"
 
-#: ../data/messages:507
+#: ../data/messages:523
 msgid "Several applets can be visible even when the dock is hidden"
 msgstr ""
 "Diverse applets kunnen zichtbaar blijven zelfs wanneer het dock verborgen is"
 
-#: ../data/messages:509
+#: ../data/messages:525
 msgid "Default background color when the dock is hidden"
 msgstr "Standaardachtergrondkleur wanneer het dock verborgen is"
 
-#: ../data/messages:511
+#: ../data/messages:527
 msgid "External Frame"
 msgstr "Extern frame"
 
-#: ../data/messages:513 ../data/messages:517 ../data/messages:523
-#: ../data/messages:583 ../data/messages:661
+#: ../data/messages:529 ../data/messages:533 ../data/messages:539
+#: ../data/messages:603 ../data/messages:681
 msgid "in pixels."
 msgstr "In pixels."
 
-#: ../data/messages:515 ../data/messages:567 ../data/messages:765
-#: ../data/messages:901
+#: ../data/messages:531 ../data/messages:587 ../data/messages:785
+#: ../data/messages:921
 msgid "Corner radius"
 msgstr "Kromming hoek"
 
-#: ../data/messages:519 ../data/messages:569 ../data/messages:903
+#: ../data/messages:535 ../data/messages:589 ../data/messages:923
 msgid "Outline width"
 msgstr "Dikte omlijning"
 
-#: ../data/messages:521 ../data/messages:563 ../data/messages:827
-#: ../data/messages:859 ../data/messages:897
+#: ../data/messages:537 ../data/messages:583 ../data/messages:847
+#: ../data/messages:879 ../data/messages:917
 msgid "Outline colour"
 msgstr "Kleur omlijning"
 
-#: ../data/messages:525
+#: ../data/messages:541
 msgid "Margin between the frame and the icons or their reflects :"
 msgstr "Marge tussen het frame en de pictogrammen of hun reflecties :"
 
-#: ../data/messages:527
+#: ../data/messages:543
 msgid "Are the bottom left and right corners rounded?"
 msgstr "Zijn de hoeken linksonder en rechtsonder rond ?"
 
-#: ../data/messages:529 ../data/messages:1005
+#: ../data/messages:545 ../data/messages:1025
 msgid "Stretch the dock to always fill the screen"
 msgstr "Het dock altijd vergroten tot de schermrand ?"
 
-#: ../data/messages:533
+#: ../data/messages:547
+msgid "Docks' content will still stay visible"
+msgstr ""
+
+#: ../data/messages:549
+msgid "Allow the dock to extend beyond the screen"
+msgstr ""
+
+#: ../data/messages:553
 msgid "Main Dock"
 msgstr "Hoofd-dock"
 
-#: ../data/messages:537
+#: ../data/messages:557
 msgid "Sub-Docks"
 msgstr "Sub-docks"
 
-#: ../data/messages:543
+#: ../data/messages:563
 msgid ""
 "You can specify a ratio for the size of the sub-docks' icons, in relation to "
 "the main docks' icons size"
@@ -3723,76 +3782,72 @@ msgstr ""
 "U kunt hier de verhouding aangeven voor de grootte van de pictogrammen van "
 "de sub-docks, ten opzichte van de pictogrammen van het hoofd-dock"
 
-#: ../data/messages:545
+#: ../data/messages:565
 msgid "Ratio for the size of the sub-docks' icons :"
 msgstr "Verhouding voor de grootte van de pictogrammen van de sub-docks :"
 
-#: ../data/messages:547 ../data/messages:669 ../data/messages:791
-msgid "smaller"
-msgstr "Kleiner"
-
-#: ../data/messages:549
+#: ../data/messages:569
 msgid "larger"
 msgstr "groter"
 
-#: ../data/messages:551
+#: ../data/messages:571
 msgid "Dialogs"
 msgstr "Dialogen"
 
-#: ../data/messages:553
+#: ../data/messages:573
 msgid "Bubble"
 msgstr "Ballon"
 
-#: ../data/messages:561 ../data/messages:857 ../data/messages:883
-#: ../data/messages:895
+#: ../data/messages:581 ../data/messages:877 ../data/messages:903
+#: ../data/messages:915
 msgid "Background colour"
 msgstr "Achtergrondkleur"
 
-#: ../data/messages:565 ../data/messages:861 ../data/messages:881
+#: ../data/messages:585 ../data/messages:881 ../data/messages:901
 msgid "Text colour"
 msgstr "Tekstkleur"
 
-#: ../data/messages:571
+#: ../data/messages:591
 msgid "Shape of the bubble:"
 msgstr "Vorm van de ballon :"
 
-#: ../data/messages:573 ../data/messages:867 ../data/messages:905
+#: ../data/messages:593 ../data/messages:887 ../data/messages:925
 msgid "Font"
 msgstr "Lettertype"
 
-#: ../data/messages:575 ../data/messages:869
+#: ../data/messages:595 ../data/messages:889
 msgid "Otherwise the default's system one will be used."
 msgstr "Anders zal de standaardwaarde van het systeem gebruikt worden."
 
-#: ../data/messages:577 ../data/messages:871 ../data/messages:907
+#: ../data/messages:597 ../data/messages:891 ../data/messages:927
 msgid "Use a custom font for the text?"
 msgstr "Aangepast lettertype voor de tekst gebruiken ?"
 
-#: ../data/messages:579 ../data/messages:873 ../data/messages:909
+#: ../data/messages:599 ../data/messages:893 ../data/messages:929
 msgid "Text font:"
 msgstr "Lettertype tekst :"
 
-#: ../data/messages:581 ../data/messages:637
+#: ../data/messages:601 ../data/messages:657
 msgid "Buttons"
 msgstr "Knoppen"
 
-#: ../data/messages:585
+#: ../data/messages:605
 msgid "Size of buttons in the info-bubbles (width x height) :"
 msgstr "Grootte van de knoppen in de info-ballonnen (breedte x hoogte) :"
 
-#: ../data/messages:587
+#: ../data/messages:607
 msgid "Name of an image to use for the yes/ok button :"
 msgstr "Naam van afbeelding om te gebruiken voor de Ja/OK knop :"
 
-#: ../data/messages:589
+#: ../data/messages:609
 msgid "Name of an image to use for the no/cancel button :"
 msgstr "Naam van afbeelding om te gebruiken voor de Nee/Annuleren knop :"
 
-#: ../data/messages:591
+#: ../data/messages:611
 msgid "Size of the icon displayed next to the text :"
 msgstr "Grootte van het pictogram, dat getoond wordt naast de tekst :"
 
-#: ../data/messages:597
+#: ../data/messages:617
 msgid ""
 "This can be customized for each desklet separately.\n"
 "Choose 'Custom decoration' to define your own decorations below"
@@ -3800,11 +3855,11 @@ msgstr ""
 "Dit kan voor elk desklet apart ingesteld worden.\n"
 "Selecteer 'Aangepaste decoraties' als u uw eigen decoraties wilt bepalen."
 
-#: ../data/messages:599
+#: ../data/messages:619
 msgid "Choose a default decoration for all desklets :"
 msgstr "Selecteer een standaarddecoratie voor alle desklets :"
 
-#: ../data/messages:601
+#: ../data/messages:621
 msgid ""
 "It's an image that will be displayed below the drawings, like a frame for "
 "example. Leave empty to not use any."
@@ -3812,51 +3867,51 @@ msgstr ""
 "Dit is een afbeelding die getoond wordt onder de tekeningen, zoals "
 "bijvoorbeeld een frame. Laat leeg als u er geen wilt gebruiken."
 
-#: ../data/messages:603
+#: ../data/messages:623
 msgid "Background image :"
 msgstr "Achtergrondafbeelding :"
 
-#: ../data/messages:605
+#: ../data/messages:625
 msgid "Background transparency :"
 msgstr "Doorzichtigheid achtergrond :"
 
-#: ../data/messages:611
+#: ../data/messages:631
 msgid "in pixels. Use this to adjust the left position of the drawings."
 msgstr ""
 "In pixels. Gebruik dit om de linkerkant van de tekeningen aan te passen."
 
-#: ../data/messages:613
+#: ../data/messages:633
 msgid "Left offset :"
 msgstr "Linkermarge :"
 
-#: ../data/messages:615
+#: ../data/messages:635
 msgid "in pixels. Use this to adjust the top position of the drawings."
 msgstr ""
 "In pixels. Gebruik dit om de bovenkant van de tekeningen aan te passen."
 
-#: ../data/messages:617
+#: ../data/messages:637
 msgid "Top offset :"
 msgstr "Bovenmarge :"
 
-#: ../data/messages:619
+#: ../data/messages:639
 msgid "in pixels. Use this to adjust the right position of the drawings."
 msgstr ""
 "In pixels. Gebruik dit om de rechterkant van de tekeningen aan te passen."
 
-#: ../data/messages:621
+#: ../data/messages:641
 msgid "Right offset :"
 msgstr "Rechtermarge :"
 
-#: ../data/messages:623
+#: ../data/messages:643
 msgid "in pixels. Use this to adjust the bottom position of the drawings."
 msgstr ""
 "In pixels. Gebruik dit om de onderkant van de tekeningen aan te passen."
 
-#: ../data/messages:625
+#: ../data/messages:645
 msgid "Bottom offset :"
 msgstr "Ondermarge :"
 
-#: ../data/messages:627
+#: ../data/messages:647
 msgid ""
 "It's an image that will be displayed above the drawings, like a reflection "
 "for example. Leave empty to not use any."
@@ -3864,102 +3919,98 @@ msgstr ""
 "Dit is een afbeelding die getoond wordt boven de tekeningen, zoals "
 "bijvoorbeeld een reflectie. Laat leeg als u er geen wilt gebruiken."
 
-#: ../data/messages:629
+#: ../data/messages:649
 msgid "Foreground image :"
 msgstr "Voorgrondafbeelding :"
 
-#: ../data/messages:631
+#: ../data/messages:651
 msgid "Foreground tansparency :"
 msgstr "Doorzichtigheid voorgrond :"
 
-#: ../data/messages:639
+#: ../data/messages:659
 msgid "Buttons size :"
 msgstr "Grootte knoppen :"
 
-#: ../data/messages:641 ../data/messages:647
+#: ../data/messages:661 ../data/messages:667
 msgid "Name of an image to use for the 'rotate' button :"
 msgstr "Naam van afbeelding om te gebruiken voor de 'Draaien' knop :"
 
-#: ../data/messages:643
+#: ../data/messages:663
 msgid "Name of an image to use for the 'reattach' button :"
 msgstr "Naam van afbeelding om te gebruiken voor de ´Terugplaatsen´ knop :"
 
-#: ../data/messages:645
+#: ../data/messages:665
 msgid "Name of an image to use for the 'depth rotate' button :"
 msgstr "Naam van afbeelding om te gebruiken voor de ´Geheel draaien´ knop :"
 
-#: ../data/messages:651
+#: ../data/messages:671
 msgid "Icons' themes"
 msgstr "Pictogramthema's"
 
-#: ../data/messages:653
+#: ../data/messages:673
 msgid "Choose an icon theme :"
 msgstr "Selecteer een pictogramthema :"
 
-#: ../data/messages:655
+#: ../data/messages:675
 msgid "Image filename to use as a background for icons :"
 msgstr ""
 "Bestandsnaam afbeelding om te gebruiken als achtergrond voor pictogrammen :"
 
-#: ../data/messages:657
+#: ../data/messages:677
 msgid "Icons size"
 msgstr "Pictogramgrootte"
 
-#: ../data/messages:659 ../data/messages:685
+#: ../data/messages:679 ../data/messages:705
 msgid "Icons' size at rest (width x height) :"
 msgstr "Pictogramgrootte in rust (breedte x hoogte) :"
 
-#: ../data/messages:663
+#: ../data/messages:683
 msgid "Space between icons :"
 msgstr "Ruimtes tussen pictogrammen :"
 
-#: ../data/messages:665
+#: ../data/messages:685
 msgid ""
 "You can choose to make the icons smaller, leaving an extra gap around them."
 msgstr ""
 
-#: ../data/messages:667
+#: ../data/messages:687
 msgid "Extra icon scale :"
 msgstr ""
 
-#: ../data/messages:671 ../data/messages:793
-msgid "bigger"
-msgstr "Groter"
-
-#: ../data/messages:673
+#: ../data/messages:693
 msgid "Zoom effect"
 msgstr "Vergrotingseffect"
 
-#: ../data/messages:675
+#: ../data/messages:695
 msgid "set to 1 if you don't want the icons to zoom when you hover over them."
 msgstr ""
 "Stel in op 1 als u niet wilt dat de pictogrammen vergroot worden wanneer u "
 "eroverheen beweegt."
 
-#: ../data/messages:677
+#: ../data/messages:697
 msgid "Maximum zoom of the icons :"
 msgstr "Maximum vergroting van de pictogrammen :"
 
-#: ../data/messages:679
+#: ../data/messages:699
 msgid ""
 "in pixels. Outside of this space (centered on the mouse), there is no zoom."
 msgstr ""
 "In pixels. Buiten dit gebied (gecentreerd rond de muis), is er geen "
 "vergroting."
 
-#: ../data/messages:681
+#: ../data/messages:701
 msgid "Width of the space in which the zoom will be effective :"
 msgstr "Breedte van het gebied waar de vergroting effectief zal zijn :"
 
-#: ../data/messages:683
+#: ../data/messages:703
 msgid "Separators"
 msgstr "Scheidingen"
 
-#: ../data/messages:687
+#: ../data/messages:707
 msgid "Force separator's image size to stay constant?"
 msgstr "Afbeelding scheiding forceren om even groot te blijven ?"
 
-#: ../data/messages:689
+#: ../data/messages:709
 msgid ""
 "Only the default, 3D-plane and curve views support flat and physical "
 "separators. Flat separators are rendered differently according to the view."
@@ -3968,23 +4019,23 @@ msgstr ""
 "fysieke scheidingen. Platte scheidingen worden weergegeven naargelang de "
 "weergave."
 
-#: ../data/messages:691
+#: ../data/messages:711
 msgid "How to draw the separators?"
 msgstr "Hoe wilt u de scheidingen tekenen?"
 
-#: ../data/messages:693
+#: ../data/messages:713
 msgid "Use an image."
 msgstr "Afbeelding gebruiken"
 
-#: ../data/messages:695
+#: ../data/messages:715
 msgid "Flat separator"
 msgstr "Platte scheiding"
 
-#: ../data/messages:697
+#: ../data/messages:717
 msgid "Physical separator"
 msgstr "Fysieke scheiding"
 
-#: ../data/messages:701
+#: ../data/messages:721
 msgid ""
 "Make the separator's image revolve when dock is on top/on the left/on the "
 "right?"
@@ -3992,27 +4043,27 @@ msgstr ""
 "De afbeelding van de scheiding laten draaien wanneer het dock boven/links/"
 "rechts is ?"
 
-#: ../data/messages:709
+#: ../data/messages:729
 msgid "Colour of flat separators :"
 msgstr "Kleur van de platte scheidingen :"
 
-#: ../data/messages:711
+#: ../data/messages:731
 msgid "Reflections"
 msgstr "Reflecties"
 
-#: ../data/messages:713
+#: ../data/messages:733
 msgid "Reflection visibility"
 msgstr "Reflectiezichtbaarheid"
 
-#: ../data/messages:715
+#: ../data/messages:735
 msgid "light"
 msgstr "Licht"
 
-#: ../data/messages:717
+#: ../data/messages:737
 msgid "strong"
 msgstr "Sterk"
 
-#: ../data/messages:719
+#: ../data/messages:739
 msgid ""
 "In percent of the icon's size. This parameter influence the total height of "
 "the dock."
@@ -4020,19 +4071,19 @@ msgstr ""
 "In procenten van de pictogramgrootte. Deze optie beïnvloedt de hoogte van "
 "het dock."
 
-#: ../data/messages:721
+#: ../data/messages:741
 msgid "Height of the reflection:"
 msgstr "Hoogte van de reflectie :"
 
-#: ../data/messages:723
+#: ../data/messages:743
 msgid "small"
 msgstr "Klein"
 
-#: ../data/messages:725
+#: ../data/messages:745
 msgid "tall"
 msgstr "Groot"
 
-#: ../data/messages:727
+#: ../data/messages:747
 msgid ""
 "It is their transparency when the dock is at rest; they will \"materialize\" "
 "progressively as the dock grows up. The closer to 0, the more transparent "
@@ -4042,47 +4093,47 @@ msgstr ""
 "meer \"materialiseren\" als het dock groeit. Hoe dichter bij 0, hoe "
 "doorschijnender ze zullen zijn."
 
-#: ../data/messages:729
+#: ../data/messages:749
 msgid "Icons' transparency at rest :"
 msgstr "Doorzichtigheid pictogrammen indien niet actief :"
 
-#: ../data/messages:735
+#: ../data/messages:755
 msgid "Link the icons with a string"
 msgstr "Pictogrammen verbinden met een touwtje"
 
-#: ../data/messages:737
+#: ../data/messages:757
 msgid "Linewidth of the string, in pixels (0 to not use string) :"
 msgstr "Dikte van het touwtje, in pixels (0 om geen touwtje te gebruiken) :"
 
-#: ../data/messages:739
+#: ../data/messages:759
 msgid "Colour of the string (red, blue, green, alpha) :"
 msgstr "Kleur van het touwtje (rood, blauw, groen, alpha) :"
 
-#: ../data/messages:743
+#: ../data/messages:763
 msgid "Indicator of the active window"
 msgstr "Indicator van het actieve venster"
 
-#: ../data/messages:751 ../data/messages:755 ../data/messages:759
+#: ../data/messages:771 ../data/messages:775 ../data/messages:779
 msgid "Frame"
 msgstr "Frame"
 
-#: ../data/messages:757
+#: ../data/messages:777
 msgid "Fill background"
 msgstr "Achtergrond vullen"
 
-#: ../data/messages:763
+#: ../data/messages:783
 msgid "Linewidth"
 msgstr "Dikte omlijning"
 
-#: ../data/messages:767 ../data/messages:799
+#: ../data/messages:787 ../data/messages:819
 msgid "Draw indicator above the icon?"
 msgstr "Indicator tekenen boven het pictogram ?"
 
-#: ../data/messages:769
+#: ../data/messages:789
 msgid "Indicator of active launcher"
 msgstr "Indicator van actieve starter"
 
-#: ../data/messages:771
+#: ../data/messages:791
 msgid ""
 "Indicators are drawn on launchers icons to show that they have already been "
 "launched. Leave blank to use the default one."
@@ -4090,7 +4141,7 @@ msgstr ""
 "Indicatoren worden getekend op pictogrammen van starters, om aan te geven "
 "dat ze al geopend zijn. Laat leeg als u de standaardwaarde wilt gebruiken."
 
-#: ../data/messages:775
+#: ../data/messages:795
 msgid ""
 "The indicator is drawn on active launchers, but you may want to display it "
 "on applications too."
@@ -4098,11 +4149,11 @@ msgstr ""
 "Indicatoren worden getekend op actieve starters, maar u kunt ze ook op "
 "toepassingen tonen."
 
-#: ../data/messages:777
+#: ../data/messages:797
 msgid "Display an indicator on application icons too ?"
 msgstr "Ook een indicator op toepassingspictogrammen weergeven ?"
 
-#: ../data/messages:779
+#: ../data/messages:799
 msgid ""
 "Relatively to the icons' size. You can use this parameter to adjust the "
 "indicator's vertical position.\n"
@@ -4114,11 +4165,11 @@ msgstr ""
 "Wanneer de indicator verbonden is met het pictogram, zal de verplaatsing "
 "omhoog zijn, anders omlaag."
 
-#: ../data/messages:781
+#: ../data/messages:801
 msgid "Vertical offset :"
 msgstr "Verticale marge :"
 
-#: ../data/messages:783
+#: ../data/messages:803
 msgid ""
 "If the indicator is linked to the icon, it will then be zoomed like the icon "
 "and the offset will be upwards.\n"
@@ -4131,11 +4182,11 @@ msgstr ""
 "Anders zal het direct op het dock getekend worden en zal de verplaatsing "
 "omlaag zijn."
 
-#: ../data/messages:785
+#: ../data/messages:805
 msgid "Link the indicator with its icon?"
 msgstr "Indicator verbinden aan zijn pictogram ?"
 
-#: ../data/messages:787
+#: ../data/messages:807
 msgid ""
 "You can choose to make the indicator smaller or bigger than the icons. The "
 "bigger the value is, the bigger the indicator is. 1 means the indicator will "
@@ -4145,11 +4196,11 @@ msgstr ""
 "pictogrammen. Hoe groter de waarde is, hoe groter de indicator is. 1 "
 "betekent dat de indicator even groot is als de pictogrammen."
 
-#: ../data/messages:789
+#: ../data/messages:809
 msgid "Indicator size ratio :"
 msgstr "Verhouding indicatorgrootte :"
 
-#: ../data/messages:795
+#: ../data/messages:815
 msgid ""
 "Use it to make the indicator follow the orientation of the dock (top/bottom/"
 "right/left)."
@@ -4157,27 +4208,27 @@ msgstr ""
 "Gebruik dit om de indicator de oriëntatie van het dock te laten volgen "
 "(boven/onder/rechts/links)."
 
-#: ../data/messages:797
+#: ../data/messages:817
 msgid "Rotate the indicator with dock?"
 msgstr "Indicator draaien met het dock ?"
 
-#: ../data/messages:801
+#: ../data/messages:821
 msgid "Indicator of grouped windows"
 msgstr "Indicator van gegroepeerde vensters"
 
-#: ../data/messages:803
+#: ../data/messages:823
 msgid "How to show that several icons are grouped :"
 msgstr "Hoe aan te geven dat meerder pictogrammen gegroepeerd zijn :"
 
-#: ../data/messages:805
+#: ../data/messages:825
 msgid "Draw an emblem"
 msgstr "Teken een embleem"
 
-#: ../data/messages:807
+#: ../data/messages:827
 msgid "Draw the sub-dock's icons as a stack"
 msgstr "Pictogrammen van sub-dock tekenen als stapel"
 
-#: ../data/messages:809
+#: ../data/messages:829
 msgid ""
 "It only makes sense if you chose to group the applis of the same class "
 "together. Leave blank to use the default one."
@@ -4185,134 +4236,143 @@ msgstr ""
 "Dit heeft alleen zin als u heeft gekozen om toepassingen van dezelfde klasse "
 "te groeperen. Laat leeg als u de standaardwaarde wilt gebruiken."
 
-#: ../data/messages:813
+#: ../data/messages:833
 msgid "Zoom the indicator with its icon?"
 msgstr "Indicator vergroten samen met zijn pictogram ?"
 
-#: ../data/messages:815
+#: ../data/messages:835
 msgid "Progress bars"
 msgstr "Voortgangsbalken"
 
-#: ../data/messages:823
+#: ../data/messages:843
 msgid "Start color"
 msgstr "Beginkleur"
 
-#: ../data/messages:825
+#: ../data/messages:845
 msgid "End color"
 msgstr "Eindkleur"
 
-#: ../data/messages:829
+#: ../data/messages:849
 msgid "Bar thickness"
 msgstr "Balkdikte"
 
-#: ../data/messages:831
+#: ../data/messages:851
 msgid "Labels"
 msgstr "Labels"
 
-#: ../data/messages:833
+#: ../data/messages:853
 msgid "Label visibility"
 msgstr "Zichtbaarheid label"
 
-#: ../data/messages:835
+#: ../data/messages:855
 msgid "Show labels:"
 msgstr "Labels tonen :"
 
-#: ../data/messages:839
+#: ../data/messages:859
 msgid "On pointed icon"
 msgstr "Op aangewezen pictogram"
 
-#: ../data/messages:841
+#: ../data/messages:861
 msgid "On all icons"
 msgstr "Op alle pictogrammen"
 
-#: ../data/messages:843
+#: ../data/messages:863
 msgid "Neighbouring labels visibility:"
 msgstr "Zichtbaarheid aangrenzende labels:"
 
-#: ../data/messages:845
+#: ../data/messages:865
 msgid "more visible"
 msgstr "meer zichtbaar"
 
-#: ../data/messages:847
+#: ../data/messages:867
 msgid "less visible"
 msgstr "minder zichtbaar"
 
-#: ../data/messages:863
+#: ../data/messages:883
 msgid "Draw the outline of the text?"
 msgstr "Externe lijn van de tekst tekenen ?"
 
-#: ../data/messages:865
+#: ../data/messages:885
 msgid "Margin around the text (in pixels) :"
 msgstr "Omlijning rond de tekst (in pixels) :"
 
-#: ../data/messages:875
+#: ../data/messages:895
 msgid "Quick-info are short information drawn on the icons."
 msgstr "Snelinfo is korte informatie getekend op de pictogrammen."
 
-#: ../data/messages:877
+#: ../data/messages:897
 msgid "Quick-info"
 msgstr "Snelinfo"
 
-#: ../data/messages:879
+#: ../data/messages:899
 msgid "Use the same look as the labels?"
 msgstr "Zelfde uiterlijk als de labels gebruiken?"
 
-#: ../data/messages:899
+#: ../data/messages:919
 msgid "Text colour:"
 msgstr "Tekstkleur:"
 
-#: ../data/messages:931
+#: ../data/messages:951
 msgid "Visibility of the dock"
 msgstr "Zichtbaarheid van het dock"
 
-#: ../data/messages:965 ../data/messages:989
+#: ../data/messages:953
+msgid ""
+"Modes are sorted from the most intrusive to the less intrusive.\n"
+"When the dock is hidden or below a window, place the mouse on the screen's "
+"border to call it back.\n"
+"When the dock pops up on shortcut, it will appear at the position of your "
+"mouse. The rest of the time, it stays invisible, thus acting like a menu."
+msgstr ""
+
+#: ../data/messages:985 ../data/messages:1009
 msgid "Same as main dock"
 msgstr "Zelfde als het hoofd-dock"
 
-#: ../data/messages:967
+#: ../data/messages:987
 msgid "Tiny"
 msgstr "Zeer klein"
 
-#: ../data/messages:981
+#: ../data/messages:1001
 msgid "Leave it empty to use the same view as the main dock."
 msgstr "Leeg laten voor dezelfde weergave als het hoofd-dock."
 
-#: ../data/messages:983
+#: ../data/messages:1003
 msgid "Choose the view for this dock :/"
 msgstr "Selecteer de weergave voor dit dock :/"
 
-#: ../data/messages:987
+#: ../data/messages:1007
 msgid "Fill the background with:"
 msgstr "Achtergrond vullen met :"
 
-#: ../data/messages:995
+#: ../data/messages:1015
 msgid ""
 "Any format allowed; if empty, the colour gradation will be used as a fall "
 "back."
 msgstr ""
 "Elk formaat is toegestaan; indien leeg, zal de kleurgradatie gebruikt worden."
 
-#: ../data/messages:997
+#: ../data/messages:1017
 msgid "Image filename to use as a background :"
 msgstr "Bestandsnaam afbeelding om als achtergrond te gebruiken :"
 
-#: ../data/messages:1007
+#: ../data/messages:1027
 msgid "Load theme"
 msgstr "Thema laden"
 
-#: ../data/messages:1009
+#: ../data/messages:1029
 msgid "You can even paste an internet URL."
 msgstr "U kunt zelfs een internet-URL hiernaartoe verslepen."
 
-#: ../data/messages:1011
+#: ../data/messages:1031
 msgid "...or drag and drop a theme package here :"
 msgstr "... of versleep een themapakket hiernaartoe :"
 
-#: ../data/messages:1013
+#: ../data/messages:1033
 msgid "Theme loading options"
 msgstr "Thema laden opties"
 
-#: ../data/messages:1015
+#: ../data/messages:1035
 msgid ""
 "If you tick this box, your launchers will be deleted and replaced by the "
 "ones provided in the new theme. Otherwise the current launchers will be "
@@ -4323,11 +4383,11 @@ msgstr ""
 "zullen de huidige starters gebruikt worden en zullen alleen de pictogrammen "
 "vervangen worden."
 
-#: ../data/messages:1017
+#: ../data/messages:1037
 msgid "Use the new theme's launchers?"
 msgstr "Nieuw thema van starters gebruiken ?"
 
-#: ../data/messages:1019
+#: ../data/messages:1039
 msgid ""
 "Otherwise the current behaviour will be kept. This defines the dock's "
 "position, behavioural settings such as auto-hide, using taskbar or not, etc."
@@ -4336,27 +4396,27 @@ msgstr ""
 "van het dock en andere instellingen zoals automatisch verbergen, taakbalk "
 "gebruiken of niet, enz. enz."
 
-#: ../data/messages:1021
+#: ../data/messages:1041
 msgid "Use the new theme's behaviour?"
 msgstr "Gedrag nieuw thema gebruiken ?"
 
-#: ../data/messages:1023
+#: ../data/messages:1043
 msgid "Save"
 msgstr "Opslaan"
 
-#: ../data/messages:1025
+#: ../data/messages:1045
 msgid "You will then be able to re-open it at any time."
 msgstr "U kunt het dan altijd heropenen."
 
-#: ../data/messages:1027
+#: ../data/messages:1047
 msgid "Save current behaviour also?"
 msgstr "Huidig gedrag ook opslaan ?"
 
-#: ../data/messages:1029
+#: ../data/messages:1049
 msgid "Save current launchers also?"
 msgstr "Huidige starters ook opslaan ?"
 
-#: ../data/messages:1031
+#: ../data/messages:1051
 msgid ""
 "The dock will build a complete tarball of your current theme, allowing you "
 "to easily exchange it with other people."
@@ -4364,87 +4424,87 @@ msgstr ""
 "Het dock zal een complete tarball van uw huidige thema maken, zodat u het "
 "ook met andere mensen kunt uitwisselen."
 
-#: ../data/messages:1033
+#: ../data/messages:1053
 msgid "Build a package of the theme?"
 msgstr "Pakket maken van uw thema ?"
 
-#: ../data/messages:1035
+#: ../data/messages:1055
 msgid "Directory in which the package will be saved:"
 msgstr "Map waarin het pakket wordt opgeslagen:"
 
-#: ../data/messages:1037 ../data/messages:1069 ../data/messages:1109
+#: ../data/messages:1057 ../data/messages:1089 ../data/messages:1129
 msgid "Desktop Entry"
 msgstr "Menu-icoon"
 
-#: ../data/messages:1041 ../data/messages:1073 ../data/messages:1113
+#: ../data/messages:1061 ../data/messages:1093 ../data/messages:1133
 msgid "Name of the container it belongs to:"
 msgstr "Naam van de houder waar het bijhoort:"
 
-#: ../data/messages:1043
+#: ../data/messages:1063
 msgid "Sub-dock's name:"
 msgstr "Naam van sub-dock:"
 
-#: ../data/messages:1045
+#: ../data/messages:1065
 msgid "New sub-dock"
 msgstr "Nieuw sub-dock"
 
-#: ../data/messages:1047
+#: ../data/messages:1067
 msgid "How to render the icon:"
 msgstr "Hoe pictogram weer te geven:"
 
-#: ../data/messages:1049
+#: ../data/messages:1069
 msgid "Use an image"
 msgstr "Een afbeelding gebruiken"
 
-#: ../data/messages:1051
+#: ../data/messages:1071
 msgid "Draw sub-dock's content as emblems"
 msgstr "Inhoud van sub-dock weergeven als emblemen"
 
-#: ../data/messages:1053
+#: ../data/messages:1073
 msgid "Draw sub-dock's content as stack"
 msgstr "Inhoud van sub-dock weergeven als stapel"
 
-#: ../data/messages:1055
+#: ../data/messages:1075
 msgid "Draw sub-dock's content inside a box"
 msgstr "Inhoud sub-dock weergeven in een doos"
 
-#: ../data/messages:1057 ../data/messages:1079
+#: ../data/messages:1077 ../data/messages:1099
 msgid "Image's name or path:"
 msgstr "Afbeeldingsnaam of pad naar afbeelding:"
 
-#: ../data/messages:1059 ../data/messages:1087 ../data/messages:1117
+#: ../data/messages:1079 ../data/messages:1107 ../data/messages:1137
 msgid "Extra parameters"
 msgstr "Extra opties"
 
-#: ../data/messages:1061
+#: ../data/messages:1081
 msgid "Name of the view used for the sub-dock:"
 msgstr "Naam van weergave voor sub-dock:"
 
-#: ../data/messages:1063
+#: ../data/messages:1083
 msgid "If '0' the container will be displayed on every viewport."
 msgstr "Bij '0' zal de houder getoond worden in elke viewport."
 
-#: ../data/messages:1065 ../data/messages:1105
+#: ../data/messages:1085 ../data/messages:1125
 msgid "Only show in this specific viewport:"
 msgstr "Alleen tonen in deze specifieke viewport:"
 
-#: ../data/messages:1067 ../data/messages:1107 ../data/messages:1119
+#: ../data/messages:1087 ../data/messages:1127 ../data/messages:1139
 msgid "Order you want for this launcher among the others:"
 msgstr "Gewenste volgorde voor deze starter tussen de andere:"
 
-#: ../data/messages:1075
+#: ../data/messages:1095
 msgid "Launcher's name:"
 msgstr "Naam starter:"
 
-#: ../data/messages:1081
+#: ../data/messages:1101
 msgid "Example: nautilus --no-desktop, gedit, etc. It will be run in a shell."
 msgstr ""
 
-#: ../data/messages:1083
+#: ../data/messages:1103
 msgid "Command to launch on click:"
 msgstr "Opdracht om uit te voeren bij aanklikken:"
 
-#: ../data/messages:1089
+#: ../data/messages:1109
 msgid ""
 "If you chose to mix launcher and applications, this option will deactivate "
 "this behaviour for this launcher only. It can be useful for instance for a "
@@ -4457,11 +4517,11 @@ msgstr ""
 "terminal, maar waarvan u niet wilt dat het het pictogram van de terminal "
 "steelt uit de taakbalk."
 
-#: ../data/messages:1091
+#: ../data/messages:1111
 msgid "Don't link the launcher with its window"
 msgstr "Starter niet koppelen aan zijn venster"
 
-#: ../data/messages:1093
+#: ../data/messages:1113
 msgid ""
 "The only reason you may want to modify this parameter is if you made this "
 "launcher by hands. If you dropped it into the dock from the menu, it is "
@@ -4474,32 +4534,32 @@ msgstr ""
 "toepassing, wat handig is om de toepassing aan zijn starter te kunnen "
 "koppelen."
 
-#: ../data/messages:1095
+#: ../data/messages:1115
 msgid "Class of the program:"
 msgstr "Klasse van deze toepassing:"
 
-#: ../data/messages:1097
+#: ../data/messages:1117
 msgid "Run in a terminal?"
 msgstr "Uitvoeren in een terminal?"
 
-#: ../data/messages:1099
+#: ../data/messages:1119
 msgid ""
 "Launch the command in this directory. Only supported for custom commands."
 msgstr ""
 
-#: ../data/messages:1101
+#: ../data/messages:1121
 msgid "Working directory:"
 msgstr ""
 
-#: ../data/messages:1103
+#: ../data/messages:1123
 msgid "If '0' the launcher will be displayed on every viewport."
 msgstr "Bij '0' zal de houder getoond worden in elke viewport."
 
-#: ../data/messages:1115
+#: ../data/messages:1135
 msgid "Separators' appearance is defined in the global configuration."
 msgstr "Weergave scheiding kan ingesteld worden in de algemene configuratie."
 
-#: ../data/messages:1122
+#: ../data/messages:1142
 msgid ""
 "<b>The basic 2D view of Cairo-Dock</b>\n"
 "Perfect if you want to make the dock look like a panel."
@@ -4507,19 +4567,19 @@ msgstr ""
 "<b>De eenvoudige 2D-weergave van Cairo-Dock</b>\n"
 "Perfect wanneer u het dock als een paneel wilt weergeven."
 
-#: ../data/messages:1123
+#: ../data/messages:1143
 msgid "<b>New version: <span color='red'>GLX-Dock 3.4</span>!</b>"
 msgstr "<b>Nieuwe versie: <span color='red'>GLX-Dock 3.4</span>!</b>"
 
-#: ../data/messages:1125
+#: ../data/messages:1145
 msgid "- <b>Menus</b>: added the possibility to customise them"
 msgstr "- <b>Menu´s</b>: mogelijkheid toegevoegd om deze aan te passen"
 
-#: ../data/messages:1127
+#: ../data/messages:1147
 msgid "- <b>Style</b>: unified the style of all components of the dock"
 msgstr "- <b>Stijl</b>: stijl van alle componenten van het dock gelijk gemaakt"
 
-#: ../data/messages:1129
+#: ../data/messages:1149
 msgid ""
 "- Better integration with <b>Compiz</b> (e.g. when using the <b>Cairo-Dock "
 "session</b>) and Cinnamon"
@@ -4527,7 +4587,7 @@ msgstr ""
 "- Betere integratie met <b>Compiz</b> (b.v. tijdens het gebruik van een "
 "<b>Cairo-Dock-sessie</b>) en Cinnamon"
 
-#: ../data/messages:1131
+#: ../data/messages:1151
 msgid ""
 "- <b>Applications Menu</b> and <b>Logout</b> applets will wait the end of an "
 "update before displaying notifications"
@@ -4535,7 +4595,7 @@ msgstr ""
 "- Het <b>Toepassingenmenu</b> en <b>Afmelden</b>-applet zullen nu wachten "
 "tot het einde van een update voordat zij een melding weergeven"
 
-#: ../data/messages:1133
+#: ../data/messages:1153
 msgid ""
 "- Various improvements for <b>Applications Menu</b>, <b>Shortcuts</b>, "
 "<b>Status-Notifier</b> and <b>Terminal</b> applets"
@@ -4543,21 +4603,21 @@ msgstr ""
 "- Diverse verbeteringen voor de applets, <b>Toepassingenmenu</b>, "
 "<b>Snelkoppelingen</b>, <b>Statusmeldingen</b> en <b>Terminal</b>"
 
-#: ../data/messages:1135
+#: ../data/messages:1155
 msgid "- Start working on <b>EGL</b> and <b>Wayland</b> support"
 msgstr "- Begonnen met werken aan <b>EGL</b> en <b>Wayland</b>-ondersteuning"
 
-#: ../data/messages:1137
+#: ../data/messages:1157
 msgid "- And as always ... various bug fixes and improvements!"
 msgstr "- Zoals altijd ... vele foutoplossingen en verbeteringen!"
 
-#: ../data/messages:1139
+#: ../data/messages:1159
 msgid "If you like the project, please donate and/or contribute :-)"
 msgstr ""
 "Als het project u bevalt, wilt u dan a.u.b. een donatie of andere bijdrage "
 "doen. Alvast bedankt :-"
 
-#: ../data/messages:1141
+#: ../data/messages:1161
 msgid ""
 "Note: We're switching from Bzr to Git on Github, feel free to fork! https://"
 "github.com/Cairo-Dock"
@@ -4565,70 +4625,96 @@ msgstr ""
 "Let op: we schakelen over van Bzr naar Git op Github. U mag ons afsplitsen! "
 "https://github.com/Cairo-Dock"
 
-#: ../data/messages:1143
+#: ../data/messages:1163
 msgid "<b>New version: <span color='red'>GLX-Dock 3.5</span>!</b>"
 msgstr ""
 
-#: ../data/messages:1145
+#: ../data/messages:1165
 msgid "- Many bug fixes and improvements!"
 msgstr ""
 
-#: ../data/messages:1147
+#: ../data/messages:1167
 msgid "<b>New version: <span color='red'>GLX-Dock 3.6</span>!</b>"
 msgstr ""
 
-#: ../data/messages:1149
+#: ../data/messages:1169
 msgid ""
 "- <b>Wayland support</b>: main features work under select compositors "
 "(Wayfire, KWin, Labwc, Cosmic, etc.)."
 msgstr ""
 
-#: ../data/messages:1151
+#: ../data/messages:1171
 msgid ""
 "<b>note</b>: some limitations remain, be sure to check our Wiki page for "
 "more information"
 msgstr ""
 
-#: ../data/messages:1153
+#: ../data/messages:1173
 msgid ""
 "- <b>HiDPI support</b>: the dock now supports high-resolution screens (with "
 "integer scale factors)"
 msgstr ""
 
-#: ../data/messages:1155
+#: ../data/messages:1175
 msgid ""
 "- Reworked the detection of applications, fixing many issues with "
 "misidentified apps"
 msgstr ""
 
-#: ../data/messages:1157
+#: ../data/messages:1177
 msgid ""
 "- <b>Weather</b> applet updated, switched to new provider (note: need to re-"
 "enter your location)"
 msgstr ""
 
-#: ../data/messages:1159
+#: ../data/messages:1179
 msgid ""
 "- Translation updates in several languages, thanks to everyone who "
 "contributed on Launchpad!"
 msgstr ""
 
-#: ../data/messages:1161
+#: ../data/messages:1181
 msgid "- Many additional bug fixes and updates!"
 msgstr ""
 
-#: ../data/messages:1163
+#: ../data/messages:1183
 msgid ""
 "Note: the old project website will be discontinued, please refer to our "
 "Github Wiki for up-to-date information: https://github.com/Cairo-Dock/cairo-"
 "dock-core/wiki"
 msgstr ""
 
-#: ../data/messages:1165
+#: ../data/messages:1185
 msgid ""
 "Please report any problems you find on our Github issues page: https://"
 "github.com/Cairo-Dock/cairo-dock-core/issues"
 msgstr ""
+
+#~ msgid "Use this option if you connect to the Internet through a proxy."
+#~ msgstr ""
+#~ "Gebruik deze optie als u verbinding maakt met het internet door middel "
+#~ "van een proxy."
+
+#~ msgid "Are you behind a proxy ?"
+#~ msgstr "Zit u achter een proxy ?"
+
+#~ msgid "Proxy name :"
+#~ msgstr "Proxy-naam :"
+
+#~ msgid "Port :"
+#~ msgstr "Poort :"
+
+#~ msgid ""
+#~ "Let empty if you don't need to log-in to the proxy with a user/password."
+#~ msgstr ""
+#~ "Laat leeg als u geen gebruikersnaam/wachtwoord nodig heeft voor het "
+#~ "inloggen bij de proxy."
+
+#~ msgid "User :"
+#~ msgstr "Gebruiker :"
+
+#~ msgid "Password :"
+#~ msgstr "Wachtwoord :"
 
 #~ msgid ""
 #~ "- Added a search entry in the <b>Applications Menu</b>.\n"
