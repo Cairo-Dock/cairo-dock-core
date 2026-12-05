@@ -64,8 +64,6 @@ void cairo_dock_set_current_desktop (int iDesktopNumber);
 
 Pixmap cairo_dock_get_window_background_pixmap (Window Xid);
 
-GdkPixbuf *cairo_dock_get_pixbuf_from_pixmap (int XPixmapID, gboolean bAddAlpha);
-
 void cairo_dock_set_nb_viewports (int iNbViewportX, int iNbViewportY);
 void cairo_dock_set_nb_desktops (gulong iNbDesktops);
 
@@ -129,7 +127,7 @@ Window cairo_dock_get_active_xwindow (void);
 
 cairo_surface_t *cairo_dock_create_surface_from_xwindow (Window Xid, int iWidth, int iHeight);
 
-cairo_surface_t *cairo_dock_create_surface_from_xpixmap (Pixmap Xid, int iWidth, int iHeight);
+cairo_surface_t *cairo_dock_create_surface_from_xpixmap (Window XidWin, Pixmap Xid, int iWidth, int iHeight, gboolean bScale);
 
 gboolean cairo_dock_get_xwindow_type (Window Xid, Window *pTransientFor);
 

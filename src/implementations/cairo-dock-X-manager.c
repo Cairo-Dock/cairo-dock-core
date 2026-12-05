@@ -898,72 +898,11 @@ static void _remove_workspace (void)
 static cairo_surface_t *_get_desktop_bg_surface (void)  // attention : fonction lourde.
 {
 	//g_print ("+++ %s ()\n", __func__);
-	Pixmap iRootPixmapID = cairo_dock_get_window_background_pixmap (DefaultRootWindow (s_XDisplay));
+	Window Xid = DefaultRootWindow (s_XDisplay);
+	Pixmap iRootPixmapID = cairo_dock_get_window_background_pixmap (Xid);
 	cd_return_val_if_fail (iRootPixmapID != 0, NULL);  // Note: depending on the WM, iRootPixmapID might be 0, and a window of type 'Desktop' might be used instead (covering the whole screen). We don't handle this case, as I've never encountered it yet.
 	
-	cairo_surface_t *pDesktopBgSurface = NULL;
-	GdkPixbuf *pBgPixbuf = cairo_dock_get_pixbuf_from_pixmap (iRootPixmapID, FALSE);  // FALSE <=> don't add alpha channel
-	if (pBgPixbuf != NULL)
-	{
-		if (gdk_pixbuf_get_height (pBgPixbuf) == 1 && gdk_pixbuf_get_width (pBgPixbuf) == 1)  // single color
-		{
-			guchar *pixels = gdk_pixbuf_get_pixels (pBgPixbuf);
-			cd_debug ("c'est une couleur unie (%.2f, %.2f, %.2f)", (double) pixels[0] / 255, (double) pixels[1] / 255, (double) pixels[2] / 255);
-			
-			pDesktopBgSurface = cairo_dock_create_blank_surface (
-				gldi_desktop_get_width(),
-				gldi_desktop_get_height());
-			
-			cairo_t *pCairoContext = cairo_create (pDesktopBgSurface);
-			cairo_set_source_rgb (pCairoContext,
-				(double) pixels[0] / 255,
-				(double) pixels[1] / 255,
-				(double) pixels[2] / 255);
-			cairo_set_operator (pCairoContext, CAIRO_OPERATOR_SOURCE);
-			cairo_paint (pCairoContext);
-			cairo_destroy (pCairoContext);
-		}
-		else
-		{
-			double fWidth, fHeight;
-			cairo_surface_t *pBgSurface = cairo_dock_create_surface_from_pixbuf (pBgPixbuf,
-				1,
-				0,
-				0,
-				FALSE,
-				&fWidth,
-				&fHeight,
-				NULL, NULL);
-			
-			if (fWidth < gldi_desktop_get_width() || fHeight < gldi_desktop_get_height())  // pattern/color gradation
-			{
-				cd_debug ("c'est un degrade ou un motif (%dx%d)", (int) fWidth, (int) fHeight);
-				pDesktopBgSurface = cairo_dock_create_blank_surface (
-					gldi_desktop_get_width(),
-					gldi_desktop_get_height());
-				cairo_t *pCairoContext = cairo_create (pDesktopBgSurface);
-				
-				cairo_pattern_t *pPattern = cairo_pattern_create_for_surface (pBgSurface);
-				cd_return_val_if_fail (cairo_pattern_status (pPattern) == CAIRO_STATUS_SUCCESS, NULL);
-				cairo_pattern_set_extend (pPattern, CAIRO_EXTEND_REPEAT);
-				
-				cairo_set_source (pCairoContext, pPattern);
-				cairo_paint (pCairoContext);
-				
-				cairo_destroy (pCairoContext);
-				cairo_pattern_destroy (pPattern);
-				cairo_surface_destroy (pBgSurface);
-			}
-			else  // image
-			{
-				cd_debug ("c'est un fond d'ecran de taille %dx%d", (int) fWidth, (int) fHeight);
-				pDesktopBgSurface = pBgSurface;
-			}
-		}
-		
-		g_object_unref (pBgPixbuf);
-	}
-	return pDesktopBgSurface;
+	return cairo_dock_create_surface_from_xpixmap (Xid, iRootPixmapID, gldi_desktop_get_width(), gldi_desktop_get_height(), FALSE);
 }
 
 
@@ -1115,7 +1054,7 @@ static cairo_surface_t* _get_icon_surface (GldiWindowActor *actor, int iWidth, i
 static cairo_surface_t* _get_thumbnail_surface (GldiWindowActor *actor, int iWidth, int iHeight)
 {
 	GldiXWindowActor *xactor = (GldiXWindowActor *)actor;
-	return cairo_dock_create_surface_from_xpixmap (xactor->iBackingPixmap, iWidth, iHeight);
+	return cairo_dock_create_surface_from_xpixmap (xactor->Xid, xactor->iBackingPixmap, iWidth, iHeight, TRUE);
 }
 
 static GLuint _get_texture (GldiWindowActor *actor, int *pWidth, int *pHeight)
@@ -1481,7 +1420,7 @@ static void _update_polling_screen_edge (void)
 		if (s_iSidPollScreenEdge == 0)
 			s_iSidPollScreenEdge = g_timeout_add (MOUSE_POLLING_DT, (GSourceFunc) _cairo_dock_poll_screen_edge, NULL);
 	}
-	else
+	else if (s_iSidPollScreenEdge)
 	{
 		g_source_remove (s_iSidPollScreenEdge);
 		s_iSidPollScreenEdge = 0;

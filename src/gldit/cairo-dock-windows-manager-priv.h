@@ -85,8 +85,7 @@ cairo_surface_t* gldi_window_get_icon_surface (GldiWindowActor *actor, int iWidt
 *@param iWidth desired width of the surface
 *@param iHeight desired height of the surface
 *@return a cairo surface with the window contents or NULL if unavailable.
-* Note: the content is scaled to fit in the desired size (without distortion). On X11, this
-* function will typically not work for windows that render on the GPU.
+* Note: the content is scaled to fit in the desired size (without distortion).
 */
 cairo_surface_t* gldi_window_get_thumbnail_surface (GldiWindowActor *actor, int iWidth, int iHeight);
 

@@ -480,45 +480,6 @@ Pixmap cairo_dock_get_window_background_pixmap (Window Xid)
 	return iBgPixmapID;
 }
 
-GdkPixbuf *cairo_dock_get_pixbuf_from_pixmap (int XPixmapID, gboolean bAddAlpha)  // cette fonction est inspiree par celle de libwnck.
-{
-	//\__________________ On recupere la taille telle qu'elle est actuellement sur le serveur X.
-	Window root;  // inutile.
-	int x, y;  // inutile.
-	guint border_width;  // inutile.
-	guint iWidth, iHeight, iDepth;
-	if (! XGetGeometry (s_XDisplay,
-		XPixmapID, &root, &x, &y,
-		&iWidth, &iHeight, &border_width, &iDepth))
-		return NULL;
-	//g_print ("%s (%d) : %ux%ux%u (%d;%d)\n", __func__, XPixmapID, iWidth, iHeight, iDepth, x, y);
-
-	//\__________________ On recupere le drawable associe.
-	cairo_surface_t *surface = cairo_xlib_surface_create (s_XDisplay,
-		XPixmapID,
-		DefaultVisual(s_XDisplay, 0),
-		iWidth,
-		iHeight);
-	GdkPixbuf *pIconPixbuf = gdk_pixbuf_get_from_surface(surface,
-		0,
-		0,
-		iWidth,
-		iHeight);
-	cairo_surface_destroy(surface);
-	cd_return_val_if_fail (pIconPixbuf != NULL, NULL);
-
-	//\__________________ On lui ajoute un canal alpha si necessaire.
-	if (! gdk_pixbuf_get_has_alpha (pIconPixbuf) && bAddAlpha)
-	{
-		cd_debug ("  on lui ajoute de la transparence");
-		GdkPixbuf *tmp_pixbuf = gdk_pixbuf_add_alpha (pIconPixbuf, FALSE, 255, 255, 255);
-		g_object_unref (pIconPixbuf);
-		pIconPixbuf = tmp_pixbuf;
-	}
-	return pIconPixbuf;
-}
-
-
 void cairo_dock_set_nb_viewports (int iNbViewportX, int iNbViewportY)
 {
 	XEvent xClientMessage;
@@ -1332,6 +1293,76 @@ Window cairo_dock_get_active_xwindow (void)
 }
 
 
+static cairo_surface_t *_wrap_xpixmap_cairo (Pixmap Xid, Visual *pVis)
+{
+	//\__________________ On recupere la taille telle qu'elle est actuellement sur le serveur X.
+	Window root;  // inutile.
+	int x, y;  // inutile.
+	guint border_width;  // inutile.
+	guint iWidth, iHeight, iDepth;
+	if (! XGetGeometry (s_XDisplay, Xid, &root, &x, &y, &iWidth, &iHeight, &border_width, &iDepth) ||
+		iWidth == 0 || iHeight == 0)
+		return NULL;
+	//g_print ("%s (%d) : %ux%ux%u (%d;%d)\n", __func__, XPixmapID, iWidth, iHeight, iDepth, x, y);
+ 
+	//\__________________ On recupere le drawable associe.
+	cairo_surface_t *surface = NULL;
+	
+	/** This is a hack: we should supply a proper depth / format, but the Cairo API does not allow it
+	 * (despite internally being more flexible). So we special case depth == 1 ("bitmaps"), which work
+	 * with the below function, and for all other values, we hope that Cairo will luckily pick the
+	 * correct value (typically 24). */
+	if (iDepth == 1)
+		surface = cairo_xlib_surface_create_for_bitmap (s_XDisplay, Xid,
+			XScreenOfDisplay (s_XDisplay, DefaultScreen (s_XDisplay)), iWidth, iHeight);
+	else surface = cairo_xlib_surface_create (s_XDisplay, Xid,
+			pVis ? pVis : DefaultVisual(s_XDisplay, 0), iWidth, iHeight);
+	cd_return_val_if_fail (surface != NULL, NULL);
+	
+	cairo_status_t st = cairo_surface_status (surface);
+	if (st != CAIRO_STATUS_SUCCESS)
+	{
+		cd_warning ("Error creating cairo surface from pixmap: %s", cairo_status_to_string (st));
+		cairo_surface_destroy (surface);
+		return NULL;
+	}
+	
+	return surface;
+}
+
+static cairo_surface_t *_create_blank_surface (int iWidth, int iHeight)
+{
+	cairo_dock_X_display_scale = _get_scale_factor ();
+	cairo_surface_t *res = cairo_image_surface_create (CAIRO_FORMAT_ARGB32,
+		iWidth * cairo_dock_X_display_scale, iHeight * cairo_dock_X_display_scale);
+	if (!res || cairo_surface_status (res) != CAIRO_STATUS_SUCCESS)
+	{
+		if (res) cairo_surface_destroy (res);
+		return NULL;
+	}
+	cairo_surface_set_device_scale (res, cairo_dock_X_display_scale, cairo_dock_X_display_scale);
+	return res;
+}
+
+static void _setup_cairo_scale (cairo_t *ctx, int iWidth, int iHeight, int iNewWidth, int iNewHeight)
+{
+	double fScaleX = ((double)iNewWidth) / iWidth;
+	double fScaleY = ((double)iNewHeight) / iHeight;
+	double fXDelta = 0.0;
+	double fYDelta = 0.0;
+	
+	fScaleX = MIN (fScaleX, fScaleY);
+	fScaleY = fScaleX;
+	double W = fScaleX * iWidth;
+	double H = fScaleY * iHeight;
+	fXDelta = floor ((iNewWidth - W) / 2.0);
+	fYDelta = floor ((iNewHeight - H) / 2.0);
+	
+	cairo_rectangle (ctx, fXDelta, fYDelta, ceil (W), ceil (H));
+	cairo_clip (ctx);
+	cairo_translate (ctx, fXDelta, fYDelta);
+	cairo_scale (ctx, fScaleX, fScaleY);
+}
 
 cairo_surface_t *cairo_dock_create_surface_from_xwindow (Window Xid, int iWidth, int iHeight)
 {
@@ -1358,96 +1389,144 @@ cairo_surface_t *cairo_dock_create_surface_from_xwindow (Window Xid, int iWidth,
 			cd_debug ("  aucun WMHints");
 			return NULL;
 		}
-		//\__________________ On recupere les donnees dans un  pixbuf.
-		GdkPixbuf *pIconPixbuf = NULL;
+		
+		//\__________________ On recupere les donnees dans un  surface.
+		cairo_surface_t *pNewSurface = NULL;
 		if (pWMHints->flags & IconWindowHint)
 		{
 			Window XIconID = pWMHints->icon_window;
 			cd_debug ("  pas de _NET_WM_ICON, mais une fenetre (ID:%d)", XIconID);
 			Pixmap iPixmap = cairo_dock_get_window_background_pixmap (XIconID);
-			pIconPixbuf = cairo_dock_get_pixbuf_from_pixmap (iPixmap, TRUE);  /// A valider ...
+			pNewSurface = cairo_dock_create_surface_from_xpixmap (Xid, iPixmap, iWidth, iHeight, TRUE);
 		}
 		else if (pWMHints->flags & IconPixmapHint)
 		{
 			cd_debug ("  pas de _NET_WM_ICON, mais un pixmap");
-			Pixmap XPixmapID = pWMHints->icon_pixmap;
-			pIconPixbuf = cairo_dock_get_pixbuf_from_pixmap (XPixmapID, TRUE);
 
 			//\____________________ On lui applique le masque de transparence s'il existe.
 			if (pWMHints->flags & IconMaskHint)
 			{
+				XWindowAttributes attr;
+				XGetWindowAttributes (s_XDisplay, Xid, &attr);
+				Pixmap XPixmapID = pWMHints->icon_pixmap;
 				Pixmap XPixmapMaskID = pWMHints->icon_mask;
-				GdkPixbuf *pMaskPixbuf = cairo_dock_get_pixbuf_from_pixmap (XPixmapMaskID, FALSE);
-
-				int iNbChannels = gdk_pixbuf_get_n_channels (pIconPixbuf);
-				int iRowstride = gdk_pixbuf_get_rowstride (pIconPixbuf);
-				guchar *p, *pixels = gdk_pixbuf_get_pixels (pIconPixbuf);
-
-				int iNbChannelsMask = gdk_pixbuf_get_n_channels (pMaskPixbuf);
-				int iRowstrideMask = gdk_pixbuf_get_rowstride (pMaskPixbuf);
-				guchar *q, *pixelsMask = gdk_pixbuf_get_pixels (pMaskPixbuf);
-
-				int w = MIN (gdk_pixbuf_get_width (pIconPixbuf), gdk_pixbuf_get_width (pMaskPixbuf));
-				int h = MIN (gdk_pixbuf_get_height (pIconPixbuf), gdk_pixbuf_get_height (pMaskPixbuf));
-				int x, y;
-				for (y = 0; y < h; y ++)
+				cairo_surface_t *icon_surface = _wrap_xpixmap_cairo (XPixmapID, attr.visual);
+				cairo_surface_t *mask_surface = _wrap_xpixmap_cairo (XPixmapMaskID, attr.visual);
+				pNewSurface = (icon_surface && mask_surface) ? _create_blank_surface (iWidth, iHeight) : NULL;
+								
+				if (pNewSurface)
 				{
-					for (x = 0; x < w; x ++)
+					cairo_t *ctx = cairo_create (pNewSurface);
+					
+					_setup_cairo_scale (ctx,
+						cairo_xlib_surface_get_width (icon_surface),
+						cairo_xlib_surface_get_height (icon_surface),
+						iWidth, iHeight);
+					
+					if (cairo_xlib_surface_get_depth (icon_surface) == 1)
 					{
-						p = pixels + y * iRowstride + x * iNbChannels;
-						q = pixelsMask + y * iRowstrideMask + x * iNbChannelsMask;
-						if (q[0] == 0)
-							p[3] = 0;
-						else
-							p[3] = 255;
+						// icon is a bitmap, add a white background first
+						cairo_set_source_rgb (ctx, 1.0, 1.0, 1.0);
+						cairo_mask_surface (ctx, mask_surface, 0, 0);
+						cairo_fill (ctx);
+					}
+					else cairo_mask_surface (ctx, mask_surface, 0, 0);
+					cairo_rectangle (ctx, 0, 0, iWidth, iHeight);
+					cairo_set_source_surface (ctx, icon_surface, 0.0, 0.0);
+					cairo_fill (ctx);
+					
+					cairo_status_t st = cairo_status (ctx);
+					cairo_destroy (ctx);
+					if (st != CAIRO_STATUS_SUCCESS)
+					{
+						cd_warning ("Cannot copy pixmap data: %s", cairo_status_to_string (st));
+						cairo_surface_destroy (pNewSurface);
+						pNewSurface = NULL;
 					}
 				}
-
-				g_object_unref (pMaskPixbuf);
+				
+				if (icon_surface) cairo_surface_destroy (icon_surface);
+				if (mask_surface) cairo_surface_destroy (mask_surface);
+			}
+			else
+			{
+				Pixmap XPixmapID = pWMHints->icon_pixmap;
+				pNewSurface = cairo_dock_create_surface_from_xpixmap (Xid, XPixmapID, iWidth, iHeight, TRUE);
 			}
 		}
 		XFree (pWMHints);
 
-		//\____________________ On cree la surface.
-		if (pIconPixbuf != NULL)
-		{
-			double fWidth, fHeight;
-			cairo_surface_t *pNewSurface = cairo_dock_create_surface_from_pixbuf (pIconPixbuf,
-				1.,
-				iWidth,
-				iHeight,
-				CAIRO_DOCK_KEEP_RATIO | CAIRO_DOCK_FILL_SPACE,
-				&fWidth,
-				&fHeight,
-				NULL, NULL);
-
-			g_object_unref (pIconPixbuf);
-			return pNewSurface;
-		}
-		return NULL;
+		return pNewSurface;
 	}
 }
 
-cairo_surface_t *cairo_dock_create_surface_from_xpixmap (Pixmap Xid, int iWidth, int iHeight)
+cairo_surface_t *cairo_dock_create_surface_from_xpixmap (Window XidWin, Pixmap Xid, int iWidth, int iHeight, gboolean bScale)
 {
-	cd_return_val_if_fail (Xid > 0, NULL);
-	GdkPixbuf *pPixbuf = cairo_dock_get_pixbuf_from_pixmap (Xid, TRUE);
-	if (pPixbuf == NULL)
-	{
-		cd_warning ("No thumbnail available.\nEither the WM doesn't support this explicitly, or the window was minimized when the dock has been launched.");
+	cd_return_val_if_fail (Xid > 0 && iWidth > 0 && iHeight > 0, NULL);
+	
+	XWindowAttributes attr;
+	if (XidWin) XGetWindowAttributes (s_XDisplay, XidWin, &attr);
+		
+	cairo_surface_t *surface = _wrap_xpixmap_cairo (Xid, XidWin ? attr.visual : NULL);
+	if (!surface) return NULL; // warning already shown
+	
+	// copy to a cairo surface
+	cairo_surface_t *res = _create_blank_surface (iWidth, iHeight);
+	if (!res) {
+		cairo_surface_destroy (surface);
 		return NULL;
 	}
+	cairo_t *ctx = cairo_create (res);
 	
-	cd_debug ("window pixmap : %dx%d", gdk_pixbuf_get_width (pPixbuf), gdk_pixbuf_get_height (pPixbuf));
-	double fWidth, fHeight;
-	cairo_surface_t *pSurface = cairo_dock_create_surface_from_pixbuf (pPixbuf,
-		1.,
-		iWidth, iHeight,
-		CAIRO_DOCK_KEEP_RATIO | CAIRO_DOCK_FILL_SPACE,  // on conserve le ratio de la fenetre, tout en gardant la taille habituelle des icones d'appli.
-		&fWidth, &fHeight,
-		NULL, NULL);
-	g_object_unref (pPixbuf);
-	return pSurface;
+	if (bScale)
+	{
+		_setup_cairo_scale (ctx, cairo_xlib_surface_get_width (surface),
+			cairo_xlib_surface_get_height (surface), iWidth, iHeight);
+		if (cairo_xlib_surface_get_depth (surface) == 1)
+		{
+			// need to add a white background first (surface is a mask of black pixels)
+			cairo_set_source_rgb (ctx, 1.0, 1.0, 1.0);
+			cairo_paint (ctx);
+			cairo_set_source_surface (ctx, surface, 0, 0);
+			cairo_paint (ctx);
+		}
+		else
+		{
+			cairo_set_source_surface (ctx, surface, 0, 0);
+			cairo_paint (ctx);
+		}
+	}
+	else
+	{
+		// note: here, we don't expect depth == 1 (we end up here only from _get_desktop_bg_surface())
+		cairo_pattern_t *pPattern = cairo_pattern_create_for_surface (surface);
+		if (cairo_pattern_status (pPattern) != CAIRO_STATUS_SUCCESS)
+		{
+			cd_warning ("Cannot create pattern from pixmap data: %s", cairo_pattern_status (pPattern));
+			cairo_surface_destroy (res);
+			cairo_destroy (ctx);
+			cairo_pattern_destroy (pPattern);
+			return NULL;
+		}
+		
+		cairo_pattern_set_extend (pPattern, CAIRO_EXTEND_REPEAT);
+		cairo_set_source (ctx, pPattern);
+		cairo_paint (ctx);
+		cairo_pattern_destroy (pPattern);
+	}
+	
+	cairo_status_t st = cairo_status (ctx);
+	cairo_destroy (ctx);
+	cairo_surface_destroy (surface);
+	
+	if (st != CAIRO_STATUS_SUCCESS)
+	{
+		cd_warning ("Cannot copy pixmap data: %s", cairo_status_to_string (st));
+		cairo_surface_destroy (res);
+		res = NULL;
+	}
+	
+	return res;
 }
 
 
