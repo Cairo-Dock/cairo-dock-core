@@ -18,12 +18,12 @@ msgstr ""
 "X-Generator: Launchpad (build 2b2e09fee12efee48836b36f2ca9a800f38d982a)\n"
 
 #: ../src/cairo-dock-gui-advanced.c:121 ../src/cairo-dock-widget-plugins.c:164
-#: ../data/messages:269
+#: ../data/messages:277
 msgid "Behaviour"
 msgstr "ພຶດຕິກຳ"
 
-#: ../src/cairo-dock-gui-advanced.c:122 ../data/messages:113
-#: ../data/messages:849 ../data/messages:887 ../data/messages:959
+#: ../src/cairo-dock-gui-advanced.c:122 ../data/messages:117
+#: ../data/messages:869 ../data/messages:907 ../data/messages:979
 msgid "Appearance"
 msgstr "ໜ້າຕາ"
 
@@ -45,7 +45,7 @@ msgstr "ອຸປະກອນເສີມ"
 
 #: ../src/cairo-dock-gui-advanced.c:127 ../src/cairo-dock-gui-advanced.c:1526
 #: ../src/cairo-dock-gui-advanced.c:1527 ../src/cairo-dock-widget-plugins.c:154
-#: ../data/messages:119 ../data/messages:373 ../data/messages:891
+#: ../data/messages:123 ../data/messages:381 ../data/messages:911
 msgid "System"
 msgstr "ລະບົບ"
 
@@ -53,8 +53,8 @@ msgstr "ລະບົບ"
 msgid "Fun"
 msgstr "ເພື່ອຄວາມບັນເທີງ"
 
-#: ../src/cairo-dock-gui-advanced.c:129 ../src/cairo-dock-gui-advanced.c:1803
-#: ../src/gldit/cairo-dock-gui-factory.c:786
+#: ../src/cairo-dock-gui-advanced.c:129 ../src/cairo-dock-gui-advanced.c:1806
+#: ../src/gldit/cairo-dock-gui-factory.c:790
 msgid "All"
 msgstr "ທັງໝົດ"
 
@@ -77,7 +77,7 @@ msgid "Set the position of the main dock."
 msgstr "ຕັ້ງຕຳແໜ່ງຂອງດັອກຫຼັກ."
 
 #: ../src/cairo-dock-gui-advanced.c:1492 ../src/cairo-dock-gui-advanced.c:1493
-#: ../Help/data/messages:281 ../data/messages:153
+#: ../Help/data/messages:281 ../data/messages:157
 msgid "Position"
 msgstr "ຕຳແໜ່ງ"
 
@@ -92,7 +92,7 @@ msgstr ""
 " ຕັ້ງຄ່າວິທີການເຂົ້າເຖິງດັອກ ແລະ ດັອກຍ່ອຍຂອງທ່ານ!"
 
 #: ../src/cairo-dock-gui-advanced.c:1501 ../src/cairo-dock-gui-advanced.c:1502
-#: ../src/cairo-dock-user-menu.c:2149 ../Help/data/messages:299
+#: ../src/cairo-dock-user-menu.c:2132 ../Help/data/messages:299
 msgid "Visibility"
 msgstr "ການເບິ່ງເຫັນ"
 
@@ -101,7 +101,7 @@ msgid "Display and interact with currently open windows."
 msgstr "ສະແດງ ແລະ ໂຕ້ຕອບກັບໜ້າຕ່າງທີ່ກຳລັງເປີດຢູ່."
 
 #: ../src/cairo-dock-gui-advanced.c:1510 ../src/cairo-dock-gui-advanced.c:1511
-#: ../Help/data/messages:41 ../data/messages:65
+#: ../Help/data/messages:41 ../data/messages:69
 msgid "Taskbar"
 msgstr "ແຖບໜ້າວຽກ"
 
@@ -109,7 +109,7 @@ msgstr "ແຖບໜ້າວຽກ"
 msgid "Define all the keyboard shortcuts currently available."
 msgstr "ກຳນົດປຸ່ມລັດທັງໝົດທີ່ມີຢູ່ໃນປັດຈຸບັນ."
 
-#: ../src/cairo-dock-gui-advanced.c:1519 ../data/messages:149
+#: ../src/cairo-dock-gui-advanced.c:1519 ../data/messages:153
 msgid "Shortkeys"
 msgstr "ປຸ່ມລັດ"
 
@@ -117,54 +117,54 @@ msgstr "ປຸ່ມລັດ"
 msgid "All of the parameters you will never want to tweak."
 msgstr "ພາຣາມິເຕີທັງໝົດທີ່ທ່ານຈະບໍ່ຕ້ອງການປັບແຕ່ງ."
 
-#: ../src/cairo-dock-gui-advanced.c:1537
+#: ../src/cairo-dock-gui-advanced.c:1540
 msgid "Configure the global style."
 msgstr "ຕັ້ງຄ່າຮູບແບບລວມ."
 
-#: ../src/cairo-dock-gui-advanced.c:1538 ../src/cairo-dock-gui-advanced.c:1539
-#: ../data/messages:115 ../data/messages:117 ../data/messages:465
-#: ../data/messages:555 ../data/messages:703 ../data/messages:745
-#: ../data/messages:817 ../data/messages:851 ../data/messages:885
-#: ../data/messages:889
+#: ../src/cairo-dock-gui-advanced.c:1541 ../src/cairo-dock-gui-advanced.c:1542
+#: ../data/messages:119 ../data/messages:121 ../data/messages:481
+#: ../data/messages:575 ../data/messages:723 ../data/messages:765
+#: ../data/messages:837 ../data/messages:871 ../data/messages:905
+#: ../data/messages:909
 msgid "Style"
 msgstr "ຮູບແບບ"
 
-#: ../src/cairo-dock-gui-advanced.c:1546
+#: ../src/cairo-dock-gui-advanced.c:1549
 msgid "Configure docks appearance."
 msgstr "ຕັ້ງຄ່າໜ້າຕາຂອງດັອກ."
 
-#: ../src/cairo-dock-gui-advanced.c:1547 ../Help/data/messages:75
+#: ../src/cairo-dock-gui-advanced.c:1550 ../Help/data/messages:75
 msgid "Docks"
 msgstr "ດັອກ"
 
-#: ../src/cairo-dock-gui-advanced.c:1548 ../data/messages:463
-#: ../data/messages:985
+#: ../src/cairo-dock-gui-advanced.c:1551 ../data/messages:479
+#: ../data/messages:1005
 msgid "Background"
 msgstr "ພື້ນຫຼັງ"
 
-#: ../src/cairo-dock-gui-advanced.c:1549 ../data/messages:141
-#: ../data/messages:531 ../data/messages:979
+#: ../src/cairo-dock-gui-advanced.c:1552 ../data/messages:145
+#: ../data/messages:551 ../data/messages:999
 msgid "Views"
 msgstr "ຈຳນວນຄົນເບິ່ງ"
 
-#: ../src/cairo-dock-gui-advanced.c:1557
+#: ../src/cairo-dock-gui-advanced.c:1560
 msgid "Configure text bubble appearance."
 msgstr "ຕັ້ງຄ່າໜ້າຕາຂອງກ່ອງຂໍ້ຄວາມ."
 
-#: ../src/cairo-dock-gui-advanced.c:1558 ../src/cairo-dock-gui-advanced.c:1559
+#: ../src/cairo-dock-gui-advanced.c:1561 ../src/cairo-dock-gui-advanced.c:1562
 msgid "Dialog boxes and Menus"
 msgstr "ກ່ອງໂຕ້ຕອບ ແລະ ເມນູ"
 
-#: ../src/cairo-dock-gui-advanced.c:1566
+#: ../src/cairo-dock-gui-advanced.c:1569
 msgid "Applets can be displayed on your desktop as widgets."
 msgstr "ແອັບເລັດສາມາດສະແດງເທິງເດັສທັອບຂອງທ່ານເປັນວິດເຈັດໄດ້."
 
-#: ../src/cairo-dock-gui-advanced.c:1567 ../src/cairo-dock-gui-advanced.c:1568
-#: ../Help/data/messages:85 ../data/messages:593
+#: ../src/cairo-dock-gui-advanced.c:1570 ../src/cairo-dock-gui-advanced.c:1571
+#: ../Help/data/messages:85 ../data/messages:613
 msgid "Desklets"
 msgstr "ເດສເລັດ"
 
-#: ../src/cairo-dock-gui-advanced.c:1575
+#: ../src/cairo-dock-gui-advanced.c:1578
 msgid ""
 "All about icons:\n"
 " size, reflection, icon theme,..."
@@ -172,101 +172,101 @@ msgstr ""
 "ທຸກຢ່າງກ່ຽວກັບໄອຄອນ:\n"
 " ຂະໜາດ, ການສະທ້ອນ, ທີມໄອຄອນ,..."
 
-#: ../src/cairo-dock-gui-advanced.c:1576 ../src/cairo-dock-gui-advanced.c:1577
-#: ../Help/data/messages:11 ../data/messages:125 ../data/messages:649
-#: ../data/messages:961
+#: ../src/cairo-dock-gui-advanced.c:1579 ../src/cairo-dock-gui-advanced.c:1580
+#: ../Help/data/messages:11 ../data/messages:129 ../data/messages:669
+#: ../data/messages:981
 msgid "Icons"
 msgstr "ໄອຄອນ"
 
-#: ../src/cairo-dock-gui-advanced.c:1578 ../data/messages:741
+#: ../src/cairo-dock-gui-advanced.c:1581 ../data/messages:761
 msgid "Indicators"
 msgstr "ຕົວຊີ້ບອກ"
 
-#: ../src/cairo-dock-gui-advanced.c:1586
+#: ../src/cairo-dock-gui-advanced.c:1589
 msgid "Define icon caption and quick-info style."
 msgstr "ກຳນົດຮູບແບບຄຳບັນຍາຍໄອຄອນ ແລະ ຂໍ້ມູນດ່ວນ."
 
-#: ../src/cairo-dock-gui-advanced.c:1587 ../src/cairo-dock-gui-advanced.c:1588
+#: ../src/cairo-dock-gui-advanced.c:1590 ../src/cairo-dock-gui-advanced.c:1591
 msgid "Captions"
 msgstr "ຄຳບັນຍາຍ"
 
-#: ../src/cairo-dock-gui-advanced.c:1595
+#: ../src/cairo-dock-gui-advanced.c:1598
 msgid "Try new themes and save your theme."
 msgstr "ລອງໃຊ້ທີມໃໝ່ ແລະ ບັນທຶກທີມຂອງທ່ານ."
 
-#: ../src/cairo-dock-gui-advanced.c:1596 ../src/cairo-dock-gui-simple.c:115
+#: ../src/cairo-dock-gui-advanced.c:1599 ../src/cairo-dock-gui-simple.c:115
 #: ../src/cairo-dock-gui-simple.c:117
 msgid "Themes"
 msgstr "ທີມ"
 
-#: ../src/cairo-dock-gui-advanced.c:1602
+#: ../src/cairo-dock-gui-advanced.c:1605
 msgid "Current items in your dock(s)."
 msgstr "ລາຍການປັດຈຸບັນໃນດັອກຂອງທ່ານ."
 
-#: ../src/cairo-dock-gui-advanced.c:1603 ../src/cairo-dock-gui-simple.c:91
+#: ../src/cairo-dock-gui-advanced.c:1606 ../src/cairo-dock-gui-simple.c:91
 #: ../src/cairo-dock-gui-simple.c:93
 msgid "Current items"
 msgstr "ລາຍການປັດຈຸບັນ"
 
-#: ../src/cairo-dock-gui-advanced.c:1726
+#: ../src/cairo-dock-gui-advanced.c:1729
 msgid "Filter"
 msgstr "ກັ່ນຕອງ"
 
-#: ../src/cairo-dock-gui-advanced.c:1765
+#: ../src/cairo-dock-gui-advanced.c:1768
 msgid "All words"
 msgstr "ທຸກຄຳສັບ"
 
-#: ../src/cairo-dock-gui-advanced.c:1766
+#: ../src/cairo-dock-gui-advanced.c:1769
 msgid "Highlighted words"
 msgstr "ຄຳສັບທີ່ເນັ້ນ"
 
-#: ../src/cairo-dock-gui-advanced.c:1767
+#: ../src/cairo-dock-gui-advanced.c:1770
 msgid "Hide others"
 msgstr "ເຊື່ອງອັນອື່ນ"
 
-#: ../src/cairo-dock-gui-advanced.c:1768
+#: ../src/cairo-dock-gui-advanced.c:1771
 msgid "Search in description"
 msgstr "ຄົ້ນຫາໃນຄຳອະທິບາຍ"
 
-#: ../src/cairo-dock-gui-advanced.c:1772
+#: ../src/cairo-dock-gui-advanced.c:1775
 msgid "Hide disabled"
 msgstr "ເຊື່ອງອັນທີ່ປິດໃຊ້ງານ"
 
-#: ../src/cairo-dock-gui-advanced.c:1781
+#: ../src/cairo-dock-gui-advanced.c:1784
 msgid "Categories"
 msgstr "ປະເພດ"
 
-#: ../src/cairo-dock-gui-advanced.c:1878
+#: ../src/cairo-dock-gui-advanced.c:1881
 msgid "Enable this module"
 msgstr "ເປີດໃຊ້ໂມດູນນີ້"
 
-#: ../src/cairo-dock-gui-advanced.c:1905 ../src/cairo-dock-gui-simple.c:204
-#: ../src/cairo-dock-user-menu.c:197 ../src/cairo-dock-user-menu.c:1990
-#: ../src/cairo-dock-user-menu.c:1992 ../data/messages:345
+#: ../src/cairo-dock-gui-advanced.c:1908 ../src/cairo-dock-gui-simple.c:204
+#: ../src/cairo-dock-user-menu.c:197 ../src/cairo-dock-user-menu.c:1973
+#: ../src/cairo-dock-user-menu.c:1975 ../data/messages:353
 msgid "Close"
 msgstr "ປິດ"
 
-#: ../src/cairo-dock-gui-advanced.c:1913
+#: ../src/cairo-dock-gui-advanced.c:1916
 msgid "Back"
 msgstr "ກັບ"
 
-#: ../src/cairo-dock-gui-advanced.c:1921 ../src/cairo-dock-gui-simple.c:212
+#: ../src/cairo-dock-gui-advanced.c:1924 ../src/cairo-dock-gui-simple.c:212
 msgid "Apply"
 msgstr "ນຳໃຊ້"
 
-#: ../src/cairo-dock-gui-advanced.c:1937
+#: ../src/cairo-dock-gui-advanced.c:1940
 msgid "More applets"
 msgstr "ແອັບເລັດເພີ່ມເຕີມ"
 
-#: ../src/cairo-dock-gui-advanced.c:1938
+#: ../src/cairo-dock-gui-advanced.c:1941
 msgid "Get more applets online !"
 msgstr "ຮັບແອັບເລັດເພີ່ມເຕີມທາງອອນລາຍ!"
 
-#: ../src/cairo-dock-gui-advanced.c:2030 ../src/cairo-dock-gui-simple.c:355
+#: ../src/cairo-dock-gui-advanced.c:2033 ../src/cairo-dock-gui-simple.c:355
 msgid "Cairo-Dock configuration"
 msgstr "ການຕັ້ງຄ່າ Cairo-Dock"
 
-#: ../src/cairo-dock-gui-advanced.c:2609
+#: ../src/cairo-dock-gui-advanced.c:2612
 msgid "Simple Mode"
 msgstr "ໂໝດງ່າຍ"
 
@@ -324,7 +324,7 @@ msgstr "ເວັບໄຊການພັດທະນາ"
 msgid "Find the latest version of Cairo-Dock here !"
 msgstr "ຊອກຫາ Cairo-Dock ເວີຊັນຫຼ້າສຸດໄດ້ທີ່ນີ້!"
 
-#: ../src/cairo-dock-user-menu.c:232 ../src/cairo-dock-user-menu.c:1140
+#: ../src/cairo-dock-user-menu.c:232 ../src/cairo-dock-user-menu.c:1123
 #: ../src/cairo-dock-widget-plugins.c:280
 msgid "Get more applets!"
 msgstr "ຮັບແອັບເລັດເພີ່ມເຕີມ!"
@@ -424,15 +424,15 @@ msgstr "ຂອບໃຈ"
 msgid "Technical info"
 msgstr "ຂໍ້ມູນດ້ານເຕັກນິກ"
 
-#: ../src/cairo-dock-user-menu.c:445
+#: ../src/cairo-dock-user-menu.c:424
 msgid "Quit Cairo-Dock?"
 msgstr "ອອກຈາກ Cairo-Dock ບໍ່?"
 
-#: ../src/cairo-dock-user-menu.c:475 ../src/cairo-dock-user-menu.c:619
+#: ../src/cairo-dock-user-menu.c:454 ../src/cairo-dock-user-menu.c:598
 msgid "Separator"
 msgstr "ຕົວຂັ້ນ"
 
-#: ../src/cairo-dock-user-menu.c:581
+#: ../src/cairo-dock-user-menu.c:560
 msgid ""
 "The new dock has been created.\n"
 "Now move some launchers or applets into it by right-clicking on the icon -> "
@@ -441,32 +441,32 @@ msgstr ""
 "ດັອກໃໝ່ໄດ້ຖືກສ້າງຂຶ້ນແລ້ວ.\n"
 " ຕອນນີ້ຍ້າຍຕົວເປີດ ຫຼື ແອັບເລັດບາງອັນເຂົ້າໄປໃນນັ້ນໂດຍການຄລິກຂວາໃສ່ໄອຄອນ -> ຍ້າຍໄປດັອກອື່ນ"
 
-#: ../src/cairo-dock-user-menu.c:613
+#: ../src/cairo-dock-user-menu.c:592
 msgid "Add"
 msgstr "ເພີ່ມ"
 
-#: ../src/cairo-dock-user-menu.c:615
+#: ../src/cairo-dock-user-menu.c:594
 msgid "Sub-dock"
 msgstr "ດັອກຍ່ອຍ"
 
-#: ../src/cairo-dock-user-menu.c:617
+#: ../src/cairo-dock-user-menu.c:596
 msgid "Main dock"
 msgstr "ດັອກຫຼັກ"
 
-#: ../src/cairo-dock-user-menu.c:621
+#: ../src/cairo-dock-user-menu.c:600
 msgid "Custom launcher"
 msgstr "ຕົວເປີດແບບກຳນົດເອງ"
 
-#: ../src/cairo-dock-user-menu.c:622
+#: ../src/cairo-dock-user-menu.c:601
 msgid ""
 "Usually you would drag a launcher from the menu and drop it on the dock."
 msgstr "ໂດຍປົກກະຕິແລ້ວທ່ານຈະລາກຕົວເປີດຈາກເມນູແລ້ວວາງລົງໃສ່ດັອກ."
 
-#: ../src/cairo-dock-user-menu.c:625
+#: ../src/cairo-dock-user-menu.c:604
 msgid "Applet"
 msgstr "ແອັບເລັດ"
 
-#: ../src/cairo-dock-user-menu.c:642
+#: ../src/cairo-dock-user-menu.c:621
 msgid ""
 "Do you want to re-dispatch the icons contained inside this container into "
 "the dock?\n"
@@ -475,20 +475,20 @@ msgstr ""
 "ທ່ານຕ້ອງການແຈກຢາຍໄອຄອນທີ່ຢູ່ໃນຄອນເທນເນີນີ້ຄືນໃໝ່ໃສ່ດັອກບໍ່?\n"
 " (ຖ້າບໍ່ດັ່ງນັ້ນພວກມັນຈະຖືກທຳລາຍ)"
 
-#: ../src/cairo-dock-user-menu.c:665
+#: ../src/cairo-dock-user-menu.c:644
 msgid "separator"
 msgstr "ຕົວຂັ້ນ"
 
-#: ../src/cairo-dock-user-menu.c:669
+#: ../src/cairo-dock-user-menu.c:648
 #, c-format
 msgid "You're about to remove this icon (%s) from the dock. Are you sure?"
 msgstr "ທ່ານກຳລັງຈະລຶບໄອຄອນນີ້ (%s) ອອກຈາກດັອກ. ທ່ານແນ່ໃຈບໍ່?"
 
-#: ../src/cairo-dock-user-menu.c:685
+#: ../src/cairo-dock-user-menu.c:664
 msgid "Sorry, this icon doesn't have a configuration file."
 msgstr "ຂໍອະໄພ, ໄອຄອນນີ້ບໍ່ມີໄຟລ໌ການຕັ້ງຄ່າ."
 
-#: ../src/cairo-dock-user-menu.c:725
+#: ../src/cairo-dock-user-menu.c:704
 msgid ""
 "The new dock has been created.\n"
 "You can customize it by right-clicking on it -> cairo-dock -> configure this "
@@ -497,15 +497,15 @@ msgstr ""
 "ດັອກໃໝ່ໄດ້ຖືກສ້າງຂຶ້ນແລ້ວ.\n"
 " ທ່ານສາມາດປັບແຕ່ງມັນໄດ້ໂດຍການຄລິກຂວາໃສ່ມັນ -> cairo-dock -> ຕັ້ງຄ່າດັອກນີ້."
 
-#: ../src/cairo-dock-user-menu.c:731
+#: ../src/cairo-dock-user-menu.c:710
 msgid "Move to another dock"
 msgstr "ຍ້າຍໄປດັອກອື່ນ"
 
-#: ../src/cairo-dock-user-menu.c:733 ../src/gldit/cairo-dock-gui-factory.c:1213
+#: ../src/cairo-dock-user-menu.c:712 ../src/gldit/cairo-dock-gui-factory.c:1218
 msgid "New main dock"
 msgstr "ດັອກຫຼັກໃໝ່"
 
-#: ../src/cairo-dock-user-menu.c:801
+#: ../src/cairo-dock-user-menu.c:780
 msgid ""
 "Sorry, couldn't find the corresponding description file.\n"
 "Consider dragging and dropping the launcher from the Applications Menu."
@@ -513,102 +513,102 @@ msgstr ""
 "ຂໍອະໄພ, ບໍ່ພົບໄຟລ໌ຄຳອະທິບາຍທີ່ກ່ຽວຂ້ອງ.\n"
 " ລອງລາກແລະວາງຕົວເປີດຈາກເມນູແອັບພລິເຄຊັນ."
 
-#: ../src/cairo-dock-user-menu.c:850
+#: ../src/cairo-dock-user-menu.c:829
 #, c-format
 msgid "You're about to remove this applet (%s) from the dock. Are you sure?"
 msgstr "ທ່ານກຳລັງຈະລຶບແອັບເລັດນີ້ (%s) ອອກຈາກດັອກ. ທ່ານແນ່ໃຈບໍ່?"
 
-#: ../src/cairo-dock-user-menu.c:923 ../src/gldit/cairo-dock-gui-factory.c:749
+#: ../src/cairo-dock-user-menu.c:906 ../src/gldit/cairo-dock-gui-factory.c:753
 msgid "Pick up an image"
 msgstr "ເລືອກຮູບພາບ"
 
-#: ../src/cairo-dock-user-menu.c:926 ../src/gldit/cairo-dock-gui-factory.c:752
+#: ../src/cairo-dock-user-menu.c:909 ../src/gldit/cairo-dock-gui-factory.c:756
 msgid "Ok"
 msgstr "ຕົກລົງ"
 
-#: ../src/cairo-dock-user-menu.c:928 ../src/cairo-dock-widget-shortkeys.c:131
+#: ../src/cairo-dock-user-menu.c:911 ../src/cairo-dock-widget-shortkeys.c:131
 #: ../src/cairo-dock-widget-themes.c:236
-#: ../src/gldit/cairo-dock-gui-factory.c:754
+#: ../src/gldit/cairo-dock-gui-factory.c:758
 msgid "Cancel"
 msgstr "ຍົກເລີກ"
 
-#: ../src/cairo-dock-user-menu.c:940 ../src/gldit/cairo-dock-gui-factory.c:793
-#: ../data/messages:469 ../data/messages:475 ../data/messages:749
-#: ../data/messages:991
+#: ../src/cairo-dock-user-menu.c:923 ../src/gldit/cairo-dock-gui-factory.c:797
+#: ../data/messages:485 ../data/messages:491 ../data/messages:769
+#: ../data/messages:1011
 msgid "Image"
 msgstr "ຮູບພາບ"
 
-#: ../src/cairo-dock-user-menu.c:1021 ../src/cairo-dock-user-menu.c:1103
+#: ../src/cairo-dock-user-menu.c:1004 ../src/cairo-dock-user-menu.c:1086
 msgid "This will (un)lock the position of the icons."
 msgstr "ການກະທຳນີ້ຈະ (ປົດ)ລັອກຕຳແໜ່ງຂອງໄອຄອນ."
 
-#: ../src/cairo-dock-user-menu.c:1054
+#: ../src/cairo-dock-user-menu.c:1037
 msgid "Configure"
 msgstr "ຕັ້ງຄ່າ"
 
-#: ../src/cairo-dock-user-menu.c:1056
+#: ../src/cairo-dock-user-menu.c:1039
 msgid "Configure behaviour, appearance, and applets."
 msgstr "ຕັ້ງຄ່າພຶດຕິກຳ, ໜ້າຕາ, ແລະ ແອັບເລັດ."
 
-#: ../src/cairo-dock-user-menu.c:1064
+#: ../src/cairo-dock-user-menu.c:1047
 msgid "Configure this dock"
 msgstr "ຕັ້ງຄ່າດັອກນີ້"
 
-#: ../src/cairo-dock-user-menu.c:1066
+#: ../src/cairo-dock-user-menu.c:1049
 msgid "Customize the position, visibility and appearance of this main dock."
 msgstr "ປັບແຕ່ງຕຳແໜ່ງ, ການເບິ່ງເຫັນ ແລະ ໜ້າຕາຂອງດັອກຫຼັກນີ້."
 
-#: ../src/cairo-dock-user-menu.c:1069
+#: ../src/cairo-dock-user-menu.c:1052
 msgid "Delete this dock"
 msgstr "ລຶບດັອກນີ້"
 
-#: ../src/cairo-dock-user-menu.c:1080
+#: ../src/cairo-dock-user-menu.c:1063
 msgid "Manage themes"
 msgstr "ຈັດການທີມ"
 
-#: ../src/cairo-dock-user-menu.c:1082
+#: ../src/cairo-dock-user-menu.c:1065
 msgid ""
 "Choose from amongst many themes on the server or save your current theme."
 msgstr "ເລືອກຈາກຫຼາຍໆທີມໃນເຊີບເວີ ຫຼື ບັນທຶກທີມປັດຈຸບັນຂອງທ່ານ."
 
-#: ../src/cairo-dock-user-menu.c:1096
+#: ../src/cairo-dock-user-menu.c:1079
 msgid "Lock icons position"
 msgstr "ລັອກຕຳແໜ່ງໄອຄອນ"
 
-#: ../src/cairo-dock-user-menu.c:1110
+#: ../src/cairo-dock-user-menu.c:1093
 msgid "Quick-Hide"
 msgstr "ເຊື່ອງດ່ວນ"
 
-#: ../src/cairo-dock-user-menu.c:1112
+#: ../src/cairo-dock-user-menu.c:1095
 msgid "This will hide the dock until you hover over it with the mouse."
 msgstr "ການກະທຳນີ້ຈະເຊື່ອງດັອກໄວ້ຈົນກວ່າທ່ານຈະເລື່ອນເມົ້າໄປເທິງມັນ."
 
-#: ../src/cairo-dock-user-menu.c:1128
+#: ../src/cairo-dock-user-menu.c:1111
 msgid "Launch Cairo-Dock on startup"
 msgstr "ເປີດ Cairo-Dock ເມື່ອເລີ່ມລະບົບ"
 
-#: ../src/cairo-dock-user-menu.c:1142
+#: ../src/cairo-dock-user-menu.c:1125
 msgid "Third-party applets provide integration with many programs, like Pidgin"
 msgstr "ແອັບເລັດຂອງບຸກຄົນທີສາມໃຫ້ການເຊື່ອມໂຍງກັບຫຼາຍໂປຣແກຣມ, ເຊັ່ນ Pidgin"
 
-#: ../src/cairo-dock-user-menu.c:1148 ../Help/src/applet-init.c:28
+#: ../src/cairo-dock-user-menu.c:1131 ../Help/src/applet-init.c:28
 #: ../Help/src/applet-notifications.c:101
 msgid "Help"
 msgstr "ຊ່ວຍເຫຼືອ"
 
-#: ../src/cairo-dock-user-menu.c:1150
+#: ../src/cairo-dock-user-menu.c:1133
 msgid "There are no problems, only solutions (and a lot of useful hints!)"
 msgstr "ບໍ່ມີບັນຫາ, ມີແຕ່ທາງອອກ (ແລະ ຄຳແນະນຳທີ່ເປັນປະໂຫຍດຫຼາຍຢ່າງ!)"
 
-#: ../src/cairo-dock-user-menu.c:1156
+#: ../src/cairo-dock-user-menu.c:1139
 msgid "About"
 msgstr "ກ່ຽວກັບ"
 
-#: ../src/cairo-dock-user-menu.c:1166
+#: ../src/cairo-dock-user-menu.c:1149
 msgid "Quit"
 msgstr "ອອກ"
 
-#: ../src/cairo-dock-user-menu.c:1168
+#: ../src/cairo-dock-user-menu.c:1151
 msgid ""
 "You're using a Cairo-Dock Session!\n"
 "It's not advised to quit the dock but you can press Shift to unlock this "
@@ -617,205 +617,205 @@ msgstr ""
 "ທ່ານກຳລັງໃຊ້ເຊດຊັນຂອງ Cairo-Dock!\n"
 " ບໍ່ແນະນຳໃຫ້ອອກຈາກດັອກ ແຕ່ທ່ານສາມາດກົດ Shift ເພື່ອປົດລັອກລາຍການເມນູນີ້ໄດ້."
 
-#: ../src/cairo-dock-user-menu.c:1200 ../src/cairo-dock-user-menu.c:1213
+#: ../src/cairo-dock-user-menu.c:1183 ../src/cairo-dock-user-menu.c:1196
 msgid "Launch a new (Shift+clic)"
 msgstr "ເປີດໃໝ່ (Shift+ຄລິກ)"
 
-#: ../src/cairo-dock-user-menu.c:1205 ../src/cairo-dock-user-menu.c:1287
+#: ../src/cairo-dock-user-menu.c:1188 ../src/cairo-dock-user-menu.c:1270
 msgid "Applet's handbook"
 msgstr "ຄູ່ມືຂອງແອັບເລັດ"
 
-#: ../src/cairo-dock-user-menu.c:1220 ../src/cairo-dock-user-menu.c:1266
+#: ../src/cairo-dock-user-menu.c:1203 ../src/cairo-dock-user-menu.c:1249
 msgid "Edit"
 msgstr "ແກ້ໄຂ"
 
-#: ../src/cairo-dock-user-menu.c:1222 ../src/cairo-dock-user-menu.c:1273
+#: ../src/cairo-dock-user-menu.c:1205 ../src/cairo-dock-user-menu.c:1256
 msgid "Remove"
 msgstr "ລຶບ"
 
-#: ../src/cairo-dock-user-menu.c:1223
+#: ../src/cairo-dock-user-menu.c:1206
 msgid ""
 "You can remove a launcher by dragging it out of the dock with the mouse ."
 msgstr "ທ່ານສາມາດລຶບຕົວເປີດໄດ້ໂດຍການລາກມັນອອກຈາກດັອກດ້ວຍເມົ້າ."
 
-#: ../src/cairo-dock-user-menu.c:1233
+#: ../src/cairo-dock-user-menu.c:1216
 msgid "Make it a launcher"
 msgstr "ເຮັດໃຫ້ມັນເປັນຕົວເປີດ"
 
-#: ../src/cairo-dock-user-menu.c:1256
+#: ../src/cairo-dock-user-menu.c:1239
 msgid "Remove custom icon"
 msgstr "ລຶບໄອຄອນທີ່ກຳນົດເອງ"
 
-#: ../src/cairo-dock-user-menu.c:1260
+#: ../src/cairo-dock-user-menu.c:1243
 msgid "Set a custom icon"
 msgstr "ຕັ້ງໄອຄອນແບບກຳນົດເອງ"
 
-#: ../src/cairo-dock-user-menu.c:1270
+#: ../src/cairo-dock-user-menu.c:1253
 msgid "Detach"
 msgstr "ແຍກອອກ"
 
-#: ../src/cairo-dock-user-menu.c:1270
+#: ../src/cairo-dock-user-menu.c:1253
 msgid "Return to the dock"
 msgstr "ກັບໄປທີ່ດັອກ"
 
-#: ../src/cairo-dock-user-menu.c:1277
+#: ../src/cairo-dock-user-menu.c:1260
 msgid "Duplicate"
 msgstr "ເຮັດຊ້ຳ"
 
-#: ../src/cairo-dock-user-menu.c:1451
+#: ../src/cairo-dock-user-menu.c:1434
 #, c-format
 msgid "Move all to desktop %d - face %d"
 msgstr "ຍ້າຍທັງໝົດໄປເດັສທັອບ %d - ໜ້າ %d"
 
-#: ../src/cairo-dock-user-menu.c:1451
+#: ../src/cairo-dock-user-menu.c:1434
 #, c-format
 msgid "Move to desktop %d - face %d"
 msgstr "ຍ້າຍໄປເດັສທັອບ %d - ໜ້າ %d"
 
-#: ../src/cairo-dock-user-menu.c:1453
+#: ../src/cairo-dock-user-menu.c:1436
 #, c-format
 msgid "Move all to desktop %d"
 msgstr "ຍ້າຍທັງໝົດໄປເດັສທັອບ %d"
 
-#: ../src/cairo-dock-user-menu.c:1453
+#: ../src/cairo-dock-user-menu.c:1436
 #, c-format
 msgid "Move to desktop %d"
 msgstr "ຍ້າຍໄປເດັສທັອບ %d"
 
-#: ../src/cairo-dock-user-menu.c:1455
+#: ../src/cairo-dock-user-menu.c:1438
 #, c-format
 msgid "Move all to face %d"
 msgstr "ຍ້າຍທັງໝົດໄປໜ້າ %d"
 
-#: ../src/cairo-dock-user-menu.c:1455
+#: ../src/cairo-dock-user-menu.c:1438
 #, c-format
 msgid "Move to face %d"
 msgstr "ຍ້າຍໄປໜ້າ %d"
 
-#: ../src/cairo-dock-user-menu.c:1984
+#: ../src/cairo-dock-user-menu.c:1967
 msgid "Window"
 msgstr "ໜ້າຕ່າງ"
 
-#: ../src/cairo-dock-user-menu.c:1990 ../src/cairo-dock-user-menu.c:2013
-#: ../src/cairo-dock-user-menu.c:2058 ../src/cairo-dock-user-menu.c:2103
-#: ../src/cairo-dock-user-menu.c:2113 ../Help/src/applet-notifications.c:95
+#: ../src/cairo-dock-user-menu.c:1973 ../src/cairo-dock-user-menu.c:1996
+#: ../src/cairo-dock-user-menu.c:2041 ../src/cairo-dock-user-menu.c:2086
+#: ../src/cairo-dock-user-menu.c:2096 ../Help/src/applet-notifications.c:95
 msgid "middle-click"
 msgstr "ຄລິກກາງ"
 
-#: ../src/cairo-dock-user-menu.c:2005
+#: ../src/cairo-dock-user-menu.c:1988
 msgid "Unmaximise"
 msgstr "ຍົກເລີກການຂະຫຍາຍສູງສຸດ"
 
-#: ../src/cairo-dock-user-menu.c:2005
+#: ../src/cairo-dock-user-menu.c:1988
 msgid "Maximise"
 msgstr "ຂະຫຍາຍສູງສຸດ"
 
-#: ../src/cairo-dock-user-menu.c:2013 ../src/cairo-dock-user-menu.c:2015
+#: ../src/cairo-dock-user-menu.c:1996 ../src/cairo-dock-user-menu.c:1998
 msgid "Minimise"
 msgstr "ຫຍໍ້ລົງ"
 
-#: ../src/cairo-dock-user-menu.c:2029
+#: ../src/cairo-dock-user-menu.c:2012
 msgid "Show"
 msgstr "ສະແດງ"
 
-#: ../src/cairo-dock-user-menu.c:2042 ../src/cairo-dock-user-menu.c:2128
+#: ../src/cairo-dock-user-menu.c:2025 ../src/cairo-dock-user-menu.c:2111
 msgid "Other actions"
 msgstr "ການກະທຳອື່ນໆ"
 
-#: ../src/cairo-dock-user-menu.c:2045
+#: ../src/cairo-dock-user-menu.c:2028
 msgid "Move to this desktop"
 msgstr "ຍ້າຍໄປເດັສທັອບນີ້"
 
-#: ../src/cairo-dock-user-menu.c:2051
+#: ../src/cairo-dock-user-menu.c:2034
 msgid "Not Fullscreen"
 msgstr "ບໍ່ເຕັມຈໍ"
 
-#: ../src/cairo-dock-user-menu.c:2051
+#: ../src/cairo-dock-user-menu.c:2034
 msgid "Fullscreen"
 msgstr "ເຕັມຈໍ"
 
-#: ../src/cairo-dock-user-menu.c:2058 ../src/cairo-dock-user-menu.c:2060
+#: ../src/cairo-dock-user-menu.c:2041 ../src/cairo-dock-user-menu.c:2043
 msgid "Below other windows"
 msgstr "ຢູ່ລຸ່ມໜ້າຕ່າງອື່ນ"
 
-#: ../src/cairo-dock-user-menu.c:2069
+#: ../src/cairo-dock-user-menu.c:2052
 msgid "Don't keep above"
 msgstr "ບໍ່ໃຫ້ຢູ່ເທິງຕະຫຼອດ"
 
-#: ../src/cairo-dock-user-menu.c:2069 ../Help/data/messages:309
+#: ../src/cairo-dock-user-menu.c:2052 ../Help/data/messages:309
 msgid "Keep above"
 msgstr "ໃຫ້ຢູ່ເທິງຕະຫຼອດ"
 
-#: ../src/cairo-dock-user-menu.c:2074
+#: ../src/cairo-dock-user-menu.c:2057
 msgid "Visible only on this desktop"
 msgstr "ເຫັນໄດ້ສະເພາະໃນເດັສທັອບນີ້"
 
-#: ../src/cairo-dock-user-menu.c:2074
+#: ../src/cairo-dock-user-menu.c:2057
 msgid "Visible on all desktops"
 msgstr "ເຫັນໄດ້ໃນທຸກເດັສທັອບ"
 
-#: ../src/cairo-dock-user-menu.c:2084
+#: ../src/cairo-dock-user-menu.c:2067
 msgid "Kill"
 msgstr "ສັ່ງປິດ"
 
-#: ../src/cairo-dock-user-menu.c:2099
+#: ../src/cairo-dock-user-menu.c:2082
 msgid "Windows"
 msgstr "ໜ້າຕ່າງຕ່າງໆ"
 
-#: ../src/cairo-dock-user-menu.c:2103 ../src/cairo-dock-user-menu.c:2105
+#: ../src/cairo-dock-user-menu.c:2086 ../src/cairo-dock-user-menu.c:2088
 msgid "Close all"
 msgstr "ປິດທັງໝົດ"
 
-#: ../src/cairo-dock-user-menu.c:2113 ../src/cairo-dock-user-menu.c:2115
+#: ../src/cairo-dock-user-menu.c:2096 ../src/cairo-dock-user-menu.c:2098
 msgid "Minimise all"
 msgstr "ຫຍໍ້ລົງທັງໝົດ"
 
-#: ../src/cairo-dock-user-menu.c:2123
+#: ../src/cairo-dock-user-menu.c:2106
 msgid "Show all"
 msgstr "ສະແດງທັງໝົດ"
 
-#: ../src/cairo-dock-user-menu.c:2130
+#: ../src/cairo-dock-user-menu.c:2113
 msgid "Move all to this desktop"
 msgstr "ຍ້າຍທັງໝົດມາເດັສທັອບນີ້"
 
-#: ../src/cairo-dock-user-menu.c:2157 ../Help/data/messages:307
+#: ../src/cairo-dock-user-menu.c:2140 ../Help/data/messages:307
 msgid "Normal"
 msgstr "ປົກກະຕິ"
 
-#: ../src/cairo-dock-user-menu.c:2163 ../data/messages:23 ../data/messages:195
-#: ../data/messages:937
+#: ../src/cairo-dock-user-menu.c:2146 ../data/messages:23 ../data/messages:199
+#: ../data/messages:957
 msgid "Always on top"
 msgstr "ຢູ່ເທິງຕະຫຼອດ"
 
-#: ../src/cairo-dock-user-menu.c:2170
+#: ../src/cairo-dock-user-menu.c:2153
 msgid "Always below"
 msgstr "ຢູ່ລຸ່ມຕະຫຼອດ"
 
-#: ../src/cairo-dock-user-menu.c:2187 ../Help/data/messages:315
+#: ../src/cairo-dock-user-menu.c:2170 ../Help/data/messages:315
 msgid "Reserve space"
 msgstr "ຈອງພື້ນທີ່"
 
-#: ../src/cairo-dock-user-menu.c:2194
+#: ../src/cairo-dock-user-menu.c:2177
 msgid "On all desktops"
 msgstr "ໃນທຸກເດັສທັອບ"
 
-#: ../src/cairo-dock-user-menu.c:2200
+#: ../src/cairo-dock-user-menu.c:2183
 msgid "Lock position"
 msgstr "ລັອກຕຳແໜ່ງ"
 
-#: ../src/cairo-dock-widget-config.c:334
+#: ../src/cairo-dock-widget-config.c:345
 msgid "Animation:"
 msgstr "ພາບເຄື່ອນໄຫວ:"
 
-#: ../src/cairo-dock-widget-config.c:351
+#: ../src/cairo-dock-widget-config.c:362
 msgid "Effects:"
 msgstr "ເອັບເຟັກ:"
 
-#: ../src/cairo-dock-widget-items.c:244
+#: ../src/cairo-dock-widget-items.c:253
 msgid "Main dock's parameters are available in the main configuration window."
 msgstr "ພາຣາມິເຕີຂອງດັອກຫຼັກມີຢູ່ໃນໜ້າຕ່າງການຕັ້ງຄ່າຫຼັກ."
 
-#: ../src/cairo-dock-widget-items.c:711
+#: ../src/cairo-dock-widget-items.c:721
 msgid "Remove this item"
 msgstr "ລຶບລາຍການນີ້"
 
@@ -860,7 +860,7 @@ msgid "Shortkey"
 msgstr "ປຸ່ມລັດ"
 
 #: ../src/cairo-dock-widget-shortkeys.c:267
-#: ../src/gldit/cairo-dock-gui-factory.c:3030
+#: ../src/gldit/cairo-dock-gui-factory.c:3053
 msgid ""
 "You are running Cairo-Dock in a session where setting global keyboard "
 "shortcuts is not supported; currently, this is the case for most Wayland "
@@ -902,7 +902,7 @@ msgid "Delete this theme"
 msgstr "ລຶບທີມນີ້"
 
 #: ../src/cairo-dock-widget-themes.c:486
-#: ../src/gldit/cairo-dock-gui-factory.c:2311
+#: ../src/gldit/cairo-dock-gui-factory.c:2317
 #, c-format
 msgid "Listing themes in '%s' ..."
 msgstr "ກຳລັງສະແດງລາຍຊື່ທີມໃນ '%s' ..."
@@ -923,108 +923,108 @@ msgstr "ຄວາມລຽບງ່າຍ"
 msgid "Save as:"
 msgstr "ບັນທຶກເປັນ:"
 
-#: ../src/cairo-dock-widget-themes.c:667
+#: ../src/cairo-dock-widget-themes.c:668
 msgid "Importing theme ..."
 msgstr "ກຳລັງນຳເຂົ້າທີມ ..."
 
-#: ../src/cairo-dock-widget-themes.c:675
+#: ../src/cairo-dock-widget-themes.c:676
 msgid "Theme has been saved"
 msgstr "ທີມໄດ້ຖືກບັນທຶກແລ້ວ"
 
-#: ../src/cairo-dock.c:167
+#: ../src/cairo-dock.c:171
 #, c-format
 msgid "Happy new year %d !!!"
 msgstr "ສະບາຍດີປີໃໝ່ %d !!!"
 
-#: ../src/cairo-dock.c:380
+#: ../src/cairo-dock.c:409
 msgid "Use Cairo backend."
 msgstr "ໃຊ້ Cairo backend."
 
-#: ../src/cairo-dock.c:383
+#: ../src/cairo-dock.c:412
 msgid "Use OpenGL backend."
 msgstr "ໃຊ້ OpenGL backend."
 
-#: ../src/cairo-dock.c:386
+#: ../src/cairo-dock.c:415
 msgid ""
 "Use OpenGL backend with indirect rendering. There are very few case where "
 "this option should be used."
 msgstr "ໃຊ້ OpenGL backend ດ້ວຍການສະແດງຜົນແບບທາງອ້ອມ. ມີກໍລະນີນ້ອຍຫຼາຍທີ່ຄວນໃຊ້ຕົວເລືອກນີ້."
 
-#: ../src/cairo-dock.c:389
+#: ../src/cairo-dock.c:418
 msgid "Ask again on startup which backend to use."
 msgstr "ຖາມອີກຄັ້ງໃນຕອນເລີ່ມຕົ້ນວ່າຈະໃຊ້ backend ໃດ."
 
-#: ../src/cairo-dock.c:392
+#: ../src/cairo-dock.c:421
 msgid "Force the dock to consider this environment - use it with care."
 msgstr "ບັງຄັບໃຫ້ດັອກພິຈາລະນາສະພາບແວດລ້ອມນີ້ - ໃຊ້ມັນດ້ວຍຄວາມລະມັດລະວັງ."
 
-#: ../src/cairo-dock.c:395
+#: ../src/cairo-dock.c:424
 msgid ""
 "Force the dock to load from this directory, instead of ~/.config/cairo-dock."
 msgstr "ບັງຄັບໃຫ້ດັອກໂຫຼດຈາກໄດເຣັກທໍຣີນີ້, ແທນທີ່ຈະເປັນ ~/.config/cairo-dock."
 
-#: ../src/cairo-dock.c:398
+#: ../src/cairo-dock.c:427
 msgid ""
 "Address of a server containing additional themes. This will overwrite the "
 "default server address."
 msgstr "ທີ່ຢູ່ຂອງເຊີບເວີທີ່ມີທີມເພີ່ມເຕີມ. ອັນນີ້ຈະຂຽນທັບທີ່ຢູ່ເຊີບເວີເລີ່ມຕົ້ນ."
 
-#: ../src/cairo-dock.c:401
+#: ../src/cairo-dock.c:430
 msgid ""
 "Wait for N seconds before starting; this is useful if you notice some "
 "problems when the dock starts with the session."
 msgstr ""
 "ລໍຖ້າ N ວິນາທີກ່ອນທີ່ຈະເລີ່ມຕົ້ນ; ອັນນີ້ມີປະໂຫຍດຖ້າທ່ານສັງເກດເຫັນບາງບັນຫາເມື່ອດັອກເລີ່ມຕົ້ນກັບເຊດຊັນ."
 
-#: ../src/cairo-dock.c:404
+#: ../src/cairo-dock.c:433
 msgid ""
 "Allow to edit the config before the dock is started and show the config "
 "panel on start."
 msgstr "ອະນຸຍາດໃຫ້ແກ້ໄຂການຕັ້ງຄ່າກ່ອນທີ່ດັອກຈະເລີ່ມຕົ້ນ ແລະ ສະແດງແຜງການຕັ້ງຄ່າເມື່ອເລີ່ມຕົ້ນ."
 
-#: ../src/cairo-dock.c:407
+#: ../src/cairo-dock.c:436
 msgid "Exclude a given plug-in from activating (it is still loaded though)."
 msgstr "ຍົກເວັ້ນປລັກອິນທີ່ໃຫ້ມາຈາກການເປີດໃຊ້ງານ (ແຕ່ມັນຍັງຖືກໂຫຼດຢູ່)."
 
-#: ../src/cairo-dock.c:410
+#: ../src/cairo-dock.c:439
 msgid "Don't load any plug-ins."
 msgstr "ບໍ່ໂຫຼດປລັກອິນໃດໆ."
 
-#: ../src/cairo-dock.c:413
+#: ../src/cairo-dock.c:442
 msgid "Work around potential glitches when dialogs or sub-docks appear"
 msgstr "ແກ້ໄຂບັນຫາທີ່ອາດເກີດຂຶ້ນເມື່ອກ່ອງໂຕ້ຕອບ ຫຼື ດັອກຍ່ອຍປາກົດຂຶ້ນ"
 
-#: ../src/cairo-dock.c:416
+#: ../src/cairo-dock.c:445
 msgid ""
 "Log verbosity (debug,message,warning,critical,error); default is warning."
 msgstr ""
 "ຄວາມລະອຽດຂອງບັນທຶກ (debug,message,warning,critical,error); ຄ່າເລີ່ມຕົ້ນແມ່ນ warning."
 
-#: ../src/cairo-dock.c:419
+#: ../src/cairo-dock.c:448
 msgid "Force to display some output messages with colors."
 msgstr "ບັງຄັບໃຫ້ສະແດງຂໍ້ຄວາມບາງຢ່າງດ້ວຍສີ."
 
-#: ../src/cairo-dock.c:422
+#: ../src/cairo-dock.c:451
 msgid "Print version and quit."
 msgstr "ພິມເວີຊັນ ແລະ ອອກ."
 
-#: ../src/cairo-dock.c:425
+#: ../src/cairo-dock.c:454
 msgid "Lock the dock so that any modification is impossible for users."
 msgstr "ລັອກດັອກເພື່ອບໍ່ໃຫ້ຜູ້ໃຊ້ສາມາດແກ້ໄຂໃດໆໄດ້."
 
-#: ../src/cairo-dock.c:429
+#: ../src/cairo-dock.c:458
 msgid "Keep the dock above other windows."
 msgstr "ຮັກສາໃຫ້ດັອກຢູ່ເທິງໜ້າຕ່າງອື່ນໆ."
 
-#: ../src/cairo-dock.c:432
+#: ../src/cairo-dock.c:461
 msgid "Don't make the dock appear on all desktops."
 msgstr "ບໍ່ໃຫ້ດັອກປາກົດໃນທຸກເດັສທັອບ."
 
-#: ../src/cairo-dock.c:435 ../src/cairo-dock.c:501
+#: ../src/cairo-dock.c:464 ../src/cairo-dock.c:538
 msgid "Cairo-Dock makes anything, including coffee !"
 msgstr "Cairo-Dock ເຮັດໄດ້ທຸກຢ່າງ, ແມ່ນແຕ່ກາເຟ!"
 
-#: ../src/cairo-dock.c:438
+#: ../src/cairo-dock.c:467
 msgid ""
 "Ask the dock to load additional modules contained in this directory (though "
 "it is unsafe for your dock to load unofficial modules)."
@@ -1032,50 +1032,50 @@ msgstr ""
 "ຂໍໃຫ້ດັອກໂຫຼດໂມດູນເພີ່ມເຕີມທີ່ບັນຈຸຢູ່ໃນໄດເຣັກທໍຣີນີ້ "
 "(ເຖິງແມ່ນວ່າມັນຈະບໍ່ປອດໄພສຳລັບດັອກຂອງທ່ານທີ່ຈະໂຫຼດໂມດູນທີ່ບໍ່ເປັນທາງການ)."
 
-#: ../src/cairo-dock.c:441
+#: ../src/cairo-dock.c:470
 msgid ""
 "For debugging purpose only. The crash manager will not be started to hunt "
 "down the bugs."
 msgstr "ເພື່ອຈຸດປະສົງໃນການດີບັກເທົ່ານັ້ນ. ຕົວຈັດການການຂັດຂ້ອງຈະບໍ່ຖືກເລີ່ມຕົ້ນເພື່ອຊອກຫາຂໍ້ບົກພ່ອງ."
 
-#: ../src/cairo-dock.c:444
+#: ../src/cairo-dock.c:473
 msgid ""
 "For debugging purpose only. Some hidden and still unstable options will be "
 "activated."
 msgstr "ເພື່ອຈຸດປະສົງໃນການດີບັກເທົ່ານັ້ນ. ຕົວເລືອກທີ່ເຊື່ອງໄວ້ ແລະ ຍັງບໍ່ສະຖຽນບາງອັນຈະຖືກເປີດໃຊ້ງານ."
 
-#: ../src/cairo-dock.c:447
+#: ../src/cairo-dock.c:476
 msgid "Force using the Wayland backends (disable X11 backends)."
 msgstr "ບັງຄັບໃຊ້ Wayland backends (ປິດໃຊ້ງານ X11 backends)."
 
-#: ../src/cairo-dock.c:450
+#: ../src/cairo-dock.c:479
 msgid "Force using the X11 backend (disable any Wayland functionality)."
 msgstr "ບັງຄັບໃຊ້ X11 backend (ປິດການເຮັດວຽກຂອງ Wayland ທັງໝົດ)."
 
-#: ../src/cairo-dock.c:453
+#: ../src/cairo-dock.c:482
 msgid "Allow multiple instances of Cairo-Dock to run."
 msgstr ""
 
-#: ../src/cairo-dock.c:456
+#: ../src/cairo-dock.c:485
 msgid ""
 "Do not try to own the \"org.cairodock.CairoDock\" DBus name (DBus interface "
 "will be unavailable)."
 msgstr ""
 
-#: ../src/cairo-dock.c:459
+#: ../src/cairo-dock.c:489
 msgid "Use EGL on X11."
 msgstr "ໃຊ້ EGL ໃນ X11."
 
-#: ../src/cairo-dock.c:462
+#: ../src/cairo-dock.c:493
 msgid "For debugging purpose only. Disable gtk-layer-shell support."
 msgstr "ເພື່ອຈຸດປະສົງໃນການດີບັກເທົ່ານັ້ນ. ປິດການຮອງຮັບ gtk-layer-shell."
 
-#: ../src/cairo-dock.c:465
+#: ../src/cairo-dock.c:496
 msgid ""
 "For debugging purpose only. Do not blacklist incompatible plugins on Wayland."
 msgstr "ເພື່ອຈຸດປະສົງໃນການດີບັກເທົ່ານັ້ນ. ຢ່າຂຶ້ນບັນຊີດຳປລັກອິນທີ່ບໍ່ເຂົ້າກັນໃນ Wayland."
 
-#: ../src/cairo-dock.c:468
+#: ../src/cairo-dock.c:499
 msgid ""
 "For debugging purposes. Fail loading the specified plugin module after "
 "opening it. Multiple modules can be specified by repeating this option "
@@ -1084,26 +1084,26 @@ msgstr ""
 "ເພື່ອຈຸດປະສົງໃນການດີບັກ. ເຮັດໃຫ້ການໂຫຼດໂມດູນປລັກອິນທີ່ລະບຸໄວ້ລົ້ມເຫຼວຫຼັງຈາກເປີດມັນ. "
 "ສາມາດລະບຸຫຼາຍໂມດູນໄດ້ໂດຍການໃຊ້ຕົວເລືອກນີ້ຊ້ຳໆ."
 
-#: ../src/cairo-dock.c:471
+#: ../src/cairo-dock.c:502
 msgid ""
 "For debugging purposes only. Fail loading all plugin modules (after opening)."
 msgstr "ເພື່ອຈຸດປະສົງໃນການດີບັກເທົ່ານັ້ນ. ເຮັດໃຫ້ການໂຫຼດໂມດູນປລັກອິນທັງໝົດລົ້ມເຫຼວ (ຫຼັງຈາກເປີດ)."
 
-#: ../src/cairo-dock.c:474
+#: ../src/cairo-dock.c:505
 msgid ""
 "For debugging purposes only. Do not check version compatibility after "
 "loading a plugin module."
 msgstr "ເພື່ອຈຸດປະສົງໃນການດີບັກເທົ່ານັ້ນ. ຢ່າກວດສອບຄວາມເຂົ້າກັນໄດ້ຂອງເວີຊັນຫຼັງຈາກໂຫຼດໂມດູນປລັກອິນ."
 
-#: ../src/cairo-dock.c:477
+#: ../src/cairo-dock.c:508
 msgid "For debugging purposes only. Do not use systemd to launch apps."
 msgstr "ເພື່ອຈຸດປະສົງໃນການດີບັກເທົ່ານັ້ນ. ຢ່າໃຊ້ systemd ເພື່ອເປີດແອັບ."
 
-#: ../src/cairo-dock.c:480
+#: ../src/cairo-dock.c:511
 msgid "For debugging purposes only. Do not use DBus activation to launch apps."
 msgstr "ເພື່ອຈຸດປະສົງໃນການດີບັກເທົ່ານັ້ນ. ຢ່າໃຊ້ DBus activation ເພື່ອເປີດແອັບ."
 
-#: ../src/cairo-dock.c:483
+#: ../src/cairo-dock.c:514
 msgid ""
 "For debugging purposes only. Rely on GIO to launch apps instead of our own "
 "implementation (implies --disable-systemd)."
@@ -1111,19 +1111,19 @@ msgstr ""
 "ເພື່ອຈຸດປະສົງໃນການດີບັກເທົ່ານັ້ນ. ອີງໃສ່ GIO ເພື່ອເປີດແອັບແທນການຈັດຕັ້ງປະຕິບັດຂອງພວກເຮົາເອງ "
 "(ໝາຍຄວາມວ່າ --disable-systemd)."
 
-#: ../src/cairo-dock.c:630
+#: ../src/cairo-dock.c:667
 msgid "Use OpenGL in Cairo-Dock"
 msgstr "ໃຊ້ OpenGL ໃນ Cairo-Dock"
 
-#: ../src/cairo-dock.c:633 ../src/cairo-dock.c:878
+#: ../src/cairo-dock.c:670 ../src/cairo-dock.c:917
 msgid "Yes"
 msgstr "ແມ່ນ"
 
-#: ../src/cairo-dock.c:635 ../src/cairo-dock.c:879 ../data/messages:837
+#: ../src/cairo-dock.c:672 ../src/cairo-dock.c:918 ../data/messages:857
 msgid "No"
 msgstr "ບໍ່"
 
-#: ../src/cairo-dock.c:638
+#: ../src/cairo-dock.c:675
 msgid ""
 "OpenGL allows you to use the hardware acceleration, reducing the CPU load to "
 "the minimum.\n"
@@ -1142,11 +1142,11 @@ msgstr ""
 " (ເພື່ອບໍ່ໃຫ້ສະແດງກ່ອງໂຕ້ຕອບນີ້, ໃຫ້ເປີດດັອກຈາກເມນູແອັບພລິເຄຊັນ,\n"
 " ຫຼື ດ້ວຍຕົວເລືອກ -o ເພື່ອບັງຄັບໃຊ້ OpenGL ແລະ -c ເພື່ອບັງຄັບໃຊ້ cairo.)"
 
-#: ../src/cairo-dock.c:645
+#: ../src/cairo-dock.c:682
 msgid "Remember this choice"
 msgstr "ຈື່ຈຳຕົວເລືອກນີ້"
 
-#: ../src/cairo-dock.c:808 ../src/cairo-dock.c:1030
+#: ../src/cairo-dock.c:850 ../src/cairo-dock.c:1069
 #, c-format
 msgid ""
 "The module '%s' has been deactivated because it may have caused some "
@@ -1158,19 +1158,19 @@ msgstr ""
 " ທ່ານສາມາດເປີດໃຊ້ມັນຄືນໄດ້, ແຕ່ຖ້າມັນເກີດຂຶ້ນອີກ ກະລຸນາລາຍງານທີ່ https://github.com/Cairo-"
 "Dock/cairo-dock-core/issues"
 
-#: ../src/cairo-dock.c:819
+#: ../src/cairo-dock.c:861
 msgid "< Maintenance mode >"
 msgstr "< ໂໝດບຳລຸງຮັກສາ >"
 
-#: ../src/cairo-dock.c:821
+#: ../src/cairo-dock.c:863
 msgid "Something went wrong with this applet:"
 msgstr "ມີບາງຢ່າງຜິດພາດກັບແອັບເລັດນີ້:"
 
-#: ../src/cairo-dock.c:875
+#: ../src/cairo-dock.c:914
 msgid "You're using our Cairo-Dock session"
 msgstr "ທ່ານກຳລັງໃຊ້ເຊດຊັນ Cairo-Dock ຂອງພວກເຮົາ"
 
-#: ../src/cairo-dock.c:881
+#: ../src/cairo-dock.c:920
 msgid ""
 "It can be interesting to use an adapted theme for this session.\n"
 "\n"
@@ -1185,7 +1185,7 @@ msgstr ""
 "\n"
 " ໝາຍເຫດ: ທີມປັດຈຸບັນຂອງທ່ານຈະຖືກບັນທຶກໄວ້ ແລະ ສາມາດນຳເຂົ້າຄືນໄດ້ໃນພາຍຫຼັງຈາກຕົວຈັດການທີມ"
 
-#: ../src/cairo-dock.c:926
+#: ../src/cairo-dock.c:965
 msgid ""
 "No plug-in were found.\n"
 "Plug-ins provide most of the functionalities (animations, applets, views, "
@@ -1204,7 +1204,7 @@ msgstr ""
 " ແຕ່ຖ້າທ່ານຕ້ອງການໃຊ້ດັອກໂດຍບໍ່ມີປລັກອິນເຫຼົ່ານີ້ແທ້ໆ, ທ່ານສາມາດເປີດດັອກດ້ວຍຕົວເລືອກ '-f' "
 "ເພື່ອບໍ່ໃຫ້ເຫັນຂໍ້ຄວາມນີ້ອີກ.\n"
 
-#: ../src/cairo-dock.c:938
+#: ../src/cairo-dock.c:977
 msgid ""
 "Cairo-Dock is running in a Wayland session, but the compositor does not seem "
 "to support the wlr-layer-shell protocol. This is required for properly "
@@ -1228,7 +1228,7 @@ msgstr ""
 "\n"
 " (ເພື່ອປິດການສະແດງຂໍ້ຄວາມນີ້, ໃຫ້ເປີດ Cairo-Dock ດ້ວຍຕົວເລືອກຄຳສັ່ງ '--no-layer-shell')"
 
-#: ../src/cairo-dock.c:938
+#: ../src/cairo-dock.c:977
 msgid ""
 "Cairo-Dock is running in a Wayland session, but it was not compiled with gtk-"
 "layer-shell support. This is required for properly positioning the dock on "
@@ -1250,7 +1250,7 @@ msgstr ""
 "\n"
 " (ເພື່ອປິດການສະແດງຂໍ້ຄວາມນີ້, ໃຫ້ເປີດ Cairo-Dock ດ້ວຍຕົວເລືອກຄຳສັ່ງ '--no-layer-shell')"
 
-#: ../src/cairo-dock.c:946
+#: ../src/cairo-dock.c:985
 msgid ""
 "You are running Cairo-Dock in a Wayland session. Please note the support for "
 "Wayland is still experimental: not all features and plugins work yet.\n"
@@ -1263,7 +1263,7 @@ msgstr ""
 " ເບິ່ງເອກະສານສຳລັບຂໍ້ມູນເພີ່ມເຕີມ.\n"
 " ກະລຸນາພິຈາລະນາລາຍງານບັນຫາໃດໆທີ່ທ່ານພົບໃນຕົວຕິດຕາມບັກຂອງພວກເຮົາ. ຂອບໃຈ!"
 
-#: ../src/cairo-dock.c:1028
+#: ../src/cairo-dock.c:1067
 #, c-format
 msgid ""
 "The module '%s' may have encountered a problem.\n"
@@ -1292,9 +1292,9 @@ msgstr ""
 "ບໍ່ພົບທີມເກຈ; ຈະໃຊ້ເກຈເລີ່ມຕົ້ນແທນ.\n"
 " ທ່ານສາມາດປ່ຽນແປງສິ່ງນີ້ໄດ້ໂດຍການເປີດການຕັ້ງຄ່າຂອງໂມດູນນີ້. ທ່ານຕ້ອງການເຮັດຕອນນີ້ບໍ່?"
 
-#: ../src/gldit/cairo-dock-desklet-manager.c:812 ../data/messages:467
-#: ../data/messages:557 ../data/messages:705 ../data/messages:747
-#: ../data/messages:819 ../data/messages:853
+#: ../src/gldit/cairo-dock-desklet-manager.c:812 ../data/messages:483
+#: ../data/messages:577 ../data/messages:725 ../data/messages:767
+#: ../data/messages:839 ../data/messages:873
 msgid "Automatic"
 msgstr "ອັດຕະໂນມັດ"
 
@@ -1302,28 +1302,65 @@ msgstr "ອັດຕະໂນມັດ"
 msgid "_custom decoration_"
 msgstr "_ການຕົບແຕ່ງແບບກຳນົດເອງ_"
 
-#: ../src/gldit/cairo-dock-dock-factory.c:1469
+#: ../src/gldit/cairo-dock-dock-factory.c:1471
 msgid "Sorry but the dock is locked"
 msgstr "ຂໍອະໄພ ແຕ່ດັອກຖືກລັອກຢູ່"
 
-#: ../src/gldit/cairo-dock-dock-manager.c:227
+#: ../src/gldit/cairo-dock-dock-manager.c:232
 msgid "Bottom dock"
 msgstr "ດັອກລຸ່ມ"
 
-#: ../src/gldit/cairo-dock-dock-manager.c:229
+#: ../src/gldit/cairo-dock-dock-manager.c:234
 msgid "Top dock"
 msgstr "ດັອກເທິງ"
 
-#: ../src/gldit/cairo-dock-dock-manager.c:234
+#: ../src/gldit/cairo-dock-dock-manager.c:239
 msgid "Right dock"
 msgstr "ດັອກຂວາ"
 
-#: ../src/gldit/cairo-dock-dock-manager.c:236
+#: ../src/gldit/cairo-dock-dock-manager.c:241
 msgid "Left dock"
 msgstr "ດັອກຊ້າຍ"
 
-#: ../src/gldit/cairo-dock-dock-manager.c:1580
-#: ../src/gldit/cairo-dock-dock-manager.c:1678
+#: ../src/gldit/cairo-dock-dock-manager.c:1825
+#: ../src/gldit/cairo-dock-gui-factory.c:1080 ../data/messages:13
+#: ../data/messages:169 ../data/messages:175 ../data/messages:943
+msgid "left"
+msgstr "ຊ້າຍ"
+
+#: ../src/gldit/cairo-dock-dock-manager.c:1827
+#: ../src/gldit/cairo-dock-gui-factory.c:1082 ../data/messages:11
+#: ../data/messages:167 ../data/messages:177 ../data/messages:941
+msgid "right"
+msgstr "ຂວາ"
+
+#: ../src/gldit/cairo-dock-dock-manager.c:1829
+#: ../src/gldit/cairo-dock-dock-manager.c:1839
+#: ../src/gldit/cairo-dock-gui-factory.c:1084
+#: ../src/gldit/cairo-dock-gui-factory.c:1094
+msgid "middle"
+msgstr "ກາງ"
+
+#: ../src/gldit/cairo-dock-dock-manager.c:1835
+#: ../src/gldit/cairo-dock-gui-factory.c:1090 ../data/messages:9
+#: ../data/messages:165 ../data/messages:939
+msgid "top"
+msgstr "ເທິງ"
+
+#: ../src/gldit/cairo-dock-dock-manager.c:1837
+#: ../src/gldit/cairo-dock-gui-factory.c:1092 ../data/messages:7
+#: ../data/messages:163 ../data/messages:937
+msgid "bottom"
+msgstr "ລຸ່ມ"
+
+#: ../src/gldit/cairo-dock-dock-manager.c:1843
+#: ../src/gldit/cairo-dock-gui-factory.c:1097
+#: ../src/gldit/cairo-dock-gui-factory.c:1103
+msgid "Screen"
+msgstr "ໜ້າຈໍ"
+
+#: ../src/gldit/cairo-dock-dock-manager.c:1994
+#: ../src/gldit/cairo-dock-dock-manager.c:2119
 msgid "Pop up the main dock"
 msgstr "ສະແດງດັອກຫຼັກຂຶ້ນມາ"
 
@@ -1360,49 +1397,19 @@ msgstr "ໃໝ່"
 msgid "Updated"
 msgstr "ອັບເດດແລ້ວ"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:749
+#: ../src/gldit/cairo-dock-gui-factory.c:753
 msgid "Pick up a file"
 msgstr "ເລືອກໄຟລ໌"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:749
+#: ../src/gldit/cairo-dock-gui-factory.c:753
 msgid "Pick up a directory"
 msgstr "ເລືອກໂຟເດີ"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:1037
+#: ../src/gldit/cairo-dock-gui-factory.c:1042
 msgid "_Custom Icons_"
 msgstr "_ໄອຄອນແບບກຳນົດເອງ_"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:1075 ../data/messages:13
-#: ../data/messages:165 ../data/messages:171 ../data/messages:923
-msgid "left"
-msgstr "ຊ້າຍ"
-
-#: ../src/gldit/cairo-dock-gui-factory.c:1077 ../data/messages:11
-#: ../data/messages:163 ../data/messages:173 ../data/messages:921
-msgid "right"
-msgstr "ຂວາ"
-
-#: ../src/gldit/cairo-dock-gui-factory.c:1079
-#: ../src/gldit/cairo-dock-gui-factory.c:1089
-msgid "middle"
-msgstr "ກາງ"
-
-#: ../src/gldit/cairo-dock-gui-factory.c:1085 ../data/messages:9
-#: ../data/messages:161 ../data/messages:919
-msgid "top"
-msgstr "ເທິງ"
-
-#: ../src/gldit/cairo-dock-gui-factory.c:1087 ../data/messages:7
-#: ../data/messages:159 ../data/messages:917
-msgid "bottom"
-msgstr "ລຸ່ມ"
-
-#: ../src/gldit/cairo-dock-gui-factory.c:1092
-#: ../src/gldit/cairo-dock-gui-factory.c:1098
-msgid "Screen"
-msgstr "ໜ້າຈໍ"
-
-#: ../src/gldit/cairo-dock-gui-factory.c:1386
+#: ../src/gldit/cairo-dock-gui-factory.c:1391
 #, c-format
 msgid ""
 "The '%s' module was not found.\n"
@@ -1412,7 +1419,7 @@ msgstr ""
 "ບໍ່ພົບໂມດູນ '%s'.\n"
 " ກະລຸນາຕິດຕັ້ງມັນດ້ວຍເວີຊັນດຽວກັບດັອກເພື່ອໃຊ້ຟີເຈີເຫຼົ່ານີ້."
 
-#: ../src/gldit/cairo-dock-gui-factory.c:1395
+#: ../src/gldit/cairo-dock-gui-factory.c:1400
 #, c-format
 msgid ""
 "The '%s' plug-in is not active.\n"
@@ -1421,7 +1428,7 @@ msgstr ""
 "ປລັກອິນ '%s' ບໍ່ໄດ້ເປີດໃຊ້ງານ.\n"
 " ຕ້ອງການເປີດໃຊ້ງານຕອນນີ້ບໍ່?"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:2172
+#: ../src/gldit/cairo-dock-gui-factory.c:2178
 msgid ""
 "You are running Cairo-Dock in a Wayland session.\n"
 "Setting a horizontal offset is not supported on Wayland yet."
@@ -1429,15 +1436,28 @@ msgstr ""
 "ທ່ານກຳລັງໃຊ້ Cairo-Dock ໃນເຊດຊັນ Wayland.\n"
 " ການຕັ້ງຄ່າໄລຍະຫ່າງແນວນອນຍັງບໍ່ຮອງຮັບໃນ Wayland ເທື່ອ."
 
-#: ../src/gldit/cairo-dock-gui-factory.c:2944
+#: ../src/gldit/cairo-dock-gui-factory.c:2950
 msgid "link"
 msgstr "ລິ້ງ"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:3006
+#: ../src/gldit/cairo-dock-gui-factory.c:2984
+msgid ""
+"This configuration panel cannot store or retrieve passwords. This is likely "
+"a bug in Cairo-Dock; please report it at https://github.com/Cairo-Dock/cairo-"
+"dock-core/issues."
+msgstr ""
+
+#: ../src/gldit/cairo-dock-gui-factory.c:2990
+msgid ""
+"Cannot connect to the secret store of your desktop session, password storage "
+"is not available."
+msgstr ""
+
+#: ../src/gldit/cairo-dock-gui-factory.c:3029
 msgid "Grab"
 msgstr "ຈັບ"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:3143
+#: ../src/gldit/cairo-dock-gui-factory.c:3166
 msgid ""
 "Cairo-Dock has been built with the icon zoom effect disabled. See here for "
 "more info: "
@@ -1451,66 +1471,66 @@ msgstr "ປ້ອນຄຳສັ່ງ"
 msgid "New launcher"
 msgstr "ຕົວເປີດໃໝ່"
 
-#: ../src/gldit/cairo-dock-module-instance-manager.c:350
+#: ../src/gldit/cairo-dock-module-instance-manager.c:354
 msgid "by"
 msgstr "ໂດຍ"
 
-#: ../src/gldit/cairo-dock-module-manager.c:231
+#: ../src/gldit/cairo-dock-module-manager.c:233
 msgid ""
 "You are running Cairo-dock in a Wayland session, but this plug-in does not "
 "support Wayland."
 msgstr ""
 
-#: ../src/gldit/cairo-dock-module-manager.c:238
+#: ../src/gldit/cairo-dock-module-manager.c:240
 msgid ""
 "You are running Cairo-dock in an X11 session, but this plug-in does not "
 "support X11."
 msgstr ""
 
-#: ../src/gldit/cairo-dock-module-manager.c:245
+#: ../src/gldit/cairo-dock-module-manager.c:247
 msgid "This plug-in requires OpenGL, but it is not enabled."
 msgstr ""
 
-#: ../src/gldit/cairo-dock-module-manager.c:382
+#: ../src/gldit/cairo-dock-module-manager.c:390
 msgid ""
 "Could not create a configuration directory for this module.\n"
 "Please check that Cairo-Dock's configuration directory exists and is "
 "writable."
 msgstr ""
 
-#: ../src/gldit/cairo-dock-module-manager.c:399
-#: ../src/gldit/cairo-dock-module-manager.c:448
+#: ../src/gldit/cairo-dock-module-manager.c:407
+#: ../src/gldit/cairo-dock-module-manager.c:456
 msgid "Cannot open module configuration directory:"
 msgstr ""
 
-#: ../src/gldit/cairo-dock-module-manager.c:400
-#: ../src/gldit/cairo-dock-module-manager.c:449
+#: ../src/gldit/cairo-dock-module-manager.c:408
+#: ../src/gldit/cairo-dock-module-manager.c:457
 msgid "Please check that it exists and is writable."
 msgstr ""
 
-#: ../src/gldit/cairo-dock-struct.h:526 ../data/messages:1077
-#: ../data/messages:1085
+#: ../src/gldit/cairo-dock-struct.h:532 ../data/messages:1097
+#: ../data/messages:1105
 msgid "Default"
 msgstr "ຄ່າເລີ່ມຕົ້ນ"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:196
+#: ../src/gldit/cairo-dock-themes-manager.c:202
 #, c-format
 msgid "Are you sure you want to overwrite theme %s?"
 msgstr "ທ່ານແນ່ໃຈບໍ່ວ່າຕ້ອງການຂຽນທັບທີມ %s?"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:273
+#: ../src/gldit/cairo-dock-themes-manager.c:264
 msgid "Last modification on:"
 msgstr "ແກ້ໄຂຄັ້ງລ່າສຸດເມື່ອ:"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:347
+#: ../src/gldit/cairo-dock-themes-manager.c:337
 msgid "Your theme should now be available in this directory:"
 msgstr "ທີມຂອງທ່ານຄວນຈະມີຢູ່ໃນໄດເຣັກທໍຣີນີ້ແລ້ວ:"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:352
+#: ../src/gldit/cairo-dock-themes-manager.c:342
 msgid "Error when launching 'cairo-dock-package-theme' script"
 msgstr "ເກີດຂໍ້ຜິດພາດເມື່ອເປີດສະຄຣິບ 'cairo-dock-package-theme'"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:373
+#: ../src/gldit/cairo-dock-themes-manager.c:363
 #, c-format
 msgid ""
 "Could not access remote file %s. Maybe the server is down.\n"
@@ -1521,42 +1541,42 @@ msgstr ""
 " ກະລຸນາລອງໃໝ່ອີກຄັ້ງໃນພາຍຫຼັງ ຫຼື ຕິດຕໍ່ພວກເຮົາທີ່ https://github.com/Cairo-Dock/cairo-dock-"
 "core/issues"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:387
+#: ../src/gldit/cairo-dock-themes-manager.c:377
 #, c-format
 msgid "Are you sure you want to delete theme %s?"
 msgstr "ທ່ານແນ່ໃຈບໍ່ວ່າຕ້ອງການລຶບທີມ %s?"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:389
+#: ../src/gldit/cairo-dock-themes-manager.c:379
 msgid "Are you sure you want to delete these themes?"
 msgstr "ທ່ານແນ່ໃຈບໍ່ວ່າຕ້ອງການລຶບທີມເຫຼົ່ານີ້?"
 
-#: ../src/implementations/cairo-dock-gio-vfs.c:345
-#: ../src/implementations/cairo-dock-gio-vfs.c:530
+#: ../src/implementations/cairo-dock-gio-vfs.c:341
+#: ../src/implementations/cairo-dock-gio-vfs.c:528
 msgid "File System"
 msgstr ""
 
-#: ../src/implementations/cairo-dock-hiding-effect.c:593 ../data/messages:41
-#: ../data/messages:213
+#: ../src/implementations/cairo-dock-hiding-effect.c:594 ../data/messages:41
+#: ../data/messages:217
 msgid "Move down"
 msgstr "ເລື່ອນລົງ"
 
-#: ../src/implementations/cairo-dock-hiding-effect.c:601 ../data/messages:43
-#: ../data/messages:103 ../data/messages:215
+#: ../src/implementations/cairo-dock-hiding-effect.c:602 ../data/messages:43
+#: ../data/messages:107 ../data/messages:219
 msgid "Fade out"
 msgstr "ຈາງຫາຍໄປ"
 
-#: ../src/implementations/cairo-dock-hiding-effect.c:609 ../data/messages:45
-#: ../data/messages:217
+#: ../src/implementations/cairo-dock-hiding-effect.c:610 ../data/messages:45
+#: ../data/messages:221
 msgid "Semi transparent"
 msgstr "ໂປ່ງໃສເຄິ່ງໜຶ່ງ"
 
-#: ../src/implementations/cairo-dock-hiding-effect.c:618 ../data/messages:47
-#: ../data/messages:219
+#: ../src/implementations/cairo-dock-hiding-effect.c:619 ../data/messages:47
+#: ../data/messages:223
 msgid "Zoom out"
 msgstr "ຊູມອອກ"
 
-#: ../src/implementations/cairo-dock-hiding-effect.c:626 ../data/messages:49
-#: ../data/messages:221
+#: ../src/implementations/cairo-dock-hiding-effect.c:627 ../data/messages:49
+#: ../data/messages:225
 msgid "Folding"
 msgstr "ພັບເຂົ້າ"
 
@@ -2562,8 +2582,8 @@ msgstr "https://launchpad.net/~cairo-dock-team/+archive/ubuntu/ppa"
 msgid "https://launchpad.net/~cairo-dock-team/+archive/ubuntu/weekly"
 msgstr "https://launchpad.net/~cairo-dock-team/+archive/ubuntu/weekly"
 
-#: ../Help/data/messages:263 ../Help/data/messages:265 ../data/messages:1039
-#: ../data/messages:1071 ../data/messages:1111
+#: ../Help/data/messages:263 ../Help/data/messages:265 ../data/messages:1059
+#: ../data/messages:1091 ../data/messages:1131
 msgid "Icon"
 msgstr "ໄອຄອນ"
 
@@ -2654,8 +2674,8 @@ msgstr ""
 "ສຳລັບ \"ຊັ້ນວິດເຈັດ\" ຂອງ CompizFusion, ຕັ້ງພຶດຕິກຳໃນ Compiz ເປັນ: (class=Cairo-dock & "
 "type=Utility)"
 
-#: ../Help/data/messages:305 ../data/messages:21 ../data/messages:59
-#: ../data/messages:193 ../data/messages:253 ../data/messages:935
+#: ../Help/data/messages:305 ../data/messages:21 ../data/messages:63
+#: ../data/messages:197 ../data/messages:261 ../data/messages:955
 msgid "Visibility:"
 msgstr "ການເບິ່ງເຫັນ:"
 
@@ -2671,7 +2691,7 @@ msgstr "ຮັກສາໄວ້ໃນຊັ້ນວິດເຈັດ"
 msgid "Should be visible on all desktops?"
 msgstr "ຄວນຈະເຫັນໄດ້ໃນທຸກເດັສທັອບບໍ່?"
 
-#: ../Help/data/messages:319 ../data/messages:595
+#: ../Help/data/messages:319 ../data/messages:615
 msgid "Decorations"
 msgstr "ການຕົກແຕ່ງ"
 
@@ -2742,103 +2762,112 @@ msgstr "ຮູບພາບດ້ານໜ້າ:"
 msgid "Foreground tansparency:"
 msgstr "ຄວາມໂປ່ງໃສຂອງດ້ານໜ້າ:"
 
-#: ../data/messages:1 ../data/messages:911
+#: ../data/messages:1 ../data/messages:931
 msgid "Behavior"
 msgstr "ພຶດຕິກຳ"
 
-#: ../data/messages:3 ../data/messages:155 ../data/messages:913
+#: ../data/messages:3 ../data/messages:159 ../data/messages:933
 msgid "Position on the screen"
 msgstr "ຕຳແໜ່ງເທິງໜ້າຈໍ"
 
-#: ../data/messages:5 ../data/messages:157 ../data/messages:915
+#: ../data/messages:5 ../data/messages:161 ../data/messages:935
 msgid "Choose which border of the screen the dock will be placed on:"
 msgstr "ເລືອກຂອບຂອງໜ້າຈໍທີ່ແທ່ນດັອກຈະຖືກວາງ:"
 
-#: ../data/messages:15 ../data/messages:175 ../data/messages:929
+#: ../data/messages:15 ../data/messages:179 ../data/messages:949
 msgid "Multi-screens"
 msgstr "ຫຼາຍໜ້າຈໍ"
 
-#: ../data/messages:17 ../data/messages:189
+#: ../data/messages:17 ../data/messages:193
 msgid "Visibility of the main dock"
 msgstr "ການເບິ່ງເຫັນຂອງແທ່ນດັອກຫຼັກ"
 
-#: ../data/messages:19 ../data/messages:191 ../data/messages:933
+#: ../data/messages:19 ../data/messages:195
 msgid ""
 "Modes are sorted from the most intrusive to the less intrusive.\n"
 "When the dock is hidden or below a window, place the mouse on the screen's "
 "border to call it back.\n"
-"When the dock pops up on shortcut, it will appear at the position of your "
-"mouse. The rest of the time, it stays invisible, thus acting like a menu."
+"When the dock pops up on shortcut, it will only appear when recalled. The "
+"rest of the time, it stays invisible, thus acting like a menu."
 msgstr ""
 "ໂໝດຖືກຈັດຮຽງຈາກແບບທີ່ລົບກວນທີ່ສຸດໄປຫາແບບທີ່ລົບກວນນ້ອຍທີ່ສຸດ.\n"
 "ເມື່ອແທ່ນດັອກຖືກເຊື່ອງ ຫຼື ຢູ່ລຸ່ມໜ້າຕ່າງ, ວາງເມົ້າໃສ່ຂອບໜ້າຈໍເພື່ອເອີ້ນມັນຄືນ.\n"
 "ເມື່ອແທ່ນດັອກສະແດງຂຶ້ນເມື່ອກົດທາງລັດ, ມັນຈະປາກົດທີ່ຕຳແໜ່ງຂອງເມົ້າຂອງທ່ານ. ເວລາທີ່ເຫຼືອ, "
 "ມັນຈະເບິ່ງບໍ່ເຫັນ, ເຮັດໜ້າທີ່ຄືກັບເມນູ."
 
-#: ../data/messages:25 ../data/messages:197 ../data/messages:939
+#: ../data/messages:25 ../data/messages:201 ../data/messages:959
 msgid "Reserve space for the dock"
 msgstr "ຈອງພື້ນທີ່ສຳລັບແທ່ນດັອກ"
 
-#: ../data/messages:27 ../data/messages:199 ../data/messages:941
+#: ../data/messages:27 ../data/messages:203 ../data/messages:961
 msgid "Keep the dock below"
 msgstr "ຮັກສາແທ່ນດັອກໄວ້ດ້ານລຸ່ມ"
 
-#: ../data/messages:29 ../data/messages:201 ../data/messages:943
+#: ../data/messages:29 ../data/messages:205 ../data/messages:963
 msgid "Hide the dock when it overlaps the current window"
 msgstr "ເຊື່ອງແທ່ນດັອກເມື່ອມັນຊ້ອນທັບໜ້າຕ່າງປັດຈຸບັນ"
 
-#: ../data/messages:31 ../data/messages:203 ../data/messages:945
+#: ../data/messages:31 ../data/messages:207 ../data/messages:965
 msgid "Hide the dock whenever it overlaps any window"
 msgstr "ເຊື່ອງແທ່ນດັອກທຸກຄັ້ງທີ່ມັນຊ້ອນທັບໜ້າຕ່າງໃດໜຶ່ງ"
 
-#: ../data/messages:33 ../data/messages:205 ../data/messages:947
+#: ../data/messages:33 ../data/messages:209 ../data/messages:967
 msgid "Keep the dock hidden"
 msgstr "ຮັກສາແທ່ນດັອກໃຫ້ເຊື່ອງໄວ້"
 
-#: ../data/messages:35 ../data/messages:207
+#: ../data/messages:35 ../data/messages:211
 msgid "Pop-up on shortcut"
 msgstr "ສະແດງຂຶ້ນເມື່ອກົດທາງລັດ"
 
-#: ../data/messages:37 ../data/messages:209
+#: ../data/messages:37 ../data/messages:213
 msgid "Effect used to hide the dock:"
 msgstr "ເອັບເຟັກທີ່ໃຊ້ເພື່ອເຊື່ອງແທ່ນດັອກ:"
 
-#: ../data/messages:39 ../data/messages:71 ../data/messages:211
+#: ../data/messages:39 ../data/messages:75 ../data/messages:215
 msgid "None"
 msgstr "ບໍ່ມີ"
 
-#: ../data/messages:51 ../data/messages:245
+#: ../data/messages:51 ../data/messages:249
 msgid ""
-"When you press the shortcut, the dock will show itself at the potition of "
-"your mouse. The rest of the time, it stays invisible, thus acting like a "
-"menu."
+"When you press the shortcut, the dock will show itself. The rest of the "
+"time, it stays invisible, thus acting like a menu."
 msgstr ""
 "ເມື່ອທ່ານກົດທາງລັດ, ແທ່ນດັອກຈະສະແດງຕົວມັນເອງຢູ່ທີ່ຕຳແໜ່ງຂອງເມົ້າຂອງທ່ານ. ເວລາທີ່ເຫຼືອ, "
 "ມັນຈະເບິ່ງບໍ່ເຫັນ, ເຮັດໜ້າທີ່ຄືກັບເມນູ."
 
-#: ../data/messages:53 ../data/messages:247
+#: ../data/messages:53 ../data/messages:251
 msgid "Keyboard shortcut to pop-up the dock:"
 msgstr "ປຸ່ມລັດແປ້ນພິມເພື່ອສະແດງແທ່ນດັອກ:"
 
-#: ../data/messages:55
+#: ../data/messages:55 ../data/messages:253
+msgid ""
+"When you press the shortcut, the dock will show itself at the potition of "
+"your mouse instead of its usual position. Only available on X11."
+msgstr ""
+
+#: ../data/messages:57 ../data/messages:255
+msgid "Pop-up the dock at the current mouse position:"
+msgstr ""
+
+#: ../data/messages:59
 msgid "Visibility of sub-docks"
 msgstr "ການເບິ່ງເຫັນຂອງແທ່ນດັອກຍ່ອຍ"
 
-#: ../data/messages:57 ../data/messages:251
+#: ../data/messages:61 ../data/messages:259
 msgid ""
 "they will appear either when you click or when you linger over the icon "
 "pointing on it."
 msgstr "ພວກມັນຈະປາກົດຂຶ້ນເມື່ອທ່ານຄລິກ ຫຼື ເມື່ອທ່ານຄ້າງເມົ້າໄວ້ເທິງໄອຄອນທີ່ຊີ້ໃສ່ມັນ."
 
-#: ../data/messages:61 ../data/messages:255
+#: ../data/messages:65 ../data/messages:263
 msgid "Appear on mouse over"
 msgstr "ປາກົດເມື່ອເມົ້າຢູ່ເທິງ"
 
-#: ../data/messages:63 ../data/messages:257
+#: ../data/messages:67 ../data/messages:265
 msgid "Appear on click"
 msgstr "ປາກົດເມື່ອຄລິກ"
 
-#: ../data/messages:67
+#: ../data/messages:71
 msgid ""
 "None       : Don't show opened windows in the dock.\n"
 "Minimalistic: Mix applications with its launcher, show other windows only if "
@@ -2855,136 +2884,136 @@ msgstr ""
 "ຈັດກຸ່ມໜ້າຕ່າງເຂົ້າກັນໃນແທ່ນດັອກຍ່ອຍ (ຄ່າເລີ່ມຕົ້ນ).\n"
 "ແຍກ: ແຍກແຖບໜ້າວຽກອອກຈາກໂຕເປີດໂປຣແກຣມ ແລະ ສະແດງສະເພາະໜ້າຕ່າງທີ່ຢູ່ໃນເດັສທັອບປັດຈຸບັນ."
 
-#: ../data/messages:69
+#: ../data/messages:73
 msgid "Behaviour of the Taskbar:"
 msgstr "ພຶດຕິກຳຂອງແຖບໜ້າວຽກ:"
 
-#: ../data/messages:73
+#: ../data/messages:77
 msgid "Minimalistic"
 msgstr "ນ້ອຍທີ່ສຸດ"
 
-#: ../data/messages:75
+#: ../data/messages:79
 msgid "Integrated"
 msgstr "ລວມ"
 
-#: ../data/messages:77
+#: ../data/messages:81
 msgid "Separated"
 msgstr "ແຍກ"
 
-#: ../data/messages:79 ../data/messages:283
+#: ../data/messages:83 ../data/messages:291
 msgid "Place new icons"
 msgstr "ວາງໄອຄອນໃໝ່"
 
-#: ../data/messages:81 ../data/messages:285
+#: ../data/messages:85 ../data/messages:293
 msgid "At the beginning of the dock"
 msgstr "ຢູ່ຕອນຕົ້ນຂອງແທ່ນດັອກ"
 
-#: ../data/messages:83 ../data/messages:287
+#: ../data/messages:87 ../data/messages:295
 msgid "Before the launchers"
 msgstr "ກ່ອນໂຕເປີດໂປຣແກຣມ"
 
-#: ../data/messages:85 ../data/messages:289
+#: ../data/messages:89 ../data/messages:297
 msgid "After the launchers"
 msgstr "ຫຼັງໂຕເປີດໂປຣແກຣມ"
 
-#: ../data/messages:87 ../data/messages:291
+#: ../data/messages:91 ../data/messages:299
 msgid "At the end of the dock"
 msgstr "ຢູ່ຕອນທ້າຍຂອງແທ່ນດັອກ"
 
-#: ../data/messages:89 ../data/messages:293
+#: ../data/messages:93 ../data/messages:301
 msgid "After a given icon"
 msgstr "ຫຼັງຈາກໄອຄອນທີ່ກຳນົດ"
 
-#: ../data/messages:91 ../data/messages:295
+#: ../data/messages:95 ../data/messages:303
 msgid "Place new icons after this one"
 msgstr "ວາງໄອຄອນໃໝ່ຫຼັງຈາກອັນນີ້"
 
-#: ../data/messages:93
+#: ../data/messages:97
 msgid "Icons' animations and effects"
 msgstr "ອະນິເມຊັນ ແລະ ເອັບເຟັກຂອງໄອຄອນ"
 
-#: ../data/messages:95
+#: ../data/messages:99
 msgid "On mouse hover:"
 msgstr "ເມື່ອເມົ້າຢູ່ເທິງ:"
 
-#: ../data/messages:97
+#: ../data/messages:101
 msgid "On click:"
 msgstr "ເມື່ອຄລິກ:"
 
-#: ../data/messages:99
+#: ../data/messages:103
 msgid "On appearance/disappearance:"
 msgstr "ເມື່ອປາກົດ/ຫາຍໄປ:"
 
-#: ../data/messages:101
+#: ../data/messages:105
 msgid "Evaporate"
 msgstr "ລະເຫີຍ"
 
-#: ../data/messages:105
+#: ../data/messages:109
 msgid "Explode"
 msgstr "ລະເບີດ"
 
-#: ../data/messages:107
+#: ../data/messages:111
 msgid "Break"
 msgstr "ແຕກ"
 
-#: ../data/messages:109
+#: ../data/messages:113
 msgid "Black Hole"
 msgstr "ຂຸມດຳ"
 
-#: ../data/messages:111
+#: ../data/messages:115
 msgid "Random"
 msgstr "ສຸ່ມ"
 
-#: ../data/messages:121 ../data/messages:559 ../data/messages:707
-#: ../data/messages:821 ../data/messages:855 ../data/messages:893
+#: ../data/messages:125 ../data/messages:579 ../data/messages:727
+#: ../data/messages:841 ../data/messages:875 ../data/messages:913
 msgid "Custom"
 msgstr "ກຳນົດເອງ"
 
-#: ../data/messages:123 ../data/messages:761
+#: ../data/messages:127 ../data/messages:781
 msgid "Colour"
 msgstr "ສີ"
 
-#: ../data/messages:127
+#: ../data/messages:131
 msgid "Choose a theme of icons :"
 msgstr "ເລືອກຊຸດຮູບແບບຂອງໄອຄອນ :"
 
-#: ../data/messages:129 ../data/messages:963
+#: ../data/messages:133 ../data/messages:983
 msgid "Icons size:"
 msgstr "ຂະໜາດໄອຄອນ:"
 
-#: ../data/messages:131 ../data/messages:969
+#: ../data/messages:135 ../data/messages:989
 msgid "Very small"
 msgstr "ນ້ອຍຫຼາຍ"
 
-#: ../data/messages:133 ../data/messages:971
+#: ../data/messages:137 ../data/messages:991
 msgid "Small"
 msgstr "ນ້ອຍ"
 
-#: ../data/messages:135 ../data/messages:973
+#: ../data/messages:139 ../data/messages:993
 msgid "Medium"
 msgstr "ປານກາງ"
 
-#: ../data/messages:137 ../data/messages:975
+#: ../data/messages:141 ../data/messages:995
 msgid "Big"
 msgstr "ໃຫຍ່"
 
-#: ../data/messages:139 ../data/messages:977
+#: ../data/messages:143 ../data/messages:997
 msgid "Very Big"
 msgstr "ໃຫຍ່ຫຼາຍ"
 
-#: ../data/messages:143 ../data/messages:535
+#: ../data/messages:147 ../data/messages:555
 msgid "Choose the default view for main docks :"
 msgstr "ເລືອກມຸມມອງເລີ່ມຕົ້ນສຳລັບແທ່ນດັອກຫຼັກ :"
 
-#: ../data/messages:145 ../data/messages:539
+#: ../data/messages:149 ../data/messages:559
 msgid "You can overwrite this parameter for each sub-dock."
 msgstr "ທ່ານສາມາດປ່ຽນແທນພາຣາມິເຕີນີ້ໄດ້ສຳລັບແຕ່ລະແທ່ນດັອກຍ່ອຍ."
 
-#: ../data/messages:147 ../data/messages:541
+#: ../data/messages:151 ../data/messages:561
 msgid "Choose the default view for sub-docks :"
 msgstr "ເລືອກມຸມມອງເລີ່ມຕົ້ນສຳລັບແທ່ນດັອກຍ່ອຍ :"
 
-#: ../data/messages:151
+#: ../data/messages:155
 msgid ""
 "Many applets provide shortkeys for their actions. As soon as an applet is "
 "enabled, its shortkeys become available.\n"
@@ -2994,7 +3023,7 @@ msgstr ""
 "ແອັບເປັດຫຼາຍອັນມີປຸ່ມລັດສຳລັບການກະທຳຂອງມັນ. ທັນທີທີ່ແອັບເປັດຖືກເປີດໃຊ້, ປຸ່ມລັດຂອງມັນກໍຈະສາມາດໃຊ້ໄດ້.\n"
 "ຄລິກສອງຄັ້ງໃສ່ແຖວ, ແລະ ກົດປຸ່ມລັດທີ່ທ່ານຕ້ອງການໃຊ້ສຳລັບການກະທຳທີ່ກ່ຽວຂ້ອງ."
 
-#: ../data/messages:167 ../data/messages:925
+#: ../data/messages:171 ../data/messages:945
 msgid ""
 "When set to 0 the dock will position itself relative to the left corner if "
 "horizontal and the top corner if vertical. When set to 1 it will position "
@@ -3006,15 +3035,15 @@ msgstr ""
 "ເມື່ອຕັ້ງເປັນ 1 ມັນຈະວາງຕຳແໜ່ງຕົວເອງທຽບກັບມຸມຂວາຖ້າເປັນແນວນອນ ແລະ ມຸມລຸ່ມຖ້າເປັນແນວຕັ້ງ. "
 "ເມື່ອຕັ້ງເປັນ 0.5, ມັນຈະວາງຕຳແໜ່ງຕົວເອງທຽບກັບຈຸດກາງຂອງຂອບໜ້າຈໍ."
 
-#: ../data/messages:169 ../data/messages:927
+#: ../data/messages:173 ../data/messages:947
 msgid "Relative alignment:"
 msgstr "ການຈັດວາງສຳພັດ:"
 
-#: ../data/messages:177 ../data/messages:949
+#: ../data/messages:181 ../data/messages:969
 msgid "Offset from the screen's edge"
 msgstr "ໄລຍະຫ່າງຈາກຂອບໜ້າຈໍ"
 
-#: ../data/messages:179 ../data/messages:951
+#: ../data/messages:183 ../data/messages:971
 msgid ""
 "Gap from the absolute position on the screen's edge, in pixels. You can also "
 "move the dock by holding the ALT or CTRL key and the left mouse button."
@@ -3022,100 +3051,100 @@ msgstr ""
 "ຊ່ອງຫວ່າງຈາກຕຳແໜ່ງສຳບູນເທິງຂອບໜ້າຈໍ, ເປັນພິກເຊລ. ທ່ານຍັງສາມາດຍ້າຍແທ່ນດັອກໄດ້ໂດຍການກົດປຸ່ມ ALT "
 "ຫຼື CTRL ຄ້າງໄວ້ ແລະ ປຸ່ມເມົ້າຊ້າຍ."
 
-#: ../data/messages:181 ../data/messages:953
+#: ../data/messages:185 ../data/messages:973
 msgid "Lateral offset:"
 msgstr "ໄລຍະຫ່າງດ້ານຂ້າງ:"
 
-#: ../data/messages:183 ../data/messages:955
+#: ../data/messages:187 ../data/messages:975
 msgid ""
 "in pixels. You can also move the dock by holding the ALT or CTRL key and the "
 "left mouse button."
 msgstr ""
 "ເປັນພິກເຊລ. ທ່ານຍັງສາມາດຍ້າຍແທ່ນດັອກໄດ້ໂດຍການກົດປຸ່ມ ALT ຫຼື CTRL ຄ້າງໄວ້ ແລະ ປຸ່ມເມົ້າຊ້າຍ."
 
-#: ../data/messages:185 ../data/messages:957
+#: ../data/messages:189 ../data/messages:977
 msgid "Distance to the screen edge:"
 msgstr "ໄລຍະຫ່າງຫາຂອບໜ້າຈໍ:"
 
-#: ../data/messages:187
+#: ../data/messages:191
 msgid "Accessibility"
 msgstr "ການເຂົ້າເຖິງ"
 
-#: ../data/messages:223
+#: ../data/messages:227
 msgid "The higher, the faster the dock will appear"
 msgstr "ຍິ່ງສູງ, ແທ່ນດັອກກໍຈະປາກົດຂຶ້ນໄວຂຶ້ນ"
 
-#: ../data/messages:225
+#: ../data/messages:229
 msgid "Callback sensitivity:"
 msgstr "ຄວາມໄວໃນການຕອບສະໜອງ:"
 
-#: ../data/messages:227
+#: ../data/messages:231
 msgid "high"
 msgstr "ສູງ"
 
-#: ../data/messages:229
+#: ../data/messages:233
 msgid "low"
 msgstr "ຕ່ຳ"
 
-#: ../data/messages:231
+#: ../data/messages:235
 msgid "How to call the dock back:"
 msgstr "ວິທີເອີ້ນແທ່ນດັອກກັບຄືນ:"
 
-#: ../data/messages:233
+#: ../data/messages:237
 msgid "Hit the screen's border"
 msgstr "ແຕະທີ່ຂອບໜ້າຈໍ"
 
-#: ../data/messages:235
+#: ../data/messages:239
 msgid "Hit where the dock is"
 msgstr "ແຕະບ່ອນທີ່ແທ່ນດັອກຢູ່"
 
-#: ../data/messages:237
+#: ../data/messages:241
 msgid "Hit the screen's corner"
 msgstr "ແຕະທີ່ມຸມໜ້າຈໍ"
 
-#: ../data/messages:239
+#: ../data/messages:243
 msgid "Hit a zone"
 msgstr "ແຕະທີ່ເຂດ"
 
-#: ../data/messages:241
+#: ../data/messages:245
 msgid "Size of the zone :"
 msgstr "ຂະໜາດຂອງເຂດ :"
 
-#: ../data/messages:243
+#: ../data/messages:247
 msgid "Image to display on the zone :"
 msgstr "ຮູບພາບທີ່ຈະສະແດງໃນເຂດ :"
 
-#: ../data/messages:249
+#: ../data/messages:257
 msgid "Sub-docks' visibility"
 msgstr "ການເບິ່ງເຫັນຂອງແທ່ນດັອກຍ່ອຍ"
 
-#: ../data/messages:259 ../data/messages:263
+#: ../data/messages:267 ../data/messages:271
 msgid "in ms."
 msgstr "ເປັນ ມລວ."
 
-#: ../data/messages:261
+#: ../data/messages:269
 msgid "Delay before displaying a sub-dock:"
 msgstr "ການໜ່ວງເວລາກ່ອນສະແດງແທ່ນດັອກຍ່ອຍ:"
 
-#: ../data/messages:265
+#: ../data/messages:273
 msgid "Delay before leaving a sub-dock takes effect:"
 msgstr "ການໜ່ວງເວລາກ່ອນອອກຈາກແທ່ນດັອກຍ່ອຍມີຜົນ:"
 
-#: ../data/messages:267
+#: ../data/messages:275
 msgid "TaskBar"
 msgstr "ແຖບໜ້າວຽກ"
 
-#: ../data/messages:271
+#: ../data/messages:279
 msgid ""
 "Cairo-Dock will then act as your taskbar. It is recommended to remove any "
 "other taskbars."
 msgstr "Cairo-Dock ຈະເຮັດໜ້າທີ່ເປັນແຖບໜ້າວຽກຂອງທ່ານ. ແນະນຳໃຫ້ລຶບແຖບໜ້າວຽກອື່ນໆອອກ."
 
-#: ../data/messages:273
+#: ../data/messages:281
 msgid "Show currently opened applications in the dock?"
 msgstr "ສະແດງໂປຣແກຣມທີ່ກຳລັງເປີດຢູ່ໃນແທ່ນດັອກບໍ່?"
 
-#: ../data/messages:275
+#: ../data/messages:283
 msgid ""
 "Allows launchers to act as applications when their programs are running and "
 "displays a marker on icons to indicate this. You can launch other occurences "
@@ -3124,23 +3153,23 @@ msgstr ""
 "ອະນຸຍາດໃຫ້ໂຕເປີດໂປຣແກຣມເຮັດໜ້າທີ່ເປັນໂປຣແກຣມເມື່ອໂປຣແກຣມຂອງພວກມັນກຳລັງເຮັດວຽກ ແລະ "
 "ສະແດງເຄື່ອງໝາຍເທິງໄອຄອນເພື່ອບອກສິ່ງນີ້. ທ່ານສາມາດເປີດໂປຣແກຣມໂຕອື່ນໄດ້ດ້ວຍ SHIFT+ຄລິກ."
 
-#: ../data/messages:277
+#: ../data/messages:285
 msgid "Mix launchers and applications"
 msgstr "ປະສົມໂຕເປີດໂປຣແກຣມ ແລະ ໂປຣແກຣມ"
 
-#: ../data/messages:279
+#: ../data/messages:287
 msgid "Only show applications on current desktop"
 msgstr "ສະແດງສະເພາະໂປຣແກຣມໃນເດັສທັອບປັດຈຸບັນ"
 
-#: ../data/messages:281
+#: ../data/messages:289
 msgid "Only show icons whose windows are minimised"
 msgstr "ສະແດງສະເພາະໄອຄອນທີ່ໜ້າຕ່າງຖືກຫຍໍ້ລົງ"
 
-#: ../data/messages:297
+#: ../data/messages:305
 msgid "Automatically add a separator"
 msgstr "ເພີ່ມໂຕຂັ້ນໂດຍອັດຕະໂນມັດ"
 
-#: ../data/messages:299
+#: ../data/messages:307
 msgid ""
 "This allows you to group all the windows of a given application into a "
 "unique sub-dock, and to act on all of the windows at the same time."
@@ -3148,23 +3177,23 @@ msgstr ""
 "ນີ້ອະນຸຍາດໃຫ້ທ່ານຈັດກຸ່ມໜ້າຕ່າງທັງໝົດຂອງໂປຣແກຣມໃດໜຶ່ງເຂົ້າໃນແທ່ນດັອກຍ່ອຍດຽວ, ແລະ "
 "ກະທຳກັບໜ້າຕ່າງທັງໝົດໃນເວລາດຽວກັນ."
 
-#: ../data/messages:301
+#: ../data/messages:309
 msgid "Group windows from the same application in a sub-dock ?"
 msgstr "ຈັດກຸ່ມໜ້າຕ່າງຈາກໂປຣແກຣມດຽວກັນໃນແທ່ນດັອກຍ່ອຍບໍ່ ?"
 
-#: ../data/messages:303 ../data/messages:313
+#: ../data/messages:311 ../data/messages:321
 msgid "Enter the class of the applications, separated by a semi-colon ';'"
 msgstr "ໃສ່ຊັ້ນຂອງໂປຣແກຣມ, ແຍກດ້ວຍເຄື່ອງໝາຍຈ້ຳຈຸດ ';'"
 
-#: ../data/messages:305 ../data/messages:315
+#: ../data/messages:313 ../data/messages:323
 msgid "\t\tExcept the following classes:"
 msgstr "\t\tຍົກເວັ້ນຊັ້ນຕໍ່ໄປນີ້:"
 
-#: ../data/messages:307
+#: ../data/messages:315
 msgid "Representation"
 msgstr "ການສະແດງຜົນ"
 
-#: ../data/messages:309
+#: ../data/messages:317
 msgid ""
 "If not set, the icon provided by X for each application will be used. If "
 "set, the same icon as the corresponding launcher will be used for each "
@@ -3173,11 +3202,11 @@ msgstr ""
 "ຖ້າບໍ່ໄດ້ຕັ້ງຄ່າ, ໄອຄອນທີ່ X ໃຫ້ສຳລັບແຕ່ລະໂປຣແກຣມຈະຖືກນຳໃຊ້. ຖ້າຕັ້ງຄ່າ, "
 "ໄອຄອນດຽວກັນກັບໂຕເປີດໂປຣແກຣມທີ່ກ່ຽວຂ້ອງຈະຖືກນຳໃຊ້ສຳລັບແຕ່ລະໂປຣແກຣມ."
 
-#: ../data/messages:311
+#: ../data/messages:319
 msgid "Overwrite the X icon with the launchers' icon?"
 msgstr "ຂຽນທັບໄອຄອນ X ດ້ວຍໄອຄອນຂອງໂຕເປີດໂປຣແກຣມບໍ່?"
 
-#: ../data/messages:317
+#: ../data/messages:325
 msgid ""
 "A composite manager is required to display the thumbnail.\n"
 "OpenGL is required to draw the icon bent backwards."
@@ -3185,134 +3214,189 @@ msgstr ""
 "ຕ້ອງການໂຕຈັດການການປະສົມພາບເພື່ອສະແດງຮູບຕົວຢ່າງຂະໜາດນ້ອຍ.\n"
 "ຕ້ອງການ OpenGL ເພື່ອແຕ້ມໄອຄອນໂຄ້ງໄປທາງຫຼັງ."
 
-#: ../data/messages:319
+#: ../data/messages:327
 msgid "How to draw minimised windows ?"
 msgstr "ວິທີແຕ້ມໜ້າຕ່າງທີ່ຖືກຫຍໍ້ ?"
 
-#: ../data/messages:321
+#: ../data/messages:329
 msgid "Make the icon transparent"
 msgstr "ເຮັດໃຫ້ໄອຄອນໂປ່ງໃສ"
 
-#: ../data/messages:323
+#: ../data/messages:331
 msgid "Show a window's thumbnail"
 msgstr "ສະແດງຮູບຕົວຢ່າງຂະໜາດນ້ອຍຂອງໜ້າຕ່າງ"
 
-#: ../data/messages:325
+#: ../data/messages:333
 msgid "Draw it bent backwards"
 msgstr "ແຕ້ມມັນໃຫ້ໂຄ້ງໄປທາງຫຼັງ"
 
-#: ../data/messages:327
+#: ../data/messages:335
 msgid "Transparency of icons whose window is minimised:"
 msgstr "ຄວາມໂປ່ງໃສຂອງໄອຄອນທີ່ໜ້າຕ່າງຖືກຫຍໍ້:"
 
-#: ../data/messages:329 ../data/messages:483 ../data/messages:609
-#: ../data/messages:635 ../data/messages:733
+#: ../data/messages:337 ../data/messages:499 ../data/messages:629
+#: ../data/messages:655 ../data/messages:753
 msgid "Opaque"
 msgstr "ທຶບແສງ"
 
-#: ../data/messages:331 ../data/messages:481 ../data/messages:607
-#: ../data/messages:633 ../data/messages:731
+#: ../data/messages:339 ../data/messages:497 ../data/messages:627
+#: ../data/messages:653 ../data/messages:751
 msgid "Transparent"
 msgstr "ໂປ່ງໃສ"
 
-#: ../data/messages:333
+#: ../data/messages:341
 msgid "Play a short animation of the icon when its window becomes active"
 msgstr "ຫຼິ້ນອະນິເມຊັນສັ້ນໆຂອງໄອຄອນເມື່ອໜ້າຕ່າງຂອງມັນເຄື່ອນໄຫວ"
 
-#: ../data/messages:335
+#: ../data/messages:343
 msgid "\"...\" will be added at the end if the name is too long."
 msgstr "\"...\" ຈະຖືກເພີ່ມໃສ່ທ້າຍຖ້າຊື່ຍາວເກີນໄປ."
 
-#: ../data/messages:337
+#: ../data/messages:345
 msgid "Maximum number of characters in application name:"
 msgstr "ຈຳນວນຕົວອັກສອນສູງສຸດໃນຊື່ໂປຣແກຣມ:"
 
-#: ../data/messages:339
+#: ../data/messages:347
 msgid "Interaction"
 msgstr "ການໂຕ້ຕອບ"
 
-#: ../data/messages:341
+#: ../data/messages:349
 msgid "Action on middle-click on the related application"
 msgstr "ການກະທຳເມື່ອຄລິກກາງໃສ່ໂປຣແກຣມທີ່ກ່ຽວຂ້ອງ"
 
-#: ../data/messages:343
+#: ../data/messages:351
 msgid "Nothing"
 msgstr "ບໍ່ມີຫຍັງ"
 
-#: ../data/messages:347
+#: ../data/messages:355
 msgid "Minimize"
 msgstr "ຫຍໍ້ລົງ"
 
-#: ../data/messages:349
+#: ../data/messages:357
 msgid "Launch new"
 msgstr "ເປີດໃໝ່"
 
-#: ../data/messages:351
+#: ../data/messages:359
 msgid "Lower"
 msgstr "ລົງລຸ່ມ"
 
-#: ../data/messages:353
+#: ../data/messages:361
 msgid "This is the default behaviour of most taskbars."
 msgstr "ນີ້ແມ່ນພຶດຕິກຳເລີ່ມຕົ້ນຂອງແຖບໜ້າວຽກສ່ວນໃຫຍ່."
 
-#: ../data/messages:355
+#: ../data/messages:363
 msgid ""
 "Minimise the window when its icon is clicked, if it was already the active "
 "window ?"
 msgstr "ຫຍໍ້ໜ້າຕ່າງລົງເມື່ອຄລິກໄອຄອນຂອງມັນ, ຖ້າມັນເປັນໜ້າຕ່າງທີ່ເຄື່ອນໄຫວຢູ່ແລ້ວບໍ່ ?"
 
-#: ../data/messages:357
+#: ../data/messages:365
 msgid "Only if your Window Manager supports it."
 msgstr "ສະເພາະຖ້າໂຕຈັດການໜ້າຕ່າງຂອງທ່ານຮອງຮັບ."
 
-#: ../data/messages:359
+#: ../data/messages:367
 msgid ""
 "Present windows preview on click when several windows are grouped together"
 msgstr "ສະແດງຕົວຢ່າງໜ້າຕ່າງເມື່ອຄລິກ ເມື່ອມີຫຼາຍໜ້າຕ່າງຖືກຈັດກຸ່ມເຂົ້າກັນ"
 
-#: ../data/messages:361
+#: ../data/messages:369
 msgid "Highlight applications requiring your attention with a dialog bubble"
 msgstr "ເນັ້ນໂປຣແກຣມທີ່ຕ້ອງການຄວາມສົນໃຈຂອງທ່ານດ້ວຍຟອງຂໍ້ຄວາມ"
 
-#: ../data/messages:363
+#: ../data/messages:371
 msgid "in seconds"
 msgstr "ເປັນວິນາທີ"
 
-#: ../data/messages:365
+#: ../data/messages:373
 msgid "Duration of the dialog:"
 msgstr "ໄລຍະເວລາຂອງກ່ອງໂຕ້ຕອບ:"
 
-#: ../data/messages:367
+#: ../data/messages:375
 msgid ""
 "It will notify you even if, for instance, you are watching a movie in full "
 "screen or you are on another desktop.\n"
 msgstr "ມັນຈະແຈ້ງເຕືອນທ່ານເຖິງແມ່ນວ່າ, ຕົວຢ່າງ, ທ່ານກຳລັງເບິ່ງໜັງແບບເຕັມຈໍ ຫຼື ທ່ານຢູ່ເດັສທັອບອື່ນ.\n"
 
-#: ../data/messages:369
+#: ../data/messages:377
 msgid "Force the following applications to demand your attention"
 msgstr "ບັງຄັບໃຫ້ໂປຣແກຣມຕໍ່ໄປນີ້ຮຽກຮ້ອງຄວາມສົນໃຈຂອງທ່ານ"
 
-#: ../data/messages:371
+#: ../data/messages:379
 msgid "Highlight applications demanding your attention with an animation"
 msgstr "ເນັ້ນໂປຣແກຣມທີ່ຮຽກຮ້ອງຄວາມສົນໃຈຂອງທ່ານດ້ວຍອະນິເມຊັນ"
 
-#: ../data/messages:375
+#: ../data/messages:383
 msgid "Enable new code paths on X11 to test for regressions."
 msgstr "ເປີດໃຊ້ເສັ້ນທາງໂຄດໃໝ່ໃນ X11 ເພື່ອທົດສອບການຖົດຖອຍ."
 
-#: ../data/messages:377
+#: ../data/messages:385
 msgid "Experimental drawing code (X11)"
 msgstr "ໂຄດແຕ້ມຮູບແບບທົດລອງ (X11)"
 
-#: ../data/messages:379
+#: ../data/messages:387
+msgid "Additional UI scaling"
+msgstr ""
+
+#: ../data/messages:389
+msgid ""
+"Scale the UI additionally by this factor. You can use this as a workaround "
+"if the dock appears too small or too large."
+msgstr ""
+
+#: ../data/messages:391
+msgid "UI scaling factor :"
+msgstr ""
+
+#: ../data/messages:393 ../data/messages:567 ../data/messages:689
+#: ../data/messages:811
+msgid "smaller"
+msgstr "ນ້ອຍລົງ"
+
+#: ../data/messages:395 ../data/messages:691 ../data/messages:813
+msgid "bigger"
+msgstr "ໃຫຍ່ຂຶ້ນ"
+
+#: ../data/messages:397
+msgid ""
+"Select to only apply the above scaling factor when running in an environment "
+"with a specific display server."
+msgstr ""
+
+#: ../data/messages:399
+msgid "Apply scaling on display server:"
+msgstr ""
+
+#: ../data/messages:401
+msgid "X11"
+msgstr ""
+
+#: ../data/messages:403
+msgid "Wayland"
+msgstr ""
+
+#: ../data/messages:405
+msgid "Always"
+msgstr ""
+
+#: ../data/messages:407
+msgid ""
+"Select this if fonts in menus are already scaled by GTK (\"Scaling factor\" "
+"setting on the \"Fonts\" tab of GNOME Tweaks)."
+msgstr ""
+
+#: ../data/messages:409
+msgid "Do not scale fonts in menus"
+msgstr ""
+
+#: ../data/messages:411
 msgid "Animations speed"
 msgstr "ຄວາມໄວຂອງອະນິເມຊັນ"
 
-#: ../data/messages:381
+#: ../data/messages:413
 msgid "Animate sub-docks when they appear"
 msgstr "ສ້າງອະນິເມຊັນໃຫ້ແທ່ນດັອກຍ່ອຍເມື່ອພວກມັນປາກົດ"
 
-#: ../data/messages:383
+#: ../data/messages:415
 msgid ""
 "Icons will appear folded on themselves and will then unfold until they fill "
 "the whole dock. The smaller this value, the faster this will be."
@@ -3320,68 +3404,68 @@ msgstr ""
 "ໄອຄອນຕ່າງໆຈະປະກົດຂຶ້ນໃນລັກສະນະຫຸບເຂົ້າ, ຈາກນັ້ນຈຶ່ງຄ່ອຍໆກາງອອກຈົນເຕັມພື້ນທີ່ຂອງດັອກ. "
 "ຄ່າຍິ່ງນ້ອຍເທົ່າໃດ, ການສະແດງຜົນກໍຈະຍິ່ງໄວຂຶ້ນເທົ່ານັ້ນ."
 
-#: ../data/messages:385
+#: ../data/messages:417
 msgid "Animation unfolding duration:"
 msgstr "ໄລຍະເວລາຂອງອະນິເມຊັນການເປີດອອກ:"
 
-#: ../data/messages:387 ../data/messages:395 ../data/messages:399
-#: ../data/messages:407 ../data/messages:411
+#: ../data/messages:419 ../data/messages:427 ../data/messages:431
+#: ../data/messages:439 ../data/messages:443
 msgid "fast"
 msgstr "ໄວ"
 
-#: ../data/messages:389 ../data/messages:397 ../data/messages:401
-#: ../data/messages:409 ../data/messages:413
+#: ../data/messages:421 ../data/messages:429 ../data/messages:433
+#: ../data/messages:441 ../data/messages:445
 msgid "slow"
 msgstr "ຊ້າ"
 
-#: ../data/messages:391 ../data/messages:403
+#: ../data/messages:423 ../data/messages:435
 msgid "The more there are, the slower it will be"
 msgstr "ຍິ່ງມີຫຼາຍ, ກໍຈະຍິ່ງຊ້າ"
 
-#: ../data/messages:393
+#: ../data/messages:425
 msgid "Number of steps in the zoom animation (grow/shrink):"
 msgstr "ຈຳນວນຂັ້ນຕອນໃນອະນິເມຊັນການຊູມ (ຂະຫຍາຍ/ຫຍໍ້):"
 
-#: ../data/messages:405
+#: ../data/messages:437
 msgid "Number of steps in the auto-hide animation (move up/move down):"
 msgstr "ຈຳນວນຂັ້ນຕອນໃນອະນິເມຊັນການເຊື່ອງອັດຕະໂນມັດ (ເລື່ອນຂຶ້ນ/ເລື່ອນລົງ):"
 
-#: ../data/messages:415
+#: ../data/messages:447
 msgid "Refresh rate"
 msgstr "ອັດຕາການໂຫຼດຂໍ້ມູນຄືນໃໝ່"
 
-#: ../data/messages:417 ../data/messages:421 ../data/messages:425
+#: ../data/messages:449 ../data/messages:453 ../data/messages:457
 msgid "in Hz. This is to adjust behaviour relative to your CPU power."
 msgstr "ເປັນ Hz. ນີ້ແມ່ນເພື່ອປັບພຶດຕິກຳໃຫ້ເຂົ້າກັບພະລັງງານ CPU ຂອງທ່ານ."
 
-#: ../data/messages:419
+#: ../data/messages:451
 msgid "Refresh rate when moving cursor into the dock:"
 msgstr "ອັດຕາການໂຫຼດຂໍ້ມູນຄືນໃໝ່ເມື່ອຍ້າຍເຄີເຊີເຂົ້າໃນແທ່ນດັອກ:"
 
-#: ../data/messages:423
+#: ../data/messages:455
 msgid "Animation frequency for the OpenGL backend:"
 msgstr "ຄວາມຖີ່ຂອງອະນິເມຊັນສຳລັບເບື້ອງຫຼັງ OpenGL:"
 
-#: ../data/messages:427
+#: ../data/messages:459
 msgid "Animation frequency for the Cairo backend:"
 msgstr "ຄວາມຖີ່ຂອງອະນິເມຊັນສຳລັບເບື້ອງຫຼັງ Cairo:"
 
-#: ../data/messages:429
+#: ../data/messages:461
 msgid ""
 "The transparency gradation pattern will then be re-calculated in real time. "
 "May need more CPU power."
 msgstr ""
 "ຮູບແບບການໄລ່ສີຄວາມໂປ່ງໃສຈະຖືກຄຳນວນຄືນໃໝ່ໃນເວລາຈິງ. ອາດຈະຕ້ອງການພະລັງງານ CPU ເພີ່ມເຕີມ."
 
-#: ../data/messages:431
+#: ../data/messages:463
 msgid "Reflections should be calculated in real-time?"
 msgstr "ຄວນຄຳນວນພາບສະທ້ອນໃນເວລາຈິງບໍ່?"
 
-#: ../data/messages:433
+#: ../data/messages:465
 msgid "Connection to the Internet"
 msgstr "ການເຊື່ອມຕໍ່ອິນເຕີເນັດ"
 
-#: ../data/messages:435
+#: ../data/messages:467
 msgid ""
 "Maximum time in seconds that you allow the connection to the server to take. "
 "This only limits the connection phase,  once the dock has connected this "
@@ -3390,11 +3474,11 @@ msgstr ""
 "ເວລາສູງສຸດເປັນວິນາທີທີ່ທ່ານອະນຸຍາດໃຫ້ການເຊື່ອມຕໍ່ກັບເຊີບເວີໃຊ້. ນີ້ຈຳກັດພຽງແຕ່ໄລຍະການເຊື່ອມຕໍ່, "
 "ເມື່ອແທ່ນດັອກເຊື່ອມຕໍ່ແລ້ວ ຕົວເລືອກນີ້ກໍບໍ່ມີປະໂຫຍດອີກ."
 
-#: ../data/messages:437
+#: ../data/messages:469
 msgid "Connection timeout :"
 msgstr "ເວລາໝົດກຳນົດຂອງການເຊື່ອມຕໍ່ :"
 
-#: ../data/messages:439
+#: ../data/messages:471
 msgid ""
 "Maximum time in seconds that you allow the whole operation to last. Some "
 "themes can be up to a few MB."
@@ -3402,231 +3486,206 @@ msgstr ""
 "ເວລາສູງສຸດເປັນວິນາທີທີ່ທ່ານອະນຸຍາດໃຫ້ການດຳເນີນການທັງໝົດແກ່ຍາວ. "
 "ບາງຊຸດຮູບແບບອາດມີຂະໜາດເຖິງສອງສາມ MB."
 
-#: ../data/messages:441
+#: ../data/messages:473
 msgid "Maximum time to download a file:"
 msgstr "ເວລາສູງສຸດໃນການດາວໂຫຼດໄຟລ໌:"
 
-#: ../data/messages:443
+#: ../data/messages:475
 msgid "Use this option if you experience problems to connect."
 msgstr "ໃຊ້ຕົວເລືອກນີ້ຖ້າທ່ານປະສົບບັນຫາໃນການເຊື່ອມຕໍ່."
 
-#: ../data/messages:445
+#: ../data/messages:477
 msgid "Force IPv4 ?"
 msgstr "ບັງຄັບໃຊ້ IPv4 ບໍ່ ?"
 
-#: ../data/messages:447
-msgid "Use this option if you connect to the Internet through a proxy."
-msgstr "ໃຊ້ຕົວເລືອກນີ້ຖ້າທ່ານເຊື່ອມຕໍ່ອິນເຕີເນັດຜ່ານພຣັອກຊີ."
-
-#: ../data/messages:449
-msgid "Are you behind a proxy ?"
-msgstr "ທ່ານຢູ່ຫຼັງພຣັອກຊີບໍ່ ?"
-
-#: ../data/messages:451
-msgid "Proxy name :"
-msgstr "ຊື່ພຣັອກຊີ :"
-
-#: ../data/messages:453
-msgid "Port :"
-msgstr "ພອດ :"
-
-#: ../data/messages:455 ../data/messages:459
-msgid ""
-"Let empty if you don't need to log-in to the proxy with a user/password."
-msgstr "ປະໄວ້ຫວ່າງຖ້າທ່ານບໍ່ຈຳເປັນຕ້ອງເຂົ້າສູ່ລະບົບພຣັອກຊີດ້ວຍຊື່ຜູ້ໃຊ້/ລະຫັດຜ່ານ."
-
-#: ../data/messages:457
-msgid "User :"
-msgstr "ຜູ້ໃຊ້ :"
-
-#: ../data/messages:461
-msgid "Password :"
-msgstr "ລະຫັດຜ່ານ :"
-
-#: ../data/messages:471 ../data/messages:489 ../data/messages:993
+#: ../data/messages:487 ../data/messages:505 ../data/messages:1013
 msgid "Colour gradation"
 msgstr "ການໄລ່ສີ"
 
-#: ../data/messages:473
+#: ../data/messages:489
 msgid "Use a background image."
 msgstr "ໃຊ້ຮູບພາບພື້ນຫຼັງ."
 
-#: ../data/messages:477 ../data/messages:699 ../data/messages:753
-#: ../data/messages:773 ../data/messages:811
+#: ../data/messages:493 ../data/messages:719 ../data/messages:773
+#: ../data/messages:793 ../data/messages:831
 msgid "Image file:"
 msgstr "ໄຟລ໌ຮູບພາບ:"
 
-#: ../data/messages:479
+#: ../data/messages:495
 msgid "Image's transparency :"
 msgstr "ຄວາມໂປ່ງໃສຂອງຮູບພາບ :"
 
-#: ../data/messages:485 ../data/messages:999
+#: ../data/messages:501 ../data/messages:1019
 msgid "Repeat image as a pattern to fill background?"
 msgstr "ເຮັດຊ້ຳຮູບພາບເປັນຮູບແບບເພື່ອຕື່ມພື້ນຫຼັງບໍ່?"
 
-#: ../data/messages:487
+#: ../data/messages:503
 msgid "Use a colour gradation."
 msgstr "ໃຊ້ການໄລ່ສີ."
 
-#: ../data/messages:491 ../data/messages:1001
+#: ../data/messages:507 ../data/messages:1021
 msgid "Bright colour:"
 msgstr "ສີສະຫວ່າງ:"
 
-#: ../data/messages:493 ../data/messages:1003
+#: ../data/messages:509 ../data/messages:1023
 msgid "Dark colour:"
 msgstr "ສີເຂັ້ມ:"
 
-#: ../data/messages:495
+#: ../data/messages:511
 msgid "In degrees, in relation to the vertical"
 msgstr "ເປັນອົງສາ, ທຽບກັບແນວຕັ້ງ"
 
-#: ../data/messages:497
+#: ../data/messages:513
 msgid "Angle of the gradation :"
 msgstr "ມຸມຂອງການໄລ່ສີ :"
 
-#: ../data/messages:499
+#: ../data/messages:515
 msgid "If not nul, it will form stripes."
 msgstr "ຖ້າບໍ່ແມ່ນສູນ, ມັນຈະປະກອບເປັນເສັ້ນດ່າງ."
 
-#: ../data/messages:501
+#: ../data/messages:517
 msgid "Repeat the gradation this number of times:"
 msgstr "ເຮັດຊ້ຳການໄລ່ສີຈຳນວນຄັ້ງນີ້:"
 
-#: ../data/messages:503
+#: ../data/messages:519
 msgid "Percentage of the bright colour:"
 msgstr "ເປີເຊັນຂອງສີສະຫວ່າງ:"
 
-#: ../data/messages:505
+#: ../data/messages:521
 msgid "Background when hidden"
 msgstr "ພື້ນຫຼັງເມື່ອເຊື່ອງໄວ້"
 
-#: ../data/messages:507
+#: ../data/messages:523
 msgid "Several applets can be visible even when the dock is hidden"
 msgstr "ແອັບເປັດຫຼາຍອັນສາມາດເບິ່ງເຫັນໄດ້ເຖິງແມ່ນວ່າແທ່ນດັອກຈະຖືກເຊື່ອງໄວ້"
 
-#: ../data/messages:509
+#: ../data/messages:525
 msgid "Default background color when the dock is hidden"
 msgstr "ສີພື້ນຫຼັງເລີ່ມຕົ້ນເມື່ອແທ່ນດັອກຖືກເຊື່ອງໄວ້"
 
-#: ../data/messages:511
+#: ../data/messages:527
 msgid "External Frame"
 msgstr "ຂອບພາຍນອກ"
 
-#: ../data/messages:513 ../data/messages:517 ../data/messages:523
-#: ../data/messages:583 ../data/messages:661
+#: ../data/messages:529 ../data/messages:533 ../data/messages:539
+#: ../data/messages:603 ../data/messages:681
 msgid "in pixels."
 msgstr "ເປັນພິກເຊລ."
 
-#: ../data/messages:515 ../data/messages:567 ../data/messages:765
-#: ../data/messages:901
+#: ../data/messages:531 ../data/messages:587 ../data/messages:785
+#: ../data/messages:921
 msgid "Corner radius"
 msgstr "ລັດສະໝີມຸມ"
 
-#: ../data/messages:519 ../data/messages:569 ../data/messages:903
+#: ../data/messages:535 ../data/messages:589 ../data/messages:923
 msgid "Outline width"
 msgstr "ຄວາມກວ້າງຂອງເສັ້ນຂອບ"
 
-#: ../data/messages:521 ../data/messages:563 ../data/messages:827
-#: ../data/messages:859 ../data/messages:897
+#: ../data/messages:537 ../data/messages:583 ../data/messages:847
+#: ../data/messages:879 ../data/messages:917
 msgid "Outline colour"
 msgstr "ສີຂອງເສັ້ນຂອບ"
 
-#: ../data/messages:525
+#: ../data/messages:541
 msgid "Margin between the frame and the icons or their reflects :"
 msgstr "ຂອບເຂດລະຫວ່າງຂອບ ແລະ ໄອຄອນ ຫຼື ພາບສະທ້ອນຂອງພວກມັນ :"
 
-#: ../data/messages:527
+#: ../data/messages:543
 msgid "Are the bottom left and right corners rounded?"
 msgstr "ມຸມລຸ່ມຊ້າຍ ແລະ ຂວາເປັນມຸມມົນບໍ່?"
 
-#: ../data/messages:529 ../data/messages:1005
+#: ../data/messages:545 ../data/messages:1025
 msgid "Stretch the dock to always fill the screen"
 msgstr "ຍືດແທ່ນດັອກໃຫ້ເຕັມໜ້າຈໍສະເໝີ"
 
-#: ../data/messages:533
+#: ../data/messages:547
+msgid "Docks' content will still stay visible"
+msgstr ""
+
+#: ../data/messages:549
+msgid "Allow the dock to extend beyond the screen"
+msgstr ""
+
+#: ../data/messages:553
 msgid "Main Dock"
 msgstr "ແທ່ນດັອກຫຼັກ"
 
-#: ../data/messages:537
+#: ../data/messages:557
 msgid "Sub-Docks"
 msgstr "ແທ່ນດັອກຍ່ອຍ"
 
-#: ../data/messages:543
+#: ../data/messages:563
 msgid ""
 "You can specify a ratio for the size of the sub-docks' icons, in relation to "
 "the main docks' icons size"
 msgstr "ທ່ານສາມາດກຳນົດອັດຕາສ່ວນຂະໜາດຂອງໄອຄອນໃນແທ່ນດັອກຍ່ອຍ, ທຽບກັບຂະໜາດໄອຄອນໃນແທ່ນດັອກຫຼັກ"
 
-#: ../data/messages:545
+#: ../data/messages:565
 msgid "Ratio for the size of the sub-docks' icons :"
 msgstr "ອັດຕາສ່ວນຂະໜາດຂອງໄອຄອນໃນແທ່ນດັອກຍ່ອຍ :"
 
-#: ../data/messages:547 ../data/messages:669 ../data/messages:791
-msgid "smaller"
-msgstr "ນ້ອຍລົງ"
-
-#: ../data/messages:549
+#: ../data/messages:569
 msgid "larger"
 msgstr "ໃຫຍ່ຂຶ້ນ"
 
-#: ../data/messages:551
+#: ../data/messages:571
 msgid "Dialogs"
 msgstr "ກ່ອງໂຕ້ຕອບ"
 
-#: ../data/messages:553
+#: ../data/messages:573
 msgid "Bubble"
 msgstr "ຟອງ"
 
-#: ../data/messages:561 ../data/messages:857 ../data/messages:883
-#: ../data/messages:895
+#: ../data/messages:581 ../data/messages:877 ../data/messages:903
+#: ../data/messages:915
 msgid "Background colour"
 msgstr "ສີພື້ນຫຼັງ"
 
-#: ../data/messages:565 ../data/messages:861 ../data/messages:881
+#: ../data/messages:585 ../data/messages:881 ../data/messages:901
 msgid "Text colour"
 msgstr "ສີຕົວອັກສອນ"
 
-#: ../data/messages:571
+#: ../data/messages:591
 msgid "Shape of the bubble:"
 msgstr "ຮູບຮ່າງຂອງຟອງ:"
 
-#: ../data/messages:573 ../data/messages:867 ../data/messages:905
+#: ../data/messages:593 ../data/messages:887 ../data/messages:925
 msgid "Font"
 msgstr "ຟອນ"
 
-#: ../data/messages:575 ../data/messages:869
+#: ../data/messages:595 ../data/messages:889
 msgid "Otherwise the default's system one will be used."
 msgstr "ຖ້າບໍ່ດັ່ງນັ້ນ ຈະໃຊ້ອັນເລີ່ມຕົ້ນຂອງລະບົບ."
 
-#: ../data/messages:577 ../data/messages:871 ../data/messages:907
+#: ../data/messages:597 ../data/messages:891 ../data/messages:927
 msgid "Use a custom font for the text?"
 msgstr "ໃຊ້ຟອນກຳນົດເອງສຳລັບຂໍ້ຄວາມບໍ່?"
 
-#: ../data/messages:579 ../data/messages:873 ../data/messages:909
+#: ../data/messages:599 ../data/messages:893 ../data/messages:929
 msgid "Text font:"
 msgstr "ຟອນຂໍ້ຄວາມ:"
 
-#: ../data/messages:581 ../data/messages:637
+#: ../data/messages:601 ../data/messages:657
 msgid "Buttons"
 msgstr "ປຸ່ມ"
 
-#: ../data/messages:585
+#: ../data/messages:605
 msgid "Size of buttons in the info-bubbles (width x height) :"
 msgstr "ຂະໜາດຂອງປຸ່ມໃນຟອງຂໍ້ມູນ (ກວ້າງ x ສູງ) :"
 
-#: ../data/messages:587
+#: ../data/messages:607
 msgid "Name of an image to use for the yes/ok button :"
 msgstr "ຊື່ຂອງຮູບພາບທີ່ຈະໃຊ້ສຳລັບປຸ່ມ ຕົກລົງ/ແມ່ນ :"
 
-#: ../data/messages:589
+#: ../data/messages:609
 msgid "Name of an image to use for the no/cancel button :"
 msgstr "ຊື່ຂອງຮູບພາບທີ່ຈະໃຊ້ສຳລັບປຸ່ມ ບໍ່/ຍົກເລີກ :"
 
-#: ../data/messages:591
+#: ../data/messages:611
 msgid "Size of the icon displayed next to the text :"
 msgstr "ຂະໜາດຂອງໄອຄອນທີ່ສະແດງຖັດຈາກຂໍ້ຄວາມ :"
 
-#: ../data/messages:597
+#: ../data/messages:617
 msgid ""
 "This can be customized for each desklet separately.\n"
 "Choose 'Custom decoration' to define your own decorations below"
@@ -3634,153 +3693,149 @@ msgstr ""
 "ສາມາດກຳນົດສິ່ງນີ້ໄດ້ຕ່າງຫາກສຳລັບແຕ່ລະເດສເລັດ.\n"
 "ເລືອກ 'ການຕົກແຕ່ງກຳນົດເອງ' ເພື່ອກຳນົດການຕົກແຕ່ງຂອງທ່ານເອງດ້ານລຸ່ມ"
 
-#: ../data/messages:599
+#: ../data/messages:619
 msgid "Choose a default decoration for all desklets :"
 msgstr "ເລືອກການຕົກແຕ່ງເລີ່ມຕົ້ນສຳລັບເດສເລັດທັງໝົດ :"
 
-#: ../data/messages:601
+#: ../data/messages:621
 msgid ""
 "It's an image that will be displayed below the drawings, like a frame for "
 "example. Leave empty to not use any."
 msgstr "ມັນແມ່ນຮູບພາບທີ່ຈະສະແດງຢູ່ລຸ່ມຮູບແຕ້ມ, ເຊັ່ນຂອບຮູບ. ປະໄວ້ຫວ່າງຖ້າບໍ່ຕ້ອງການໃຊ້."
 
-#: ../data/messages:603
+#: ../data/messages:623
 msgid "Background image :"
 msgstr "ຮູບພາບພື້ນຫຼັງ :"
 
-#: ../data/messages:605
+#: ../data/messages:625
 msgid "Background transparency :"
 msgstr "ຄວາມໂປ່ງໃສຂອງພື້ນຫຼັງ :"
 
-#: ../data/messages:611
+#: ../data/messages:631
 msgid "in pixels. Use this to adjust the left position of the drawings."
 msgstr "ເປັນພິກເຊລ. ໃຊ້ນີ້ເພື່ອປັບຕຳແໜ່ງດ້ານຊ້າຍຂອງຮູບແຕ້ມ."
 
-#: ../data/messages:613
+#: ../data/messages:633
 msgid "Left offset :"
 msgstr "ໄລຍະຫ່າງດ້ານຊ້າຍ :"
 
-#: ../data/messages:615
+#: ../data/messages:635
 msgid "in pixels. Use this to adjust the top position of the drawings."
 msgstr "ເປັນພິກເຊລ. ໃຊ້ນີ້ເພື່ອປັບຕຳແໜ່ງດ້ານເທິງຂອງຮູບແຕ້ມ."
 
-#: ../data/messages:617
+#: ../data/messages:637
 msgid "Top offset :"
 msgstr "ໄລຍະຫ່າງດ້ານເທິງ :"
 
-#: ../data/messages:619
+#: ../data/messages:639
 msgid "in pixels. Use this to adjust the right position of the drawings."
 msgstr "ເປັນພິກເຊລ. ໃຊ້ນີ້ເພື່ອປັບຕຳແໜ່ງດ້ານຂວາຂອງຮູບແຕ້ມ."
 
-#: ../data/messages:621
+#: ../data/messages:641
 msgid "Right offset :"
 msgstr "ໄລຍະຫ່າງດ້ານຂວາ :"
 
-#: ../data/messages:623
+#: ../data/messages:643
 msgid "in pixels. Use this to adjust the bottom position of the drawings."
 msgstr "ເປັນພິກເຊລ. ໃຊ້ນີ້ເພື່ອປັບຕຳແໜ່ງດ້ານລຸ່ມຂອງຮູບແຕ້ມ."
 
-#: ../data/messages:625
+#: ../data/messages:645
 msgid "Bottom offset :"
 msgstr "ໄລຍະຫ່າງດ້ານລຸ່ມ :"
 
-#: ../data/messages:627
+#: ../data/messages:647
 msgid ""
 "It's an image that will be displayed above the drawings, like a reflection "
 "for example. Leave empty to not use any."
 msgstr "ມັນແມ່ນຮູບພາບທີ່ຈະສະແດງຢູ່ເໜືອຮູບແຕ້ມ, ເຊັ່ນພາບສະທ້ອນ. ປະໄວ້ຫວ່າງຖ້າບໍ່ຕ້ອງການໃຊ້."
 
-#: ../data/messages:629
+#: ../data/messages:649
 msgid "Foreground image :"
 msgstr "ຮູບພາບດ້ານໜ້າ :"
 
-#: ../data/messages:631
+#: ../data/messages:651
 msgid "Foreground tansparency :"
 msgstr "ຄວາມໂປ່ງໃສຂອງດ້ານໜ້າ :"
 
-#: ../data/messages:639
+#: ../data/messages:659
 msgid "Buttons size :"
 msgstr "ຂະໜາດປຸ່ມ :"
 
-#: ../data/messages:641 ../data/messages:647
+#: ../data/messages:661 ../data/messages:667
 msgid "Name of an image to use for the 'rotate' button :"
 msgstr "ຊື່ຂອງຮູບພາບທີ່ຈະໃຊ້ສຳລັບປຸ່ມ 'ໝຸນ' :"
 
-#: ../data/messages:643
+#: ../data/messages:663
 msgid "Name of an image to use for the 'reattach' button :"
 msgstr "ຊື່ຂອງຮູບພາບທີ່ຈະໃຊ້ສຳລັບປຸ່ມ 'ຕິດຄືນ' :"
 
-#: ../data/messages:645
+#: ../data/messages:665
 msgid "Name of an image to use for the 'depth rotate' button :"
 msgstr "ຊື່ຂອງຮູບພາບທີ່ຈະໃຊ້ສຳລັບປຸ່ມ 'ໝຸນຕາມຄວາມເລິກ' :"
 
-#: ../data/messages:651
+#: ../data/messages:671
 msgid "Icons' themes"
 msgstr "ຊຸດຮູບແບບຂອງໄອຄອນ"
 
-#: ../data/messages:653
+#: ../data/messages:673
 msgid "Choose an icon theme :"
 msgstr "ເລືອກຊຸດຮູບແບບໄອຄອນ :"
 
-#: ../data/messages:655
+#: ../data/messages:675
 msgid "Image filename to use as a background for icons :"
 msgstr "ຊື່ໄຟລ໌ຮູບພາບທີ່ຈະໃຊ້ເປັນພື້ນຫຼັງສຳລັບໄອຄອນ :"
 
-#: ../data/messages:657
+#: ../data/messages:677
 msgid "Icons size"
 msgstr "ຂະໜາດໄອຄອນ"
 
-#: ../data/messages:659 ../data/messages:685
+#: ../data/messages:679 ../data/messages:705
 msgid "Icons' size at rest (width x height) :"
 msgstr "ຂະໜາດໄອຄອນ lúc nghỉ (ກວ້າງ x ສູງ) :"
 
-#: ../data/messages:663
+#: ../data/messages:683
 msgid "Space between icons :"
 msgstr "ຊ່ອງຫວ່າງລະຫວ່າງໄອຄອນ :"
 
-#: ../data/messages:665
+#: ../data/messages:685
 msgid ""
 "You can choose to make the icons smaller, leaving an extra gap around them."
 msgstr ""
 
-#: ../data/messages:667
+#: ../data/messages:687
 msgid "Extra icon scale :"
 msgstr ""
 
-#: ../data/messages:671 ../data/messages:793
-msgid "bigger"
-msgstr "ໃຫຍ່ຂຶ້ນ"
-
-#: ../data/messages:673
+#: ../data/messages:693
 msgid "Zoom effect"
 msgstr "ເອັບເຟັກການຊູມ"
 
-#: ../data/messages:675
+#: ../data/messages:695
 msgid "set to 1 if you don't want the icons to zoom when you hover over them."
 msgstr "ຕັ້ງເປັນ 1 ຖ້າທ່ານບໍ່ຕ້ອງການໃຫ້ໄອຄອນຊູມເມື່ອທ່ານເລື່ອນເມົ້າໄປເທິງພວກມັນ."
 
-#: ../data/messages:677
+#: ../data/messages:697
 msgid "Maximum zoom of the icons :"
 msgstr "ການຊູມສູງສຸດຂອງໄອຄອນ :"
 
-#: ../data/messages:679
+#: ../data/messages:699
 msgid ""
 "in pixels. Outside of this space (centered on the mouse), there is no zoom."
 msgstr "ເປັນພິກເຊລ. ນອກພື້ນທີ່ນີ້ (ຢູ່ໃຈກາງເມົ້າ), ຈະບໍ່ມີການຊູມ."
 
-#: ../data/messages:681
+#: ../data/messages:701
 msgid "Width of the space in which the zoom will be effective :"
 msgstr "ຄວາມກວ້າງຂອງພື້ນທີ່ທີ່ການຊູມຈະມີຜົນ :"
 
-#: ../data/messages:683
+#: ../data/messages:703
 msgid "Separators"
 msgstr "ໂຕຂັ້ນ"
 
-#: ../data/messages:687
+#: ../data/messages:707
 msgid "Force separator's image size to stay constant?"
 msgstr "ບັງຄັບໃຫ້ຂະໜາດຮູບພາບຂອງໂຕຂັ້ນຄົງທີ່ບໍ່?"
 
-#: ../data/messages:689
+#: ../data/messages:709
 msgid ""
 "Only the default, 3D-plane and curve views support flat and physical "
 "separators. Flat separators are rendered differently according to the view."
@@ -3788,67 +3843,67 @@ msgstr ""
 "ສະເພາະມຸມມອງເລີ່ມຕົ້ນ, ລະນາບ 3D ແລະ ໂຄ້ງເທົ່ານັ້ນທີ່ຮອງຮັບໂຕຂັ້ນແບບຮາບພຽງ ແລະ ແບບກາຍະພາບ. "
 "ໂຕຂັ້ນແບບຮາບພຽງຈະຖືກສະແດງຜົນແຕກຕ່າງກັນໄປຕາມມຸມມອງ."
 
-#: ../data/messages:691
+#: ../data/messages:711
 msgid "How to draw the separators?"
 msgstr "ວິທີແຕ້ມໂຕຂັ້ນ?"
 
-#: ../data/messages:693
+#: ../data/messages:713
 msgid "Use an image."
 msgstr "ໃຊ້ຮູບພາບ."
 
-#: ../data/messages:695
+#: ../data/messages:715
 msgid "Flat separator"
 msgstr "ໂຕຂັ້ນແບບຮາບພຽງ"
 
-#: ../data/messages:697
+#: ../data/messages:717
 msgid "Physical separator"
 msgstr "ໂຕຂັ້ນແບບກາຍະພາບ"
 
-#: ../data/messages:701
+#: ../data/messages:721
 msgid ""
 "Make the separator's image revolve when dock is on top/on the left/on the "
 "right?"
 msgstr "ເຮັດໃຫ້ຮູບພາບຂອງໂຕຂັ້ນໝຸນເມື່ອແທ່ນດັອກຢູ່ເທິງ/ຊ້າຍ/ຂວາບໍ່?"
 
-#: ../data/messages:709
+#: ../data/messages:729
 msgid "Colour of flat separators :"
 msgstr "ສີຂອງໂຕຂັ້ນແບບຮາບພຽງ :"
 
-#: ../data/messages:711
+#: ../data/messages:731
 msgid "Reflections"
 msgstr "ພາບສະທ້ອນ"
 
-#: ../data/messages:713
+#: ../data/messages:733
 msgid "Reflection visibility"
 msgstr "ການເບິ່ງເຫັນຂອງພາບສະທ້ອນ"
 
-#: ../data/messages:715
+#: ../data/messages:735
 msgid "light"
 msgstr "ອ່ອນ"
 
-#: ../data/messages:717
+#: ../data/messages:737
 msgid "strong"
 msgstr "ແຮງ"
 
-#: ../data/messages:719
+#: ../data/messages:739
 msgid ""
 "In percent of the icon's size. This parameter influence the total height of "
 "the dock."
 msgstr "ເປັນເປີເຊັນຂອງຂະໜາດໄອຄອນ. ພາຣາມິເຕີນີ້ມີອິດທິພົນຕໍ່ຄວາມສູງທັງໝົດຂອງແທ່ນດັອກ."
 
-#: ../data/messages:721
+#: ../data/messages:741
 msgid "Height of the reflection:"
 msgstr "ຄວາມສູງຂອງພາບສະທ້ອນ:"
 
-#: ../data/messages:723
+#: ../data/messages:743
 msgid "small"
 msgstr "ນ້ອຍ"
 
-#: ../data/messages:725
+#: ../data/messages:745
 msgid "tall"
 msgstr "ສູງ"
 
-#: ../data/messages:727
+#: ../data/messages:747
 msgid ""
 "It is their transparency when the dock is at rest; they will \"materialize\" "
 "progressively as the dock grows up. The closer to 0, the more transparent "
@@ -3857,47 +3912,47 @@ msgstr ""
 "ມັນແມ່ນຄວາມໂປ່ງໃສຂອງພວກມັນເມື່ອແທ່ນດັອກຢູ່ສະຖຽນ; ພວກມັນຈະ \"ປາກົດຕົວ\" "
 "ຂຶ້ນເທື່ອລະໜ້ອຍເມື່ອແທ່ນດັອກຂະຫຍາຍຕົວ. ຍິ່ງໃກ້ 0, ກໍຈະຍິ່ງໂປ່ງໃສ."
 
-#: ../data/messages:729
+#: ../data/messages:749
 msgid "Icons' transparency at rest :"
 msgstr "ຄວາມໂປ່ງໃສຂອງໄອຄອນເມື່ອຢູ່ສະຖຽນ :"
 
-#: ../data/messages:735
+#: ../data/messages:755
 msgid "Link the icons with a string"
 msgstr "ເຊື່ອມຕໍ່ໄອຄອນດ້ວຍເສັ້ນ"
 
-#: ../data/messages:737
+#: ../data/messages:757
 msgid "Linewidth of the string, in pixels (0 to not use string) :"
 msgstr "ຄວາມໜາຂອງເສັ້ນ, ເປັນພິກເຊລ (0 ເພື່ອບໍ່ໃຊ້ເສັ້ນ) :"
 
-#: ../data/messages:739
+#: ../data/messages:759
 msgid "Colour of the string (red, blue, green, alpha) :"
 msgstr "ສີຂອງເສັ້ນ (ແດງ, ຟ້າ, ຂຽວ, ອັລຟາ) :"
 
-#: ../data/messages:743
+#: ../data/messages:763
 msgid "Indicator of the active window"
 msgstr "ໂຕຊີ້ບອກຂອງໜ້າຕ່າງທີ່ເຄື່ອນໄຫວ"
 
-#: ../data/messages:751 ../data/messages:755 ../data/messages:759
+#: ../data/messages:771 ../data/messages:775 ../data/messages:779
 msgid "Frame"
 msgstr "ຂອບ"
 
-#: ../data/messages:757
+#: ../data/messages:777
 msgid "Fill background"
 msgstr "ຕື່ມພື້ນຫຼັງ"
 
-#: ../data/messages:763
+#: ../data/messages:783
 msgid "Linewidth"
 msgstr "ຄວາມໜາຂອງເສັ້ນ"
 
-#: ../data/messages:767 ../data/messages:799
+#: ../data/messages:787 ../data/messages:819
 msgid "Draw indicator above the icon?"
 msgstr "ແຕ້ມໂຕຊີ້ບອກເໜືອໄອຄອນບໍ່?"
 
-#: ../data/messages:769
+#: ../data/messages:789
 msgid "Indicator of active launcher"
 msgstr "ໂຕຊີ້ບອກຂອງໂຕເປີດໂປຣແກຣມທີ່ເຄື່ອນໄຫວ"
 
-#: ../data/messages:771
+#: ../data/messages:791
 msgid ""
 "Indicators are drawn on launchers icons to show that they have already been "
 "launched. Leave blank to use the default one."
@@ -3905,17 +3960,17 @@ msgstr ""
 "ໂຕຊີ້ບອກຖືກແຕ້ມໃສ່ໄອຄອນຂອງໂຕເປີດໂປຣແກຣມເພື່ອສະແດງວ່າພວກມັນໄດ້ຖືກເປີດແລ້ວ. "
 "ປະໄວ້ຫວ່າງເພື່ອໃຊ້ອັນເລີ່ມຕົ້ນ."
 
-#: ../data/messages:775
+#: ../data/messages:795
 msgid ""
 "The indicator is drawn on active launchers, but you may want to display it "
 "on applications too."
 msgstr "ໂຕຊີ້ບອກຖືກແຕ້ມໃສ່ໂຕເປີດໂປຣແກຣມທີ່ເຄື່ອນໄຫວ, ແຕ່ທ່ານອາດຈະຕ້ອງການສະແດງມັນໃສ່ໂປຣແກຣມນຳ."
 
-#: ../data/messages:777
+#: ../data/messages:797
 msgid "Display an indicator on application icons too ?"
 msgstr "ສະແດງໂຕຊີ້ບອກໃສ່ໄອຄອນໂປຣແກຣມນຳບໍ່ ?"
 
-#: ../data/messages:779
+#: ../data/messages:799
 msgid ""
 "Relatively to the icons' size. You can use this parameter to adjust the "
 "indicator's vertical position.\n"
@@ -3925,11 +3980,11 @@ msgstr ""
 "ທຽບກັບຂະໜາດຂອງໄອຄອນ. ທ່ານສາມາດໃຊ້ພາຣາມິເຕີນີ້ເພື່ອປັບຕຳແໜ່ງແນວຕັ້ງຂອງໂຕຊີ້ບອກ.\n"
 "ຖ້າໂຕຊີ້ບອກເຊື່ອມຕໍ່ກັບໄອຄອນ, ໄລຍະຫ່າງຈະໄປທາງເທິງ, ຖ້າບໍ່ດັ່ງນັ້ນກໍຈະໄປທາງລຸ່ມ."
 
-#: ../data/messages:781
+#: ../data/messages:801
 msgid "Vertical offset :"
 msgstr "ໄລຍະຫ່າງແນວຕັ້ງ :"
 
-#: ../data/messages:783
+#: ../data/messages:803
 msgid ""
 "If the indicator is linked to the icon, it will then be zoomed like the icon "
 "and the offset will be upwards.\n"
@@ -3939,11 +3994,11 @@ msgstr ""
 "ຖ້າໂຕຊີ້ບອກເຊື່ອມຕໍ່ກັບໄອຄອນ, ມັນຈະຖືກຊູມຄືກັບໄອຄອນ ແລະ ໄລຍະຫ່າງຈະໄປທາງເທິງ.\n"
 "ຖ້າບໍ່ດັ່ງນັ້ນ ມັນຈະຖືກແຕ້ມໂດຍກົງໃສ່ແທ່ນດັອກ ແລະ ໄລຍະຫ່າງຈະໄປທາງລຸ່ມ."
 
-#: ../data/messages:785
+#: ../data/messages:805
 msgid "Link the indicator with its icon?"
 msgstr "ເຊື່ອມຕໍ່ໂຕຊີ້ບອກກັບໄອຄອນຂອງມັນບໍ່?"
 
-#: ../data/messages:787
+#: ../data/messages:807
 msgid ""
 "You can choose to make the indicator smaller or bigger than the icons. The "
 "bigger the value is, the bigger the indicator is. 1 means the indicator will "
@@ -3952,169 +4007,178 @@ msgstr ""
 "ທ່ານສາມາດເລືອກເຮັດໃຫ້ໂຕຊີ້ບອກນ້ອຍລົງ ຫຼື ໃຫຍ່ກວ່າໄອຄອນໄດ້. ຄ່າຍິ່ງໃຫຍ່, ໂຕຊີ້ບອກກໍຍິ່ງໃຫຍ່. 1 "
 "ໝາຍຄວາມວ່າໂຕຊີ້ບອກຈະມີຂະໜາດເທົ່າກັບໄອຄອນ."
 
-#: ../data/messages:789
+#: ../data/messages:809
 msgid "Indicator size ratio :"
 msgstr "ອັດຕາສ່ວນຂະໜາດໂຕຊີ້ບອກ :"
 
-#: ../data/messages:795
+#: ../data/messages:815
 msgid ""
 "Use it to make the indicator follow the orientation of the dock (top/bottom/"
 "right/left)."
 msgstr "ໃຊ້ມັນເພື່ອເຮັດໃຫ້ໂຕຊີ້ບອກເຄື່ອນຕາມທິດທາງຂອງແທ່ນດັອກ (ເທິງ/ລຸ່ມ/ຂວາ/ຊ້າຍ)."
 
-#: ../data/messages:797
+#: ../data/messages:817
 msgid "Rotate the indicator with dock?"
 msgstr "ໝຸນໂຕຊີ້ບອກພ້ອມກັບແທ່ນດັອກບໍ່?"
 
-#: ../data/messages:801
+#: ../data/messages:821
 msgid "Indicator of grouped windows"
 msgstr "ໂຕຊີ້ບອກຂອງໜ້າຕ່າງທີ່ຖືກຈັດກຸ່ມ"
 
-#: ../data/messages:803
+#: ../data/messages:823
 msgid "How to show that several icons are grouped :"
 msgstr "ວິທີສະແດງວ່າຫຼາຍໄອຄອນຖືກຈັດກຸ່ມ :"
 
-#: ../data/messages:805
+#: ../data/messages:825
 msgid "Draw an emblem"
 msgstr "ແຕ້ມສັນຍາລັກ"
 
-#: ../data/messages:807
+#: ../data/messages:827
 msgid "Draw the sub-dock's icons as a stack"
 msgstr "ແຕ້ມໄອຄອນຂອງແທ່ນດັອກຍ່ອຍເປັນກອງ"
 
-#: ../data/messages:809
+#: ../data/messages:829
 msgid ""
 "It only makes sense if you chose to group the applis of the same class "
 "together. Leave blank to use the default one."
 msgstr "ມັນມີຄວາມໝາຍກໍຕໍ່ເມື່ອທ່ານເລືອກຈັດກຸ່ມໂປຣແກຣມຊັ້ນດຽວກັນເຂົ້າກັນ. ປະໄວ້ຫວ່າງເພື່ອໃຊ້ອັນເລີ່ມຕົ້ນ."
 
-#: ../data/messages:813
+#: ../data/messages:833
 msgid "Zoom the indicator with its icon?"
 msgstr "ຊູມໂຕຊີ້ບອກພ້ອມກັບໄອຄອນຂອງມັນບໍ່?"
 
-#: ../data/messages:815
+#: ../data/messages:835
 msgid "Progress bars"
 msgstr "ແຖບຄວາມຄືບໜ້າ"
 
-#: ../data/messages:823
+#: ../data/messages:843
 msgid "Start color"
 msgstr "ສີເລີ່ມຕົ້ນ"
 
-#: ../data/messages:825
+#: ../data/messages:845
 msgid "End color"
 msgstr "ສີສິ້ນສຸດ"
 
-#: ../data/messages:829
+#: ../data/messages:849
 msgid "Bar thickness"
 msgstr "ຄວາມໜາຂອງແຖບ"
 
-#: ../data/messages:831
+#: ../data/messages:851
 msgid "Labels"
 msgstr "ປ້າຍກຳກັບ"
 
-#: ../data/messages:833
+#: ../data/messages:853
 msgid "Label visibility"
 msgstr "ການເບິ່ງເຫັນຂອງປ້າຍກຳກັບ"
 
-#: ../data/messages:835
+#: ../data/messages:855
 msgid "Show labels:"
 msgstr "ສະແດງປ້າຍກຳກັບ:"
 
-#: ../data/messages:839
+#: ../data/messages:859
 msgid "On pointed icon"
 msgstr "ເທິງໄອຄອນທີ່ຖືກຊີ້"
 
-#: ../data/messages:841
+#: ../data/messages:861
 msgid "On all icons"
 msgstr "ເທິງທຸກໄອຄອນ"
 
-#: ../data/messages:843
+#: ../data/messages:863
 msgid "Neighbouring labels visibility:"
 msgstr "ການເບິ່ງເຫັນຂອງປ້າຍກຳກັບຂ້າງຄຽງ:"
 
-#: ../data/messages:845
+#: ../data/messages:865
 msgid "more visible"
 msgstr "ເຫັນໄດ້ຊັດເຈນຂຶ້ນ"
 
-#: ../data/messages:847
+#: ../data/messages:867
 msgid "less visible"
 msgstr "ເຫັນໄດ້ຊັດເຈນໜ້ອຍລົງ"
 
-#: ../data/messages:863
+#: ../data/messages:883
 msgid "Draw the outline of the text?"
 msgstr "ແຕ້ມເສັ້ນຂອບຂອງຂໍ້ຄວາມບໍ່?"
 
-#: ../data/messages:865
+#: ../data/messages:885
 msgid "Margin around the text (in pixels) :"
 msgstr "ຂອບເຂດອ້ອມຮອບຂໍ້ຄວາມ (ເປັນພິກເຊລ) :"
 
-#: ../data/messages:875
+#: ../data/messages:895
 msgid "Quick-info are short information drawn on the icons."
 msgstr "ຂໍ້ມູນດ່ວນແມ່ນຂໍ້ມູນສັ້ນໆທີ່ແຕ້ມໃສ່ໄອຄອນ."
 
-#: ../data/messages:877
+#: ../data/messages:897
 msgid "Quick-info"
 msgstr "ຂໍ້ມູນດ່ວນ"
 
-#: ../data/messages:879
+#: ../data/messages:899
 msgid "Use the same look as the labels?"
 msgstr "ໃຊ້ຮູບລັກດຽວກັນກັບປ້າຍກຳກັບບໍ່?"
 
-#: ../data/messages:899
+#: ../data/messages:919
 msgid "Text colour:"
 msgstr "ສີຕົວອັກສອນ:"
 
-#: ../data/messages:931
+#: ../data/messages:951
 msgid "Visibility of the dock"
 msgstr "ການເບິ່ງເຫັນຂອງແທ່ນດັອກ"
 
-#: ../data/messages:965 ../data/messages:989
+#: ../data/messages:953
+msgid ""
+"Modes are sorted from the most intrusive to the less intrusive.\n"
+"When the dock is hidden or below a window, place the mouse on the screen's "
+"border to call it back.\n"
+"When the dock pops up on shortcut, it will appear at the position of your "
+"mouse. The rest of the time, it stays invisible, thus acting like a menu."
+msgstr ""
+
+#: ../data/messages:985 ../data/messages:1009
 msgid "Same as main dock"
 msgstr "ຄືກັບແທ່ນດັອກຫຼັກ"
 
-#: ../data/messages:967
+#: ../data/messages:987
 msgid "Tiny"
 msgstr "ນ້ອຍຈິ໋ວ"
 
-#: ../data/messages:981
+#: ../data/messages:1001
 msgid "Leave it empty to use the same view as the main dock."
 msgstr "ປະໄວ້ຫວ່າງເພື່ອໃຊ້ມຸມມອງດຽວກັນກັບແທ່ນດັອກຫຼັກ."
 
-#: ../data/messages:983
+#: ../data/messages:1003
 msgid "Choose the view for this dock :/"
 msgstr "ເລືອກມຸມມອງສຳລັບແທ່ນດັອກນີ້ :/"
 
-#: ../data/messages:987
+#: ../data/messages:1007
 msgid "Fill the background with:"
 msgstr "ຕື່ມພື້ນຫຼັງດ້ວຍ:"
 
-#: ../data/messages:995
+#: ../data/messages:1015
 msgid ""
 "Any format allowed; if empty, the colour gradation will be used as a fall "
 "back."
 msgstr "ອະນຸຍາດທຸກຮູບແບບ; ຖ້າຫວ່າງ, ການໄລ່ສີຈະຖືກໃຊ້ແທນ."
 
-#: ../data/messages:997
+#: ../data/messages:1017
 msgid "Image filename to use as a background :"
 msgstr "ຊື່ໄຟລ໌ຮູບພາບທີ່ຈະໃຊ້ເປັນພື້ນຫຼັງ :"
 
-#: ../data/messages:1007
+#: ../data/messages:1027
 msgid "Load theme"
 msgstr "ໂຫຼດຊຸດຮູບແບບ"
 
-#: ../data/messages:1009
+#: ../data/messages:1029
 msgid "You can even paste an internet URL."
 msgstr "ທ່ານຍັງສາມາດວາງ URL ຈາກອິນເຕີເນັດໄດ້."
 
-#: ../data/messages:1011
+#: ../data/messages:1031
 msgid "...or drag and drop a theme package here :"
 msgstr "...ຫຼື ລາກ ແລະ ວາງແພັກເກັດຊຸດຮູບແບບທີ່ນີ້ :"
 
-#: ../data/messages:1013
+#: ../data/messages:1033
 msgid "Theme loading options"
 msgstr "ຕົວເລືອກການໂຫຼດຊຸດຮູບແບບ"
 
-#: ../data/messages:1015
+#: ../data/messages:1035
 msgid ""
 "If you tick this box, your launchers will be deleted and replaced by the "
 "ones provided in the new theme. Otherwise the current launchers will be "
@@ -4123,11 +4187,11 @@ msgstr ""
 "ຖ້າທ່ານໝາຍໃສ່ກ່ອງນີ້, ໂຕເປີດໂປຣແກຣມຂອງທ່ານຈະຖືກລຶບ ແລະ ແທນທີ່ດ້ວຍອັນທີ່ໃຫ້ມາໃນຊຸດຮູບແບບໃໝ່. "
 "ຖ້າບໍ່ດັ່ງນັ້ນ ໂຕເປີດໂປຣແກຣມປັດຈຸບັນຈະຖືກເກັບໄວ້, ຈະມີພຽງແຕ່ໄອຄອນທີ່ຖືກປ່ຽນ."
 
-#: ../data/messages:1017
+#: ../data/messages:1037
 msgid "Use the new theme's launchers?"
 msgstr "ໃຊ້ໂຕເປີດໂປຣແກຣມຂອງຊຸດຮູບແບບໃໝ່ບໍ່?"
 
-#: ../data/messages:1019
+#: ../data/messages:1039
 msgid ""
 "Otherwise the current behaviour will be kept. This defines the dock's "
 "position, behavioural settings such as auto-hide, using taskbar or not, etc."
@@ -4135,27 +4199,27 @@ msgstr ""
 "ຖ້າບໍ່ດັ່ງນັ້ນ ພຶດຕິກຳປັດຈຸບັນຈະຖືກເກັບໄວ້. ນີ້ກຳນົດຕຳແໜ່ງຂອງແທ່ນດັອກ, ການຕັ້ງຄ່າພຶດຕິກຳເຊັ່ນ "
 "ການເຊື່ອງອັດຕະໂນມັດ, ການໃຊ້ແຖບໜ້າວຽກ ຫຼື ບໍ່, ແລະ ອື່ນໆ."
 
-#: ../data/messages:1021
+#: ../data/messages:1041
 msgid "Use the new theme's behaviour?"
 msgstr "ໃຊ້ພຶດຕິກຳຂອງຊຸດຮູບແບບໃໝ່ບໍ່?"
 
-#: ../data/messages:1023
+#: ../data/messages:1043
 msgid "Save"
 msgstr "ບັນທຶກ"
 
-#: ../data/messages:1025
+#: ../data/messages:1045
 msgid "You will then be able to re-open it at any time."
 msgstr "ຈາກນັ້ນທ່ານຈະສາມາດເປີດມັນຄືນໄດ້ທຸກເວລາ."
 
-#: ../data/messages:1027
+#: ../data/messages:1047
 msgid "Save current behaviour also?"
 msgstr "ບັນທຶກພຶດຕິກຳປັດຈຸບັນນຳບໍ່?"
 
-#: ../data/messages:1029
+#: ../data/messages:1049
 msgid "Save current launchers also?"
 msgstr "ບັນທຶກໂຕເປີດໂປຣແກຣມປັດຈຸບັນນຳບໍ່?"
 
-#: ../data/messages:1031
+#: ../data/messages:1051
 msgid ""
 "The dock will build a complete tarball of your current theme, allowing you "
 "to easily exchange it with other people."
@@ -4163,87 +4227,87 @@ msgstr ""
 "ແທ່ນດັອກຈະສ້າງ tarball ທີ່ສົມບູນຂອງຊຸດຮູບແບບປັດຈຸບັນຂອງທ່ານ, "
 "ອະນຸຍາດໃຫ້ທ່ານແລກປ່ຽນມັນກັບຄົນອື່ນໄດ້ຢ່າງງ່າຍດາຍ."
 
-#: ../data/messages:1033
+#: ../data/messages:1053
 msgid "Build a package of the theme?"
 msgstr "ສ້າງແພັກເກັດຂອງຊຸດຮູບແບບບໍ່?"
 
-#: ../data/messages:1035
+#: ../data/messages:1055
 msgid "Directory in which the package will be saved:"
 msgstr "ໄດເຣັກທໍຣີທີ່ຈະບັນທຶກແພັກເກັດ:"
 
-#: ../data/messages:1037 ../data/messages:1069 ../data/messages:1109
+#: ../data/messages:1057 ../data/messages:1089 ../data/messages:1129
 msgid "Desktop Entry"
 msgstr "ລາຍການເດັສທັອບ"
 
-#: ../data/messages:1041 ../data/messages:1073 ../data/messages:1113
+#: ../data/messages:1061 ../data/messages:1093 ../data/messages:1133
 msgid "Name of the container it belongs to:"
 msgstr "ຊື່ຂອງກ່ອງບັນຈຸທີ່ມັນຂຶ້ນກັບ:"
 
-#: ../data/messages:1043
+#: ../data/messages:1063
 msgid "Sub-dock's name:"
 msgstr "ຊື່ຂອງແທ່ນດັອກຍ່ອຍ:"
 
-#: ../data/messages:1045
+#: ../data/messages:1065
 msgid "New sub-dock"
 msgstr "ແທ່ນດັອກຍ່ອຍໃໝ່"
 
-#: ../data/messages:1047
+#: ../data/messages:1067
 msgid "How to render the icon:"
 msgstr "ວິທີສະແດງຜົນໄອຄອນ:"
 
-#: ../data/messages:1049
+#: ../data/messages:1069
 msgid "Use an image"
 msgstr "ໃຊ້ຮູບພາບ"
 
-#: ../data/messages:1051
+#: ../data/messages:1071
 msgid "Draw sub-dock's content as emblems"
 msgstr "ແຕ້ມເນື້ອໃນຂອງແທ່ນດັອກຍ່ອຍເປັນສັນຍາລັກ"
 
-#: ../data/messages:1053
+#: ../data/messages:1073
 msgid "Draw sub-dock's content as stack"
 msgstr "ແຕ້ມເນື້ອໃນຂອງແທ່ນດັອກຍ່ອຍເປັນກອງ"
 
-#: ../data/messages:1055
+#: ../data/messages:1075
 msgid "Draw sub-dock's content inside a box"
 msgstr "ແຕ້ມເນື້ອໃນຂອງແທ່ນດັອກຍ່ອຍພາຍໃນກ່ອງ"
 
-#: ../data/messages:1057 ../data/messages:1079
+#: ../data/messages:1077 ../data/messages:1099
 msgid "Image's name or path:"
 msgstr "ຊື່ ຫຼື ເສັ້ນທາງຂອງຮູບພາບ:"
 
-#: ../data/messages:1059 ../data/messages:1087 ../data/messages:1117
+#: ../data/messages:1079 ../data/messages:1107 ../data/messages:1137
 msgid "Extra parameters"
 msgstr "ພາຣາມິເຕີເພີ່ມເຕີມ"
 
-#: ../data/messages:1061
+#: ../data/messages:1081
 msgid "Name of the view used for the sub-dock:"
 msgstr "ຊື່ຂອງມຸມມອງທີ່ໃຊ້ສຳລັບແທ່ນດັອກຍ່ອຍ:"
 
-#: ../data/messages:1063
+#: ../data/messages:1083
 msgid "If '0' the container will be displayed on every viewport."
 msgstr "ຖ້າ '0' ກ່ອງບັນຈຸຈະຖືກສະແດງໃນທຸກ viewport."
 
-#: ../data/messages:1065 ../data/messages:1105
+#: ../data/messages:1085 ../data/messages:1125
 msgid "Only show in this specific viewport:"
 msgstr "ສະແດງສະເພາະໃນ viewport ນີ້:"
 
-#: ../data/messages:1067 ../data/messages:1107 ../data/messages:1119
+#: ../data/messages:1087 ../data/messages:1127 ../data/messages:1139
 msgid "Order you want for this launcher among the others:"
 msgstr "ລຳດັບທີ່ທ່ານຕ້ອງການສຳລັບໂຕເປີດໂປຣແກຣມນີ້ໃນບັນດາອັນອື່ນ:"
 
-#: ../data/messages:1075
+#: ../data/messages:1095
 msgid "Launcher's name:"
 msgstr "ຊື່ຂອງໂຕເປີດໂປຣແກຣມ:"
 
-#: ../data/messages:1081
+#: ../data/messages:1101
 msgid "Example: nautilus --no-desktop, gedit, etc. It will be run in a shell."
 msgstr ""
 
-#: ../data/messages:1083
+#: ../data/messages:1103
 msgid "Command to launch on click:"
 msgstr "ຄຳສັ່ງທີ່ຈະເປີດເມື່ອຄລິກ:"
 
-#: ../data/messages:1089
+#: ../data/messages:1109
 msgid ""
 "If you chose to mix launcher and applications, this option will deactivate "
 "this behaviour for this launcher only. It can be useful for instance for a "
@@ -4254,11 +4318,11 @@ msgstr ""
 "ຕົວເລືອກນີ້ຈະປິດການໃຊ້ງານພຶດຕິກຳນີ້ສະເພາະໂຕເປີດໂປຣແກຣມນີ້ເທົ່ານັ້ນ. ມັນອາດຈະເປັນປະໂຫຍດ, ຕົວຢ່າງ, "
 "ສຳລັບໂຕເປີດໂປຣແກຣມທີ່ເປີດສະຄຣິບໃນເທີມິນໍ, ແຕ່ທ່ານບໍ່ຕ້ອງການໃຫ້ມັນລັກໄອຄອນຂອງເທີມິນໍຈາກແຖບໜ້າວຽກ."
 
-#: ../data/messages:1091
+#: ../data/messages:1111
 msgid "Don't link the launcher with its window"
 msgstr "ບໍ່ເຊື່ອມຕໍ່ໂຕເປີດໂປຣແກຣມກັບໜ້າຕ່າງຂອງມັນ"
 
-#: ../data/messages:1093
+#: ../data/messages:1113
 msgid ""
 "The only reason you may want to modify this parameter is if you made this "
 "launcher by hands. If you dropped it into the dock from the menu, it is "
@@ -4269,32 +4333,32 @@ msgstr ""
 "ຖ້າທ່ານວາງມັນລົງໃນແທ່ນດັອກຈາກເມນູ, ເກືອບແນ່ນອນວ່າທ່ານບໍ່ຄວນແຕະຕ້ອງມັນ. ມັນກຳນົດຊັ້ນຂອງໂປຣແກຣມ, "
 "ເຊິ່ງເປັນປະໂຫຍດໃນການເຊື່ອມຕໍ່ໂປຣແກຣມກັບໂຕເປີດຂອງມັນ."
 
-#: ../data/messages:1095
+#: ../data/messages:1115
 msgid "Class of the program:"
 msgstr "ຊັ້ນຂອງໂປຣແກຣມ:"
 
-#: ../data/messages:1097
+#: ../data/messages:1117
 msgid "Run in a terminal?"
 msgstr "ເປີດໃນເທີມິນໍບໍ່?"
 
-#: ../data/messages:1099
+#: ../data/messages:1119
 msgid ""
 "Launch the command in this directory. Only supported for custom commands."
 msgstr ""
 
-#: ../data/messages:1101
+#: ../data/messages:1121
 msgid "Working directory:"
 msgstr ""
 
-#: ../data/messages:1103
+#: ../data/messages:1123
 msgid "If '0' the launcher will be displayed on every viewport."
 msgstr "ຖ້າ '0' ໂຕເປີດໂປຣແກຣມຈະຖືກສະແດງໃນທຸກ viewport."
 
-#: ../data/messages:1115
+#: ../data/messages:1135
 msgid "Separators' appearance is defined in the global configuration."
 msgstr "ຮູບລັກຂອງໂຕຂັ້ນຖືກກຳນົດໃນການຕັ້ງຄ່າລວມ."
 
-#: ../data/messages:1122
+#: ../data/messages:1142
 msgid ""
 "<b>The basic 2D view of Cairo-Dock</b>\n"
 "Perfect if you want to make the dock look like a panel."
@@ -4302,19 +4366,19 @@ msgstr ""
 "<b>ມຸມມອງ 2D ພື້ນຖານຂອງ Cairo-Dock</b>\n"
 "ເໝາະສົມຖ້າທ່ານຕ້ອງການເຮັດໃຫ້ແທ່ນດັອກເບິ່ງຄືກັບແຜງຄວບຄຸມ."
 
-#: ../data/messages:1123
+#: ../data/messages:1143
 msgid "<b>New version: <span color='red'>GLX-Dock 3.4</span>!</b>"
 msgstr "<b>ເວີຊັນໃໝ່: <span color='red'>GLX-Dock 3.4</span>!</b>"
 
-#: ../data/messages:1125
+#: ../data/messages:1145
 msgid "- <b>Menus</b>: added the possibility to customise them"
 msgstr "- <b>ເມນູ</b>: ເພີ່ມຄວາມສາມາດໃນການປັບແຕ່ງພວກມັນ"
 
-#: ../data/messages:1127
+#: ../data/messages:1147
 msgid "- <b>Style</b>: unified the style of all components of the dock"
 msgstr "- <b>ສະໄຕລ໌</b>: ລວມສະໄຕລ໌ຂອງທຸກອົງປະກອບຂອງແທ່ນດັອກໃຫ້ເປັນໜຶ່ງດຽວ"
 
-#: ../data/messages:1129
+#: ../data/messages:1149
 msgid ""
 "- Better integration with <b>Compiz</b> (e.g. when using the <b>Cairo-Dock "
 "session</b>) and Cinnamon"
@@ -4322,7 +4386,7 @@ msgstr ""
 "- ການເຊື່ອມໂຍງທີ່ດີຂຶ້ນກັບ <b>Compiz</b> (ຕົວຢ່າງ ເມື່ອໃຊ້ <b>ເຊສຊັນ Cairo-Dock</b>) ແລະ "
 "Cinnamon"
 
-#: ../data/messages:1131
+#: ../data/messages:1151
 msgid ""
 "- <b>Applications Menu</b> and <b>Logout</b> applets will wait the end of an "
 "update before displaying notifications"
@@ -4330,7 +4394,7 @@ msgstr ""
 "- ແອັບເປັດ <b>ເມນູໂປຣແກຣມ</b> ແລະ <b>ອອກຈາກລະບົບ</b> "
 "ຈະລໍຖ້າໃຫ້ການອັບເດດສິ້ນສຸດກ່ອນທີ່ຈະສະແດງການແຈ້ງເຕືອນ"
 
-#: ../data/messages:1133
+#: ../data/messages:1153
 msgid ""
 "- Various improvements for <b>Applications Menu</b>, <b>Shortcuts</b>, "
 "<b>Status-Notifier</b> and <b>Terminal</b> applets"
@@ -4338,19 +4402,19 @@ msgstr ""
 "- ການປັບປຸງຕ່າງໆສຳລັບແອັບເປັດ <b>ເມນູໂປຣແກຣມ</b>, <b>ທາງລັດ</b>, <b>Status-Notifier</"
 "b> ແລະ <b>ເທີມິນໍ</b>"
 
-#: ../data/messages:1135
+#: ../data/messages:1155
 msgid "- Start working on <b>EGL</b> and <b>Wayland</b> support"
 msgstr "- ເລີ່ມເຮັດວຽກກ່ຽວກັບການຮອງຮັບ <b>EGL</b> ແລະ <b>Wayland</b>"
 
-#: ../data/messages:1137
+#: ../data/messages:1157
 msgid "- And as always ... various bug fixes and improvements!"
 msgstr "- ແລະ ເຊັ່ນເຄີຍ ... ການແກ້ໄຂບັກ ແລະ ການປັບປຸງຕ່າງໆ!"
 
-#: ../data/messages:1139
+#: ../data/messages:1159
 msgid "If you like the project, please donate and/or contribute :-)"
 msgstr "ຖ້າທ່ານມັກໂຄງການນີ້, ກະລຸນາບໍລິຈາກ ແລະ/ຫຼື ມີສ່ວນຮ່ວມ :-)"
 
-#: ../data/messages:1141
+#: ../data/messages:1161
 msgid ""
 "Note: We're switching from Bzr to Git on Github, feel free to fork! https://"
 "github.com/Cairo-Dock"
@@ -4358,70 +4422,92 @@ msgstr ""
 "ໝາຍເຫດ: ພວກເຮົາກຳລັງປ່ຽນຈາກ Bzr ໄປເປັນ Git ໃນ Github, ສາມາດ fork ໄດ້ຕາມສະບາຍ! "
 "https://github.com/Cairo-Dock"
 
-#: ../data/messages:1143
+#: ../data/messages:1163
 msgid "<b>New version: <span color='red'>GLX-Dock 3.5</span>!</b>"
 msgstr ""
 
-#: ../data/messages:1145
+#: ../data/messages:1165
 msgid "- Many bug fixes and improvements!"
 msgstr ""
 
-#: ../data/messages:1147
+#: ../data/messages:1167
 msgid "<b>New version: <span color='red'>GLX-Dock 3.6</span>!</b>"
 msgstr ""
 
-#: ../data/messages:1149
+#: ../data/messages:1169
 msgid ""
 "- <b>Wayland support</b>: main features work under select compositors "
 "(Wayfire, KWin, Labwc, Cosmic, etc.)."
 msgstr ""
 
-#: ../data/messages:1151
+#: ../data/messages:1171
 msgid ""
 "<b>note</b>: some limitations remain, be sure to check our Wiki page for "
 "more information"
 msgstr ""
 
-#: ../data/messages:1153
+#: ../data/messages:1173
 msgid ""
 "- <b>HiDPI support</b>: the dock now supports high-resolution screens (with "
 "integer scale factors)"
 msgstr ""
 
-#: ../data/messages:1155
+#: ../data/messages:1175
 msgid ""
 "- Reworked the detection of applications, fixing many issues with "
 "misidentified apps"
 msgstr ""
 
-#: ../data/messages:1157
+#: ../data/messages:1177
 msgid ""
 "- <b>Weather</b> applet updated, switched to new provider (note: need to re-"
 "enter your location)"
 msgstr ""
 
-#: ../data/messages:1159
+#: ../data/messages:1179
 msgid ""
 "- Translation updates in several languages, thanks to everyone who "
 "contributed on Launchpad!"
 msgstr ""
 
-#: ../data/messages:1161
+#: ../data/messages:1181
 msgid "- Many additional bug fixes and updates!"
 msgstr ""
 
-#: ../data/messages:1163
+#: ../data/messages:1183
 msgid ""
 "Note: the old project website will be discontinued, please refer to our "
 "Github Wiki for up-to-date information: https://github.com/Cairo-Dock/cairo-"
 "dock-core/wiki"
 msgstr ""
 
-#: ../data/messages:1165
+#: ../data/messages:1185
 msgid ""
 "Please report any problems you find on our Github issues page: https://"
 "github.com/Cairo-Dock/cairo-dock-core/issues"
 msgstr ""
+
+#~ msgid "Use this option if you connect to the Internet through a proxy."
+#~ msgstr "ໃຊ້ຕົວເລືອກນີ້ຖ້າທ່ານເຊື່ອມຕໍ່ອິນເຕີເນັດຜ່ານພຣັອກຊີ."
+
+#~ msgid "Are you behind a proxy ?"
+#~ msgstr "ທ່ານຢູ່ຫຼັງພຣັອກຊີບໍ່ ?"
+
+#~ msgid "Proxy name :"
+#~ msgstr "ຊື່ພຣັອກຊີ :"
+
+#~ msgid "Port :"
+#~ msgstr "ພອດ :"
+
+#~ msgid ""
+#~ "Let empty if you don't need to log-in to the proxy with a user/password."
+#~ msgstr "ປະໄວ້ຫວ່າງຖ້າທ່ານບໍ່ຈຳເປັນຕ້ອງເຂົ້າສູ່ລະບົບພຣັອກຊີດ້ວຍຊື່ຜູ້ໃຊ້/ລະຫັດຜ່ານ."
+
+#~ msgid "User :"
+#~ msgstr "ຜູ້ໃຊ້ :"
+
+#~ msgid "Password :"
+#~ msgstr "ລະຫັດຜ່ານ :"
 
 #~ msgid ""
 #~ "You are running Cairo-Dock in a Wayland session.\n"

@@ -20,12 +20,12 @@ msgstr ""
 "X-Poedit-Language: Russian\n"
 
 #: ../src/cairo-dock-gui-advanced.c:121 ../src/cairo-dock-widget-plugins.c:164
-#: ../data/messages:269
+#: ../data/messages:277
 msgid "Behaviour"
 msgstr "Поведение"
 
-#: ../src/cairo-dock-gui-advanced.c:122 ../data/messages:113
-#: ../data/messages:849 ../data/messages:887 ../data/messages:959
+#: ../src/cairo-dock-gui-advanced.c:122 ../data/messages:117
+#: ../data/messages:869 ../data/messages:907 ../data/messages:979
 msgid "Appearance"
 msgstr "Внешний вид"
 
@@ -47,7 +47,7 @@ msgstr "Аксессуары"
 
 #: ../src/cairo-dock-gui-advanced.c:127 ../src/cairo-dock-gui-advanced.c:1526
 #: ../src/cairo-dock-gui-advanced.c:1527 ../src/cairo-dock-widget-plugins.c:154
-#: ../data/messages:119 ../data/messages:373 ../data/messages:891
+#: ../data/messages:123 ../data/messages:381 ../data/messages:911
 msgid "System"
 msgstr "Система"
 
@@ -55,8 +55,8 @@ msgstr "Система"
 msgid "Fun"
 msgstr "Развлечения"
 
-#: ../src/cairo-dock-gui-advanced.c:129 ../src/cairo-dock-gui-advanced.c:1803
-#: ../src/gldit/cairo-dock-gui-factory.c:786
+#: ../src/cairo-dock-gui-advanced.c:129 ../src/cairo-dock-gui-advanced.c:1806
+#: ../src/gldit/cairo-dock-gui-factory.c:790
 msgid "All"
 msgstr "Всё"
 
@@ -79,7 +79,7 @@ msgid "Set the position of the main dock."
 msgstr "Выберите местоположение основной панели."
 
 #: ../src/cairo-dock-gui-advanced.c:1492 ../src/cairo-dock-gui-advanced.c:1493
-#: ../Help/data/messages:281 ../data/messages:153
+#: ../Help/data/messages:281 ../data/messages:157
 msgid "Position"
 msgstr "Местоположение"
 
@@ -94,7 +94,7 @@ msgstr ""
 "Настройте здесь вид отображения вашей панели и суб-панелей!"
 
 #: ../src/cairo-dock-gui-advanced.c:1501 ../src/cairo-dock-gui-advanced.c:1502
-#: ../src/cairo-dock-user-menu.c:2149 ../Help/data/messages:299
+#: ../src/cairo-dock-user-menu.c:2132 ../Help/data/messages:299
 msgid "Visibility"
 msgstr "Видимость"
 
@@ -103,7 +103,7 @@ msgid "Display and interact with currently open windows."
 msgstr "Отображение и взаимодействие с текущими открытыми окнами."
 
 #: ../src/cairo-dock-gui-advanced.c:1510 ../src/cairo-dock-gui-advanced.c:1511
-#: ../Help/data/messages:41 ../data/messages:65
+#: ../Help/data/messages:41 ../data/messages:69
 msgid "Taskbar"
 msgstr "Панель задач"
 
@@ -111,7 +111,7 @@ msgstr "Панель задач"
 msgid "Define all the keyboard shortcuts currently available."
 msgstr "Определить все доступный быстрые действия."
 
-#: ../src/cairo-dock-gui-advanced.c:1519 ../data/messages:149
+#: ../src/cairo-dock-gui-advanced.c:1519 ../data/messages:153
 msgid "Shortkeys"
 msgstr "Быстрый вызов"
 
@@ -119,54 +119,54 @@ msgstr "Быстрый вызов"
 msgid "All of the parameters you will never want to tweak."
 msgstr "Не изменяйте эти параметры без особой надобности."
 
-#: ../src/cairo-dock-gui-advanced.c:1537
+#: ../src/cairo-dock-gui-advanced.c:1540
 msgid "Configure the global style."
 msgstr "Настройка глобального стиля."
 
-#: ../src/cairo-dock-gui-advanced.c:1538 ../src/cairo-dock-gui-advanced.c:1539
-#: ../data/messages:115 ../data/messages:117 ../data/messages:465
-#: ../data/messages:555 ../data/messages:703 ../data/messages:745
-#: ../data/messages:817 ../data/messages:851 ../data/messages:885
-#: ../data/messages:889
+#: ../src/cairo-dock-gui-advanced.c:1541 ../src/cairo-dock-gui-advanced.c:1542
+#: ../data/messages:119 ../data/messages:121 ../data/messages:481
+#: ../data/messages:575 ../data/messages:723 ../data/messages:765
+#: ../data/messages:837 ../data/messages:871 ../data/messages:905
+#: ../data/messages:909
 msgid "Style"
 msgstr "Стиль"
 
-#: ../src/cairo-dock-gui-advanced.c:1546
+#: ../src/cairo-dock-gui-advanced.c:1549
 msgid "Configure docks appearance."
 msgstr "Настройка внешнего вида док-панели."
 
-#: ../src/cairo-dock-gui-advanced.c:1547 ../Help/data/messages:75
+#: ../src/cairo-dock-gui-advanced.c:1550 ../Help/data/messages:75
 msgid "Docks"
 msgstr "Панели"
 
-#: ../src/cairo-dock-gui-advanced.c:1548 ../data/messages:463
-#: ../data/messages:985
+#: ../src/cairo-dock-gui-advanced.c:1551 ../data/messages:479
+#: ../data/messages:1005
 msgid "Background"
 msgstr "Задний фон"
 
-#: ../src/cairo-dock-gui-advanced.c:1549 ../data/messages:141
-#: ../data/messages:531 ../data/messages:979
+#: ../src/cairo-dock-gui-advanced.c:1552 ../data/messages:145
+#: ../data/messages:551 ../data/messages:999
 msgid "Views"
 msgstr "Виды"
 
-#: ../src/cairo-dock-gui-advanced.c:1557
+#: ../src/cairo-dock-gui-advanced.c:1560
 msgid "Configure text bubble appearance."
 msgstr "Настройте внешний вид облачков напоминаний."
 
-#: ../src/cairo-dock-gui-advanced.c:1558 ../src/cairo-dock-gui-advanced.c:1559
+#: ../src/cairo-dock-gui-advanced.c:1561 ../src/cairo-dock-gui-advanced.c:1562
 msgid "Dialog boxes and Menus"
 msgstr "Диалоговые окна и меню"
 
-#: ../src/cairo-dock-gui-advanced.c:1566
+#: ../src/cairo-dock-gui-advanced.c:1569
 msgid "Applets can be displayed on your desktop as widgets."
 msgstr "Апплеты могут располагаться на вашем рабочем столе, как виджеты."
 
-#: ../src/cairo-dock-gui-advanced.c:1567 ../src/cairo-dock-gui-advanced.c:1568
-#: ../Help/data/messages:85 ../data/messages:593
+#: ../src/cairo-dock-gui-advanced.c:1570 ../src/cairo-dock-gui-advanced.c:1571
+#: ../Help/data/messages:85 ../data/messages:613
 msgid "Desklets"
 msgstr "Десклеты"
 
-#: ../src/cairo-dock-gui-advanced.c:1575
+#: ../src/cairo-dock-gui-advanced.c:1578
 msgid ""
 "All about icons:\n"
 " size, reflection, icon theme,..."
@@ -174,101 +174,101 @@ msgstr ""
 "Всё о значках :\n"
 " размер, отражение, тема значков, ..."
 
-#: ../src/cairo-dock-gui-advanced.c:1576 ../src/cairo-dock-gui-advanced.c:1577
-#: ../Help/data/messages:11 ../data/messages:125 ../data/messages:649
-#: ../data/messages:961
+#: ../src/cairo-dock-gui-advanced.c:1579 ../src/cairo-dock-gui-advanced.c:1580
+#: ../Help/data/messages:11 ../data/messages:129 ../data/messages:669
+#: ../data/messages:981
 msgid "Icons"
 msgstr "Значки"
 
-#: ../src/cairo-dock-gui-advanced.c:1578 ../data/messages:741
+#: ../src/cairo-dock-gui-advanced.c:1581 ../data/messages:761
 msgid "Indicators"
 msgstr "Индикаторы"
 
-#: ../src/cairo-dock-gui-advanced.c:1586
+#: ../src/cairo-dock-gui-advanced.c:1589
 msgid "Define icon caption and quick-info style."
 msgstr "Выберите внешний вид подписей и инфо-сообщений."
 
-#: ../src/cairo-dock-gui-advanced.c:1587 ../src/cairo-dock-gui-advanced.c:1588
+#: ../src/cairo-dock-gui-advanced.c:1590 ../src/cairo-dock-gui-advanced.c:1591
 msgid "Captions"
 msgstr "Подписи"
 
-#: ../src/cairo-dock-gui-advanced.c:1595
+#: ../src/cairo-dock-gui-advanced.c:1598
 msgid "Try new themes and save your theme."
 msgstr "Попробуйте новые темы и сохраните свою."
 
-#: ../src/cairo-dock-gui-advanced.c:1596 ../src/cairo-dock-gui-simple.c:115
+#: ../src/cairo-dock-gui-advanced.c:1599 ../src/cairo-dock-gui-simple.c:115
 #: ../src/cairo-dock-gui-simple.c:117
 msgid "Themes"
 msgstr "Темы"
 
-#: ../src/cairo-dock-gui-advanced.c:1602
+#: ../src/cairo-dock-gui-advanced.c:1605
 msgid "Current items in your dock(s)."
 msgstr "Текущие элементы на вашей(-их) панели(-ях)."
 
-#: ../src/cairo-dock-gui-advanced.c:1603 ../src/cairo-dock-gui-simple.c:91
+#: ../src/cairo-dock-gui-advanced.c:1606 ../src/cairo-dock-gui-simple.c:91
 #: ../src/cairo-dock-gui-simple.c:93
 msgid "Current items"
 msgstr "Текущие элементы"
 
-#: ../src/cairo-dock-gui-advanced.c:1726
+#: ../src/cairo-dock-gui-advanced.c:1729
 msgid "Filter"
 msgstr "Фильтр"
 
-#: ../src/cairo-dock-gui-advanced.c:1765
+#: ../src/cairo-dock-gui-advanced.c:1768
 msgid "All words"
 msgstr "По всем словам"
 
-#: ../src/cairo-dock-gui-advanced.c:1766
+#: ../src/cairo-dock-gui-advanced.c:1769
 msgid "Highlighted words"
 msgstr "Подсвечивать слова"
 
-#: ../src/cairo-dock-gui-advanced.c:1767
+#: ../src/cairo-dock-gui-advanced.c:1770
 msgid "Hide others"
 msgstr "Скрыть остальные"
 
-#: ../src/cairo-dock-gui-advanced.c:1768
+#: ../src/cairo-dock-gui-advanced.c:1771
 msgid "Search in description"
 msgstr "Искать в описаниях"
 
-#: ../src/cairo-dock-gui-advanced.c:1772
+#: ../src/cairo-dock-gui-advanced.c:1775
 msgid "Hide disabled"
 msgstr "Скрыть отключённые"
 
-#: ../src/cairo-dock-gui-advanced.c:1781
+#: ../src/cairo-dock-gui-advanced.c:1784
 msgid "Categories"
 msgstr "Категории"
 
-#: ../src/cairo-dock-gui-advanced.c:1878
+#: ../src/cairo-dock-gui-advanced.c:1881
 msgid "Enable this module"
 msgstr "Активировать этот модуль"
 
-#: ../src/cairo-dock-gui-advanced.c:1905 ../src/cairo-dock-gui-simple.c:204
-#: ../src/cairo-dock-user-menu.c:197 ../src/cairo-dock-user-menu.c:1990
-#: ../src/cairo-dock-user-menu.c:1992 ../data/messages:345
+#: ../src/cairo-dock-gui-advanced.c:1908 ../src/cairo-dock-gui-simple.c:204
+#: ../src/cairo-dock-user-menu.c:197 ../src/cairo-dock-user-menu.c:1973
+#: ../src/cairo-dock-user-menu.c:1975 ../data/messages:353
 msgid "Close"
 msgstr "Закрыть"
 
-#: ../src/cairo-dock-gui-advanced.c:1913
+#: ../src/cairo-dock-gui-advanced.c:1916
 msgid "Back"
 msgstr "Назад"
 
-#: ../src/cairo-dock-gui-advanced.c:1921 ../src/cairo-dock-gui-simple.c:212
+#: ../src/cairo-dock-gui-advanced.c:1924 ../src/cairo-dock-gui-simple.c:212
 msgid "Apply"
 msgstr "Применить"
 
-#: ../src/cairo-dock-gui-advanced.c:1937
+#: ../src/cairo-dock-gui-advanced.c:1940
 msgid "More applets"
 msgstr "Большое апплетов"
 
-#: ../src/cairo-dock-gui-advanced.c:1938
+#: ../src/cairo-dock-gui-advanced.c:1941
 msgid "Get more applets online !"
 msgstr "Получить больше апплетов!"
 
-#: ../src/cairo-dock-gui-advanced.c:2030 ../src/cairo-dock-gui-simple.c:355
+#: ../src/cairo-dock-gui-advanced.c:2033 ../src/cairo-dock-gui-simple.c:355
 msgid "Cairo-Dock configuration"
 msgstr "Настройка Cairo-Dock"
 
-#: ../src/cairo-dock-gui-advanced.c:2609
+#: ../src/cairo-dock-gui-advanced.c:2612
 msgid "Simple Mode"
 msgstr "Доступный режим"
 
@@ -326,7 +326,7 @@ msgstr "Сайт разработчиков"
 msgid "Find the latest version of Cairo-Dock here !"
 msgstr "Выясните здесь, какая последняя версия Cairo-Dock доступна!"
 
-#: ../src/cairo-dock-user-menu.c:232 ../src/cairo-dock-user-menu.c:1140
+#: ../src/cairo-dock-user-menu.c:232 ../src/cairo-dock-user-menu.c:1123
 #: ../src/cairo-dock-widget-plugins.c:280
 msgid "Get more applets!"
 msgstr "Получите больше апплетов!"
@@ -439,15 +439,15 @@ msgstr "Благодарности"
 msgid "Technical info"
 msgstr "Техническая информация"
 
-#: ../src/cairo-dock-user-menu.c:445
+#: ../src/cairo-dock-user-menu.c:424
 msgid "Quit Cairo-Dock?"
 msgstr "Выйти из Cairo-Dock?"
 
-#: ../src/cairo-dock-user-menu.c:475 ../src/cairo-dock-user-menu.c:619
+#: ../src/cairo-dock-user-menu.c:454 ../src/cairo-dock-user-menu.c:598
 msgid "Separator"
 msgstr "Разделитель"
 
-#: ../src/cairo-dock-user-menu.c:581
+#: ../src/cairo-dock-user-menu.c:560
 msgid ""
 "The new dock has been created.\n"
 "Now move some launchers or applets into it by right-clicking on the icon -> "
@@ -457,32 +457,32 @@ msgstr ""
 "Теперь можно переместить на неё некоторые значки запуска или апплеты сделав "
 "правый щелчок на значке -> переместить на другую панель"
 
-#: ../src/cairo-dock-user-menu.c:613
+#: ../src/cairo-dock-user-menu.c:592
 msgid "Add"
 msgstr "Добавить"
 
-#: ../src/cairo-dock-user-menu.c:615
+#: ../src/cairo-dock-user-menu.c:594
 msgid "Sub-dock"
 msgstr "Суб-панель"
 
-#: ../src/cairo-dock-user-menu.c:617
+#: ../src/cairo-dock-user-menu.c:596
 msgid "Main dock"
 msgstr "Основная панель"
 
-#: ../src/cairo-dock-user-menu.c:621
+#: ../src/cairo-dock-user-menu.c:600
 msgid "Custom launcher"
 msgstr "Свой значок запуска"
 
-#: ../src/cairo-dock-user-menu.c:622
+#: ../src/cairo-dock-user-menu.c:601
 msgid ""
 "Usually you would drag a launcher from the menu and drop it on the dock."
 msgstr "Достаточно просто перетащить значок из меню прямо на панель."
 
-#: ../src/cairo-dock-user-menu.c:625
+#: ../src/cairo-dock-user-menu.c:604
 msgid "Applet"
 msgstr "Апплет"
 
-#: ../src/cairo-dock-user-menu.c:642
+#: ../src/cairo-dock-user-menu.c:621
 msgid ""
 "Do you want to re-dispatch the icons contained inside this container into "
 "the dock?\n"
@@ -491,20 +491,20 @@ msgstr ""
 "Переместить содержащиеся здесь значки на панель?\n"
 "(в противном случае они будут удалены)"
 
-#: ../src/cairo-dock-user-menu.c:665
+#: ../src/cairo-dock-user-menu.c:644
 msgid "separator"
 msgstr "разделитель"
 
-#: ../src/cairo-dock-user-menu.c:669
+#: ../src/cairo-dock-user-menu.c:648
 #, c-format
 msgid "You're about to remove this icon (%s) from the dock. Are you sure?"
 msgstr "Вы собираетесь удалить значок (%s) из панели. Вы уверены?"
 
-#: ../src/cairo-dock-user-menu.c:685
+#: ../src/cairo-dock-user-menu.c:664
 msgid "Sorry, this icon doesn't have a configuration file."
 msgstr "Этот значок не имеет файла настроек."
 
-#: ../src/cairo-dock-user-menu.c:725
+#: ../src/cairo-dock-user-menu.c:704
 msgid ""
 "The new dock has been created.\n"
 "You can customize it by right-clicking on it -> cairo-dock -> configure this "
@@ -514,15 +514,15 @@ msgstr ""
 "Теперь вы можете изменить её через правый щелчок -> Cairo-dock -> Настроить "
 "эту панель."
 
-#: ../src/cairo-dock-user-menu.c:731
+#: ../src/cairo-dock-user-menu.c:710
 msgid "Move to another dock"
 msgstr "Переместить на другую панель"
 
-#: ../src/cairo-dock-user-menu.c:733 ../src/gldit/cairo-dock-gui-factory.c:1213
+#: ../src/cairo-dock-user-menu.c:712 ../src/gldit/cairo-dock-gui-factory.c:1218
 msgid "New main dock"
 msgstr "Новая основная панель"
 
-#: ../src/cairo-dock-user-menu.c:801
+#: ../src/cairo-dock-user-menu.c:780
 msgid ""
 "Sorry, couldn't find the corresponding description file.\n"
 "Consider dragging and dropping the launcher from the Applications Menu."
@@ -530,104 +530,104 @@ msgstr ""
 "Не удалось найти подходящий файл с описанием.\n"
 "Попробуйте перетащить приложение из Главного Меню."
 
-#: ../src/cairo-dock-user-menu.c:850
+#: ../src/cairo-dock-user-menu.c:829
 #, c-format
 msgid "You're about to remove this applet (%s) from the dock. Are you sure?"
 msgstr "Вы собираетесь удалить апплет (%s) с панели. Вы уверены?"
 
-#: ../src/cairo-dock-user-menu.c:923 ../src/gldit/cairo-dock-gui-factory.c:749
+#: ../src/cairo-dock-user-menu.c:906 ../src/gldit/cairo-dock-gui-factory.c:753
 msgid "Pick up an image"
 msgstr "Укажите изображение"
 
-#: ../src/cairo-dock-user-menu.c:926 ../src/gldit/cairo-dock-gui-factory.c:752
+#: ../src/cairo-dock-user-menu.c:909 ../src/gldit/cairo-dock-gui-factory.c:756
 msgid "Ok"
 msgstr "ОК"
 
-#: ../src/cairo-dock-user-menu.c:928 ../src/cairo-dock-widget-shortkeys.c:131
+#: ../src/cairo-dock-user-menu.c:911 ../src/cairo-dock-widget-shortkeys.c:131
 #: ../src/cairo-dock-widget-themes.c:236
-#: ../src/gldit/cairo-dock-gui-factory.c:754
+#: ../src/gldit/cairo-dock-gui-factory.c:758
 msgid "Cancel"
 msgstr "Отмена"
 
-#: ../src/cairo-dock-user-menu.c:940 ../src/gldit/cairo-dock-gui-factory.c:793
-#: ../data/messages:469 ../data/messages:475 ../data/messages:749
-#: ../data/messages:991
+#: ../src/cairo-dock-user-menu.c:923 ../src/gldit/cairo-dock-gui-factory.c:797
+#: ../data/messages:485 ../data/messages:491 ../data/messages:769
+#: ../data/messages:1011
 msgid "Image"
 msgstr "Изображением"
 
-#: ../src/cairo-dock-user-menu.c:1021 ../src/cairo-dock-user-menu.c:1103
+#: ../src/cairo-dock-user-menu.c:1004 ../src/cairo-dock-user-menu.c:1086
 msgid "This will (un)lock the position of the icons."
 msgstr "Это (раз)блокирует местоположение значков на панели."
 
-#: ../src/cairo-dock-user-menu.c:1054
+#: ../src/cairo-dock-user-menu.c:1037
 msgid "Configure"
 msgstr "Настройка"
 
-#: ../src/cairo-dock-user-menu.c:1056
+#: ../src/cairo-dock-user-menu.c:1039
 msgid "Configure behaviour, appearance, and applets."
 msgstr "Настроить поведение, внешний вид и апплеты."
 
-#: ../src/cairo-dock-user-menu.c:1064
+#: ../src/cairo-dock-user-menu.c:1047
 msgid "Configure this dock"
 msgstr "Настроить эту панель"
 
-#: ../src/cairo-dock-user-menu.c:1066
+#: ../src/cairo-dock-user-menu.c:1049
 msgid "Customize the position, visibility and appearance of this main dock."
 msgstr "Настройте местоположение, видимость и внешний вид основной панели."
 
-#: ../src/cairo-dock-user-menu.c:1069
+#: ../src/cairo-dock-user-menu.c:1052
 msgid "Delete this dock"
 msgstr "Удалить панель"
 
-#: ../src/cairo-dock-user-menu.c:1080
+#: ../src/cairo-dock-user-menu.c:1063
 msgid "Manage themes"
 msgstr "Управление темами"
 
-#: ../src/cairo-dock-user-menu.c:1082
+#: ../src/cairo-dock-user-menu.c:1065
 msgid ""
 "Choose from amongst many themes on the server or save your current theme."
 msgstr "Выберите среди многих тем на сервере и сохраните вашу собственную."
 
-#: ../src/cairo-dock-user-menu.c:1096
+#: ../src/cairo-dock-user-menu.c:1079
 msgid "Lock icons position"
 msgstr "Закрепить положение значков"
 
-#: ../src/cairo-dock-user-menu.c:1110
+#: ../src/cairo-dock-user-menu.c:1093
 msgid "Quick-Hide"
 msgstr "Спрятать"
 
-#: ../src/cairo-dock-user-menu.c:1112
+#: ../src/cairo-dock-user-menu.c:1095
 msgid "This will hide the dock until you hover over it with the mouse."
 msgstr "Скрыть панель, пока вы не наведёте на неё мышью."
 
-#: ../src/cairo-dock-user-menu.c:1128
+#: ../src/cairo-dock-user-menu.c:1111
 msgid "Launch Cairo-Dock on startup"
 msgstr "Запускать Cairo-Dock при старте системы"
 
-#: ../src/cairo-dock-user-menu.c:1142
+#: ../src/cairo-dock-user-menu.c:1125
 msgid "Third-party applets provide integration with many programs, like Pidgin"
 msgstr ""
 "Апплеты третьих сторон обеспечивают интеграцию с различными приложениями, "
 "например Pidgin"
 
-#: ../src/cairo-dock-user-menu.c:1148 ../Help/src/applet-init.c:28
+#: ../src/cairo-dock-user-menu.c:1131 ../Help/src/applet-init.c:28
 #: ../Help/src/applet-notifications.c:101
 msgid "Help"
 msgstr "Справка"
 
-#: ../src/cairo-dock-user-menu.c:1150
+#: ../src/cairo-dock-user-menu.c:1133
 msgid "There are no problems, only solutions (and a lot of useful hints!)"
 msgstr "Нет проблем, одни решения (и множество полезных советов!)"
 
-#: ../src/cairo-dock-user-menu.c:1156
+#: ../src/cairo-dock-user-menu.c:1139
 msgid "About"
 msgstr "О программе"
 
-#: ../src/cairo-dock-user-menu.c:1166
+#: ../src/cairo-dock-user-menu.c:1149
 msgid "Quit"
 msgstr "Выход"
 
-#: ../src/cairo-dock-user-menu.c:1168
+#: ../src/cairo-dock-user-menu.c:1151
 msgid ""
 "You're using a Cairo-Dock Session!\n"
 "It's not advised to quit the dock but you can press Shift to unlock this "
@@ -637,205 +637,205 @@ msgstr ""
 "Не рекомендуется выходить, но вы можете зажать Shift, чтобы отобразить пункт "
 "меню."
 
-#: ../src/cairo-dock-user-menu.c:1200 ../src/cairo-dock-user-menu.c:1213
+#: ../src/cairo-dock-user-menu.c:1183 ../src/cairo-dock-user-menu.c:1196
 msgid "Launch a new (Shift+clic)"
 msgstr "Запустить ещё копию (Shift + щелчок)"
 
-#: ../src/cairo-dock-user-menu.c:1205 ../src/cairo-dock-user-menu.c:1287
+#: ../src/cairo-dock-user-menu.c:1188 ../src/cairo-dock-user-menu.c:1270
 msgid "Applet's handbook"
 msgstr "Справка по апплету"
 
-#: ../src/cairo-dock-user-menu.c:1220 ../src/cairo-dock-user-menu.c:1266
+#: ../src/cairo-dock-user-menu.c:1203 ../src/cairo-dock-user-menu.c:1249
 msgid "Edit"
 msgstr "Правка"
 
-#: ../src/cairo-dock-user-menu.c:1222 ../src/cairo-dock-user-menu.c:1273
+#: ../src/cairo-dock-user-menu.c:1205 ../src/cairo-dock-user-menu.c:1256
 msgid "Remove"
 msgstr "Удалить"
 
-#: ../src/cairo-dock-user-menu.c:1223
+#: ../src/cairo-dock-user-menu.c:1206
 msgid ""
 "You can remove a launcher by dragging it out of the dock with the mouse ."
 msgstr "Вы можете удалить любой значок просто перетащив его за пределы панели."
 
-#: ../src/cairo-dock-user-menu.c:1233
+#: ../src/cairo-dock-user-menu.c:1216
 msgid "Make it a launcher"
 msgstr "Сделать значком запуска"
 
-#: ../src/cairo-dock-user-menu.c:1256
+#: ../src/cairo-dock-user-menu.c:1239
 msgid "Remove custom icon"
 msgstr "Удалить настроенный значок"
 
-#: ../src/cairo-dock-user-menu.c:1260
+#: ../src/cairo-dock-user-menu.c:1243
 msgid "Set a custom icon"
 msgstr "Задать свой значок"
 
-#: ../src/cairo-dock-user-menu.c:1270
+#: ../src/cairo-dock-user-menu.c:1253
 msgid "Detach"
 msgstr "Отделить"
 
-#: ../src/cairo-dock-user-menu.c:1270
+#: ../src/cairo-dock-user-menu.c:1253
 msgid "Return to the dock"
 msgstr "Вернуть на панель"
 
-#: ../src/cairo-dock-user-menu.c:1277
+#: ../src/cairo-dock-user-menu.c:1260
 msgid "Duplicate"
 msgstr "Создать дубликат"
 
-#: ../src/cairo-dock-user-menu.c:1451
+#: ../src/cairo-dock-user-menu.c:1434
 #, c-format
 msgid "Move all to desktop %d - face %d"
 msgstr "Переместить всё на поверхность %d — рабочего стола %d"
 
-#: ../src/cairo-dock-user-menu.c:1451
+#: ../src/cairo-dock-user-menu.c:1434
 #, c-format
 msgid "Move to desktop %d - face %d"
 msgstr "Переместить на рабочий стол %d —  поверхность %d"
 
-#: ../src/cairo-dock-user-menu.c:1453
+#: ../src/cairo-dock-user-menu.c:1436
 #, c-format
 msgid "Move all to desktop %d"
 msgstr "Переместить всё на рабочий стол %d"
 
-#: ../src/cairo-dock-user-menu.c:1453
+#: ../src/cairo-dock-user-menu.c:1436
 #, c-format
 msgid "Move to desktop %d"
 msgstr "Переместить на рабочий стол %d"
 
-#: ../src/cairo-dock-user-menu.c:1455
+#: ../src/cairo-dock-user-menu.c:1438
 #, c-format
 msgid "Move all to face %d"
 msgstr "Переместить всё на поверхность %d"
 
-#: ../src/cairo-dock-user-menu.c:1455
+#: ../src/cairo-dock-user-menu.c:1438
 #, c-format
 msgid "Move to face %d"
 msgstr "Переместить на поверхность %d"
 
-#: ../src/cairo-dock-user-menu.c:1984
+#: ../src/cairo-dock-user-menu.c:1967
 msgid "Window"
 msgstr "Окно"
 
-#: ../src/cairo-dock-user-menu.c:1990 ../src/cairo-dock-user-menu.c:2013
-#: ../src/cairo-dock-user-menu.c:2058 ../src/cairo-dock-user-menu.c:2103
-#: ../src/cairo-dock-user-menu.c:2113 ../Help/src/applet-notifications.c:95
+#: ../src/cairo-dock-user-menu.c:1973 ../src/cairo-dock-user-menu.c:1996
+#: ../src/cairo-dock-user-menu.c:2041 ../src/cairo-dock-user-menu.c:2086
+#: ../src/cairo-dock-user-menu.c:2096 ../Help/src/applet-notifications.c:95
 msgid "middle-click"
 msgstr "средний щелчок"
 
-#: ../src/cairo-dock-user-menu.c:2005
+#: ../src/cairo-dock-user-menu.c:1988
 msgid "Unmaximise"
 msgstr "Восстановить прежний размер"
 
-#: ../src/cairo-dock-user-menu.c:2005
+#: ../src/cairo-dock-user-menu.c:1988
 msgid "Maximise"
 msgstr "Развернуть на весь экран"
 
-#: ../src/cairo-dock-user-menu.c:2013 ../src/cairo-dock-user-menu.c:2015
+#: ../src/cairo-dock-user-menu.c:1996 ../src/cairo-dock-user-menu.c:1998
 msgid "Minimise"
 msgstr "Свернуть"
 
-#: ../src/cairo-dock-user-menu.c:2029
+#: ../src/cairo-dock-user-menu.c:2012
 msgid "Show"
 msgstr "Показать"
 
-#: ../src/cairo-dock-user-menu.c:2042 ../src/cairo-dock-user-menu.c:2128
+#: ../src/cairo-dock-user-menu.c:2025 ../src/cairo-dock-user-menu.c:2111
 msgid "Other actions"
 msgstr "Другие действия"
 
-#: ../src/cairo-dock-user-menu.c:2045
+#: ../src/cairo-dock-user-menu.c:2028
 msgid "Move to this desktop"
 msgstr "Переместить на этот рабочий стол"
 
-#: ../src/cairo-dock-user-menu.c:2051
+#: ../src/cairo-dock-user-menu.c:2034
 msgid "Not Fullscreen"
 msgstr "Не полноэкранный"
 
-#: ../src/cairo-dock-user-menu.c:2051
+#: ../src/cairo-dock-user-menu.c:2034
 msgid "Fullscreen"
 msgstr "Полноэкранный"
 
-#: ../src/cairo-dock-user-menu.c:2058 ../src/cairo-dock-user-menu.c:2060
+#: ../src/cairo-dock-user-menu.c:2041 ../src/cairo-dock-user-menu.c:2043
 msgid "Below other windows"
 msgstr "Под другими окнами"
 
-#: ../src/cairo-dock-user-menu.c:2069
+#: ../src/cairo-dock-user-menu.c:2052
 msgid "Don't keep above"
 msgstr "Не держать поверх"
 
-#: ../src/cairo-dock-user-menu.c:2069 ../Help/data/messages:309
+#: ../src/cairo-dock-user-menu.c:2052 ../Help/data/messages:309
 msgid "Keep above"
 msgstr "Держать поверх"
 
-#: ../src/cairo-dock-user-menu.c:2074
+#: ../src/cairo-dock-user-menu.c:2057
 msgid "Visible only on this desktop"
 msgstr "Только на этом рабочем столе"
 
-#: ../src/cairo-dock-user-menu.c:2074
+#: ../src/cairo-dock-user-menu.c:2057
 msgid "Visible on all desktops"
 msgstr "На всех рабочих столах"
 
-#: ../src/cairo-dock-user-menu.c:2084
+#: ../src/cairo-dock-user-menu.c:2067
 msgid "Kill"
 msgstr "Завершить"
 
-#: ../src/cairo-dock-user-menu.c:2099
+#: ../src/cairo-dock-user-menu.c:2082
 msgid "Windows"
 msgstr "Окна"
 
-#: ../src/cairo-dock-user-menu.c:2103 ../src/cairo-dock-user-menu.c:2105
+#: ../src/cairo-dock-user-menu.c:2086 ../src/cairo-dock-user-menu.c:2088
 msgid "Close all"
 msgstr "Закрыть всё"
 
-#: ../src/cairo-dock-user-menu.c:2113 ../src/cairo-dock-user-menu.c:2115
+#: ../src/cairo-dock-user-menu.c:2096 ../src/cairo-dock-user-menu.c:2098
 msgid "Minimise all"
 msgstr "Свернуть всё"
 
-#: ../src/cairo-dock-user-menu.c:2123
+#: ../src/cairo-dock-user-menu.c:2106
 msgid "Show all"
 msgstr "Показать все"
 
-#: ../src/cairo-dock-user-menu.c:2130
+#: ../src/cairo-dock-user-menu.c:2113
 msgid "Move all to this desktop"
 msgstr "Переместить всё на этот рабочий стол"
 
-#: ../src/cairo-dock-user-menu.c:2157 ../Help/data/messages:307
+#: ../src/cairo-dock-user-menu.c:2140 ../Help/data/messages:307
 msgid "Normal"
 msgstr "Нормальный"
 
-#: ../src/cairo-dock-user-menu.c:2163 ../data/messages:23 ../data/messages:195
-#: ../data/messages:937
+#: ../src/cairo-dock-user-menu.c:2146 ../data/messages:23 ../data/messages:199
+#: ../data/messages:957
 msgid "Always on top"
 msgstr "Всегда наверху"
 
-#: ../src/cairo-dock-user-menu.c:2170
+#: ../src/cairo-dock-user-menu.c:2153
 msgid "Always below"
 msgstr "Всегда позади"
 
-#: ../src/cairo-dock-user-menu.c:2187 ../Help/data/messages:315
+#: ../src/cairo-dock-user-menu.c:2170 ../Help/data/messages:315
 msgid "Reserve space"
 msgstr "Резервировать место"
 
-#: ../src/cairo-dock-user-menu.c:2194
+#: ../src/cairo-dock-user-menu.c:2177
 msgid "On all desktops"
 msgstr "На всех рабочих столах"
 
-#: ../src/cairo-dock-user-menu.c:2200
+#: ../src/cairo-dock-user-menu.c:2183
 msgid "Lock position"
 msgstr "Закрепить местоположение"
 
-#: ../src/cairo-dock-widget-config.c:334
+#: ../src/cairo-dock-widget-config.c:345
 msgid "Animation:"
 msgstr "Анимация:"
 
-#: ../src/cairo-dock-widget-config.c:351
+#: ../src/cairo-dock-widget-config.c:362
 msgid "Effects:"
 msgstr "Эффекты:"
 
-#: ../src/cairo-dock-widget-items.c:244
+#: ../src/cairo-dock-widget-items.c:253
 msgid "Main dock's parameters are available in the main configuration window."
 msgstr "Параметры основной панели можно настроить в главном окне настроек."
 
-#: ../src/cairo-dock-widget-items.c:711
+#: ../src/cairo-dock-widget-items.c:721
 msgid "Remove this item"
 msgstr "Удалить этот элемент"
 
@@ -880,7 +880,7 @@ msgid "Shortkey"
 msgstr "Быстрый вызов"
 
 #: ../src/cairo-dock-widget-shortkeys.c:267
-#: ../src/gldit/cairo-dock-gui-factory.c:3030
+#: ../src/gldit/cairo-dock-gui-factory.c:3053
 msgid ""
 "You are running Cairo-Dock in a session where setting global keyboard "
 "shortcuts is not supported; currently, this is the case for most Wayland "
@@ -923,7 +923,7 @@ msgid "Delete this theme"
 msgstr "Удалить эту тему"
 
 #: ../src/cairo-dock-widget-themes.c:486
-#: ../src/gldit/cairo-dock-gui-factory.c:2311
+#: ../src/gldit/cairo-dock-gui-factory.c:2317
 #, c-format
 msgid "Listing themes in '%s' ..."
 msgstr "Список тем из '%s' ..."
@@ -944,28 +944,28 @@ msgstr "умеренность"
 msgid "Save as:"
 msgstr "Сохранить как:"
 
-#: ../src/cairo-dock-widget-themes.c:667
+#: ../src/cairo-dock-widget-themes.c:668
 msgid "Importing theme ..."
 msgstr "Импортирую тему..."
 
-#: ../src/cairo-dock-widget-themes.c:675
+#: ../src/cairo-dock-widget-themes.c:676
 msgid "Theme has been saved"
 msgstr "Тема сохранена"
 
-#: ../src/cairo-dock.c:167
+#: ../src/cairo-dock.c:171
 #, c-format
 msgid "Happy new year %d !!!"
 msgstr "С новым годом %d !!!"
 
-#: ../src/cairo-dock.c:380
+#: ../src/cairo-dock.c:409
 msgid "Use Cairo backend."
 msgstr "Использовать бэкенд cairo."
 
-#: ../src/cairo-dock.c:383
+#: ../src/cairo-dock.c:412
 msgid "Use OpenGL backend."
 msgstr "Использовать бэкенд OpenGL."
 
-#: ../src/cairo-dock.c:386
+#: ../src/cairo-dock.c:415
 msgid ""
 "Use OpenGL backend with indirect rendering. There are very few case where "
 "this option should be used."
@@ -973,22 +973,22 @@ msgstr ""
 "Использовать бэкенд OpenGL для непрямой отрисовки. Лишь в единичных случаях "
 "необходимо это использовать."
 
-#: ../src/cairo-dock.c:389
+#: ../src/cairo-dock.c:418
 msgid "Ask again on startup which backend to use."
 msgstr "При следующем запуске спрость снова какой бэкенд использовать."
 
-#: ../src/cairo-dock.c:392
+#: ../src/cairo-dock.c:421
 msgid "Force the dock to consider this environment - use it with care."
 msgstr "Принудительно определять это окружение - используйте с осторожностью."
 
-#: ../src/cairo-dock.c:395
+#: ../src/cairo-dock.c:424
 msgid ""
 "Force the dock to load from this directory, instead of ~/.config/cairo-dock."
 msgstr ""
 "Принудительно загружать панель из этого каталога, вместо ~/.config/cairo-"
 "dock."
 
-#: ../src/cairo-dock.c:398
+#: ../src/cairo-dock.c:427
 msgid ""
 "Address of a server containing additional themes. This will overwrite the "
 "default server address."
@@ -996,7 +996,7 @@ msgstr ""
 "Адреса серверов с дополнительными темами. Это значение перезапишет адреса "
 "определённые по умолчанию."
 
-#: ../src/cairo-dock.c:401
+#: ../src/cairo-dock.c:430
 msgid ""
 "Wait for N seconds before starting; this is useful if you notice some "
 "problems when the dock starts with the session."
@@ -1004,7 +1004,7 @@ msgstr ""
 "Ждать N секунд перед запуском; полезно, если вы испытываете проблемы при "
 "входе в систему."
 
-#: ../src/cairo-dock.c:404
+#: ../src/cairo-dock.c:433
 msgid ""
 "Allow to edit the config before the dock is started and show the config "
 "panel on start."
@@ -1012,51 +1012,51 @@ msgstr ""
 "Позволять редактировать конфиг перед запуском панели и открытии панели "
 "настроек."
 
-#: ../src/cairo-dock.c:407
+#: ../src/cairo-dock.c:436
 msgid "Exclude a given plug-in from activating (it is still loaded though)."
 msgstr "Исключить следующий плагин (он по-прежнему будет доступен)."
 
-#: ../src/cairo-dock.c:410
+#: ../src/cairo-dock.c:439
 msgid "Don't load any plug-ins."
 msgstr "Не загружать никаких плагинов."
 
-#: ../src/cairo-dock.c:413
+#: ../src/cairo-dock.c:442
 msgid "Work around potential glitches when dialogs or sub-docks appear"
 msgstr ""
 "Обход потенциальных сбоев при появлении диалоговых окон или суб-панелей"
 
-#: ../src/cairo-dock.c:416
+#: ../src/cairo-dock.c:445
 msgid ""
 "Log verbosity (debug,message,warning,critical,error); default is warning."
 msgstr ""
 "Уровень журналирования (debug,message,warning,critical,error); по умолчанию "
 "warning."
 
-#: ../src/cairo-dock.c:419
+#: ../src/cairo-dock.c:448
 msgid "Force to display some output messages with colors."
 msgstr "Принудительно выделять некоторые сообщения цветом."
 
-#: ../src/cairo-dock.c:422
+#: ../src/cairo-dock.c:451
 msgid "Print version and quit."
 msgstr "Показать версию и выйти."
 
-#: ../src/cairo-dock.c:425
+#: ../src/cairo-dock.c:454
 msgid "Lock the dock so that any modification is impossible for users."
 msgstr "Заблокировать панель от изменения настроек пользователями."
 
-#: ../src/cairo-dock.c:429
+#: ../src/cairo-dock.c:458
 msgid "Keep the dock above other windows."
 msgstr "Держать поверх всех окон в любом случае."
 
-#: ../src/cairo-dock.c:432
+#: ../src/cairo-dock.c:461
 msgid "Don't make the dock appear on all desktops."
 msgstr "Не показывать панель на всех рабочих столах."
 
-#: ../src/cairo-dock.c:435 ../src/cairo-dock.c:501
+#: ../src/cairo-dock.c:464 ../src/cairo-dock.c:538
 msgid "Cairo-Dock makes anything, including coffee !"
 msgstr "Cairo-Dock может всё, даже варить кофе!"
 
-#: ../src/cairo-dock.c:438
+#: ../src/cairo-dock.c:467
 msgid ""
 "Ask the dock to load additional modules contained in this directory (though "
 "it is unsafe for your dock to load unofficial modules)."
@@ -1064,14 +1064,14 @@ msgstr ""
 "Позволить панели подгружать дополнительные модули из её каталога (загрузка "
 "неофициальных модулей может быть небезопасна)."
 
-#: ../src/cairo-dock.c:441
+#: ../src/cairo-dock.c:470
 msgid ""
 "For debugging purpose only. The crash manager will not be started to hunt "
 "down the bugs."
 msgstr ""
 "Только для отладки. Менеджер сбоев не будет запущен, для отлова ошибок."
 
-#: ../src/cairo-dock.c:444
+#: ../src/cairo-dock.c:473
 msgid ""
 "For debugging purpose only. Some hidden and still unstable options will be "
 "activated."
@@ -1079,42 +1079,42 @@ msgstr ""
 "Только для отладки. Будут активированы некоторые скрытые и нестабильные "
 "опции."
 
-#: ../src/cairo-dock.c:447
+#: ../src/cairo-dock.c:476
 msgid "Force using the Wayland backends (disable X11 backends)."
 msgstr "Принудительно использовать бэкэнды Wayland (отключить бэкэнды X11)."
 
-#: ../src/cairo-dock.c:450
+#: ../src/cairo-dock.c:479
 msgid "Force using the X11 backend (disable any Wayland functionality)."
 msgstr ""
 "Принудительно использовать бэкэнд X11 (отключить любую функциональность "
 "Wayland)."
 
-#: ../src/cairo-dock.c:453
+#: ../src/cairo-dock.c:482
 msgid "Allow multiple instances of Cairo-Dock to run."
 msgstr ""
 
-#: ../src/cairo-dock.c:456
+#: ../src/cairo-dock.c:485
 msgid ""
 "Do not try to own the \"org.cairodock.CairoDock\" DBus name (DBus interface "
 "will be unavailable)."
 msgstr ""
 
-#: ../src/cairo-dock.c:459
+#: ../src/cairo-dock.c:489
 msgid "Use EGL on X11."
 msgstr "Использовать EGL на X11."
 
-#: ../src/cairo-dock.c:462
+#: ../src/cairo-dock.c:493
 msgid "For debugging purpose only. Disable gtk-layer-shell support."
 msgstr "Только для отладки. Отключить поддержку gtk-layer-shell."
 
-#: ../src/cairo-dock.c:465
+#: ../src/cairo-dock.c:496
 msgid ""
 "For debugging purpose only. Do not blacklist incompatible plugins on Wayland."
 msgstr ""
 "Только для отладки. Не добавляйте в чёрный список несовместимые плагины на "
 "Wayland."
 
-#: ../src/cairo-dock.c:468
+#: ../src/cairo-dock.c:499
 msgid ""
 "For debugging purposes. Fail loading the specified plugin module after "
 "opening it. Multiple modules can be specified by repeating this option "
@@ -1124,13 +1124,13 @@ msgstr ""
 "открытия. Можно указать несколько модулей, повторив этот параметр несколько "
 "раз."
 
-#: ../src/cairo-dock.c:471
+#: ../src/cairo-dock.c:502
 msgid ""
 "For debugging purposes only. Fail loading all plugin modules (after opening)."
 msgstr ""
 "Только для отладки. Не удалось загрузить все модули плагина (после открытия)."
 
-#: ../src/cairo-dock.c:474
+#: ../src/cairo-dock.c:505
 msgid ""
 "For debugging purposes only. Do not check version compatibility after "
 "loading a plugin module."
@@ -1138,16 +1138,16 @@ msgstr ""
 "Только для отладки. Не проверять совместимость версий после загрузки модуля "
 "плагина."
 
-#: ../src/cairo-dock.c:477
+#: ../src/cairo-dock.c:508
 msgid "For debugging purposes only. Do not use systemd to launch apps."
 msgstr "Только для отладки. Не используйте systemd для запуска приложений."
 
-#: ../src/cairo-dock.c:480
+#: ../src/cairo-dock.c:511
 msgid "For debugging purposes only. Do not use DBus activation to launch apps."
 msgstr ""
 "Только для отладки. Не используйте активацию DBus для запуска приложений."
 
-#: ../src/cairo-dock.c:483
+#: ../src/cairo-dock.c:514
 msgid ""
 "For debugging purposes only. Rely on GIO to launch apps instead of our own "
 "implementation (implies --disable-systemd)."
@@ -1155,19 +1155,19 @@ msgstr ""
 "Только для отладки. Используйте GIO для запуска приложений вместо нашей "
 "реализации (подразумевается --disable-systemd)."
 
-#: ../src/cairo-dock.c:630
+#: ../src/cairo-dock.c:667
 msgid "Use OpenGL in Cairo-Dock"
 msgstr "Использовать OpenGL в Cairo-Dock?"
 
-#: ../src/cairo-dock.c:633 ../src/cairo-dock.c:878
+#: ../src/cairo-dock.c:670 ../src/cairo-dock.c:917
 msgid "Yes"
 msgstr "Да"
 
-#: ../src/cairo-dock.c:635 ../src/cairo-dock.c:879 ../data/messages:837
+#: ../src/cairo-dock.c:672 ../src/cairo-dock.c:918 ../data/messages:857
 msgid "No"
 msgstr "Нет"
 
-#: ../src/cairo-dock.c:638
+#: ../src/cairo-dock.c:675
 msgid ""
 "OpenGL allows you to use the hardware acceleration, reducing the CPU load to "
 "the minimum.\n"
@@ -1190,11 +1190,11 @@ msgstr ""
 "  или с опцией -o для принудительного OpenGL, или с опцией -c для "
 "принудительного cairo.)"
 
-#: ../src/cairo-dock.c:645
+#: ../src/cairo-dock.c:682
 msgid "Remember this choice"
 msgstr "Запомнить мой выбор"
 
-#: ../src/cairo-dock.c:808 ../src/cairo-dock.c:1030
+#: ../src/cairo-dock.c:850 ../src/cairo-dock.c:1069
 #, c-format
 msgid ""
 "The module '%s' has been deactivated because it may have caused some "
@@ -1206,19 +1206,19 @@ msgstr ""
 "Вы можете повторно активировать его, но если ошибка повторится, сообщите об "
 "этом по адресу https://github.com/Cairo-Dock/cairo-dock-core/issues"
 
-#: ../src/cairo-dock.c:819
+#: ../src/cairo-dock.c:861
 msgid "< Maintenance mode >"
 msgstr "< Режим обслуживания >"
 
-#: ../src/cairo-dock.c:821
+#: ../src/cairo-dock.c:863
 msgid "Something went wrong with this applet:"
 msgstr "С апплетом возникли проблемы:"
 
-#: ../src/cairo-dock.c:875
+#: ../src/cairo-dock.c:914
 msgid "You're using our Cairo-Dock session"
 msgstr "Вы используете сеанс Cairo-Dock"
 
-#: ../src/cairo-dock.c:881
+#: ../src/cairo-dock.c:920
 msgid ""
 "It can be interesting to use an adapted theme for this session.\n"
 "\n"
@@ -1234,7 +1234,7 @@ msgstr ""
 "Примечание: ваша текущая тема будет сохранена и может быть повторно "
 "импортирована позже из менеджера тем"
 
-#: ../src/cairo-dock.c:926
+#: ../src/cairo-dock.c:965
 msgid ""
 "No plug-in were found.\n"
 "Plug-ins provide most of the functionalities (animations, applets, views, "
@@ -1257,7 +1257,7 @@ msgstr ""
 "запустить док-панель с параметром «-f», чтобы больше не видеть это "
 "сообщение.\n"
 
-#: ../src/cairo-dock.c:938
+#: ../src/cairo-dock.c:977
 msgid ""
 "Cairo-Dock is running in a Wayland session, but the compositor does not seem "
 "to support the wlr-layer-shell protocol. This is required for properly "
@@ -1283,7 +1283,7 @@ msgstr ""
 "(чтобы отключить показ этого сообщения, запустите Cairo-Dock с параметром "
 "командной строки «--no-layer-shell»)"
 
-#: ../src/cairo-dock.c:938
+#: ../src/cairo-dock.c:977
 msgid ""
 "Cairo-Dock is running in a Wayland session, but it was not compiled with gtk-"
 "layer-shell support. This is required for properly positioning the dock on "
@@ -1307,7 +1307,7 @@ msgstr ""
 "(чтобы отключить показ этого сообщения, запустите Cairo-Dock с параметром "
 "командной строки «--no-layer-shell»)"
 
-#: ../src/cairo-dock.c:946
+#: ../src/cairo-dock.c:985
 msgid ""
 "You are running Cairo-Dock in a Wayland session. Please note the support for "
 "Wayland is still experimental: not all features and plugins work yet.\n"
@@ -1322,7 +1322,7 @@ msgstr ""
 "Пожалуйста, сообщите о любых обнаруженных вами проблемах в нашей системе "
 "отслеживания ошибок. Спасибо!"
 
-#: ../src/cairo-dock.c:1028
+#: ../src/cairo-dock.c:1067
 #, c-format
 msgid ""
 "The module '%s' may have encountered a problem.\n"
@@ -1352,9 +1352,9 @@ msgstr ""
 "Не удалось найти тему для датчика; будет использована стандартная.\n"
 " Вы можете изменить её в настройках этого модуля. Сделать это сейчас?"
 
-#: ../src/gldit/cairo-dock-desklet-manager.c:812 ../data/messages:467
-#: ../data/messages:557 ../data/messages:705 ../data/messages:747
-#: ../data/messages:819 ../data/messages:853
+#: ../src/gldit/cairo-dock-desklet-manager.c:812 ../data/messages:483
+#: ../data/messages:577 ../data/messages:725 ../data/messages:767
+#: ../data/messages:839 ../data/messages:873
 msgid "Automatic"
 msgstr "Автоматически"
 
@@ -1362,28 +1362,65 @@ msgstr "Автоматически"
 msgid "_custom decoration_"
 msgstr "_Собственное оформление_"
 
-#: ../src/gldit/cairo-dock-dock-factory.c:1469
+#: ../src/gldit/cairo-dock-dock-factory.c:1471
 msgid "Sorry but the dock is locked"
 msgstr "Извините, но панель заблокирована"
 
-#: ../src/gldit/cairo-dock-dock-manager.c:227
+#: ../src/gldit/cairo-dock-dock-manager.c:232
 msgid "Bottom dock"
 msgstr "Нижняя панель"
 
-#: ../src/gldit/cairo-dock-dock-manager.c:229
+#: ../src/gldit/cairo-dock-dock-manager.c:234
 msgid "Top dock"
 msgstr "Верхняя панель"
 
-#: ../src/gldit/cairo-dock-dock-manager.c:234
+#: ../src/gldit/cairo-dock-dock-manager.c:239
 msgid "Right dock"
 msgstr "Правая панель"
 
-#: ../src/gldit/cairo-dock-dock-manager.c:236
+#: ../src/gldit/cairo-dock-dock-manager.c:241
 msgid "Left dock"
 msgstr "Левая панель"
 
-#: ../src/gldit/cairo-dock-dock-manager.c:1580
-#: ../src/gldit/cairo-dock-dock-manager.c:1678
+#: ../src/gldit/cairo-dock-dock-manager.c:1825
+#: ../src/gldit/cairo-dock-gui-factory.c:1080 ../data/messages:13
+#: ../data/messages:169 ../data/messages:175 ../data/messages:943
+msgid "left"
+msgstr "слева"
+
+#: ../src/gldit/cairo-dock-dock-manager.c:1827
+#: ../src/gldit/cairo-dock-gui-factory.c:1082 ../data/messages:11
+#: ../data/messages:167 ../data/messages:177 ../data/messages:941
+msgid "right"
+msgstr "справа"
+
+#: ../src/gldit/cairo-dock-dock-manager.c:1829
+#: ../src/gldit/cairo-dock-dock-manager.c:1839
+#: ../src/gldit/cairo-dock-gui-factory.c:1084
+#: ../src/gldit/cairo-dock-gui-factory.c:1094
+msgid "middle"
+msgstr "средний"
+
+#: ../src/gldit/cairo-dock-dock-manager.c:1835
+#: ../src/gldit/cairo-dock-gui-factory.c:1090 ../data/messages:9
+#: ../data/messages:165 ../data/messages:939
+msgid "top"
+msgstr "сверху"
+
+#: ../src/gldit/cairo-dock-dock-manager.c:1837
+#: ../src/gldit/cairo-dock-gui-factory.c:1092 ../data/messages:7
+#: ../data/messages:163 ../data/messages:937
+msgid "bottom"
+msgstr "снизу"
+
+#: ../src/gldit/cairo-dock-dock-manager.c:1843
+#: ../src/gldit/cairo-dock-gui-factory.c:1097
+#: ../src/gldit/cairo-dock-gui-factory.c:1103
+msgid "Screen"
+msgstr "Экран"
+
+#: ../src/gldit/cairo-dock-dock-manager.c:1994
+#: ../src/gldit/cairo-dock-dock-manager.c:2119
 msgid "Pop up the main dock"
 msgstr "Отобразить основную панель"
 
@@ -1420,49 +1457,19 @@ msgstr "Новая"
 msgid "Updated"
 msgstr "Обновлена"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:749
+#: ../src/gldit/cairo-dock-gui-factory.c:753
 msgid "Pick up a file"
 msgstr "Укажите файл"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:749
+#: ../src/gldit/cairo-dock-gui-factory.c:753
 msgid "Pick up a directory"
 msgstr "Укажите каталог"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:1037
+#: ../src/gldit/cairo-dock-gui-factory.c:1042
 msgid "_Custom Icons_"
 msgstr "_Настроить тему_"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:1075 ../data/messages:13
-#: ../data/messages:165 ../data/messages:171 ../data/messages:923
-msgid "left"
-msgstr "слева"
-
-#: ../src/gldit/cairo-dock-gui-factory.c:1077 ../data/messages:11
-#: ../data/messages:163 ../data/messages:173 ../data/messages:921
-msgid "right"
-msgstr "справа"
-
-#: ../src/gldit/cairo-dock-gui-factory.c:1079
-#: ../src/gldit/cairo-dock-gui-factory.c:1089
-msgid "middle"
-msgstr "средний"
-
-#: ../src/gldit/cairo-dock-gui-factory.c:1085 ../data/messages:9
-#: ../data/messages:161 ../data/messages:919
-msgid "top"
-msgstr "сверху"
-
-#: ../src/gldit/cairo-dock-gui-factory.c:1087 ../data/messages:7
-#: ../data/messages:159 ../data/messages:917
-msgid "bottom"
-msgstr "снизу"
-
-#: ../src/gldit/cairo-dock-gui-factory.c:1092
-#: ../src/gldit/cairo-dock-gui-factory.c:1098
-msgid "Screen"
-msgstr "Экран"
-
-#: ../src/gldit/cairo-dock-gui-factory.c:1386
+#: ../src/gldit/cairo-dock-gui-factory.c:1391
 #, c-format
 msgid ""
 "The '%s' module was not found.\n"
@@ -1473,7 +1480,7 @@ msgstr ""
 "Убедитесь, что вы установили версию этого модуля идентичную версии самой "
 "панели."
 
-#: ../src/gldit/cairo-dock-gui-factory.c:1395
+#: ../src/gldit/cairo-dock-gui-factory.c:1400
 #, c-format
 msgid ""
 "The '%s' plug-in is not active.\n"
@@ -1482,7 +1489,7 @@ msgstr ""
 "Плагин '%s'  не активен.\n"
 "Активировать его сейчас?"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:2172
+#: ../src/gldit/cairo-dock-gui-factory.c:2178
 msgid ""
 "You are running Cairo-Dock in a Wayland session.\n"
 "Setting a horizontal offset is not supported on Wayland yet."
@@ -1490,15 +1497,28 @@ msgstr ""
 "Вы используете Cairo-Dock в сеансе Wayland.\n"
 "Настройка горизонтального смещения пока не поддерживается в Wayland."
 
-#: ../src/gldit/cairo-dock-gui-factory.c:2944
+#: ../src/gldit/cairo-dock-gui-factory.c:2950
 msgid "link"
 msgstr "ссылка"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:3006
+#: ../src/gldit/cairo-dock-gui-factory.c:2984
+msgid ""
+"This configuration panel cannot store or retrieve passwords. This is likely "
+"a bug in Cairo-Dock; please report it at https://github.com/Cairo-Dock/cairo-"
+"dock-core/issues."
+msgstr ""
+
+#: ../src/gldit/cairo-dock-gui-factory.c:2990
+msgid ""
+"Cannot connect to the secret store of your desktop session, password storage "
+"is not available."
+msgstr ""
+
+#: ../src/gldit/cairo-dock-gui-factory.c:3029
 msgid "Grab"
 msgstr "захватить"
 
-#: ../src/gldit/cairo-dock-gui-factory.c:3143
+#: ../src/gldit/cairo-dock-gui-factory.c:3166
 msgid ""
 "Cairo-Dock has been built with the icon zoom effect disabled. See here for "
 "more info: "
@@ -1512,66 +1532,66 @@ msgstr "Введите команду"
 msgid "New launcher"
 msgstr "Новый значок запуска"
 
-#: ../src/gldit/cairo-dock-module-instance-manager.c:350
+#: ../src/gldit/cairo-dock-module-instance-manager.c:354
 msgid "by"
 msgstr "автор:"
 
-#: ../src/gldit/cairo-dock-module-manager.c:231
+#: ../src/gldit/cairo-dock-module-manager.c:233
 msgid ""
 "You are running Cairo-dock in a Wayland session, but this plug-in does not "
 "support Wayland."
 msgstr ""
 
-#: ../src/gldit/cairo-dock-module-manager.c:238
+#: ../src/gldit/cairo-dock-module-manager.c:240
 msgid ""
 "You are running Cairo-dock in an X11 session, but this plug-in does not "
 "support X11."
 msgstr ""
 
-#: ../src/gldit/cairo-dock-module-manager.c:245
+#: ../src/gldit/cairo-dock-module-manager.c:247
 msgid "This plug-in requires OpenGL, but it is not enabled."
 msgstr ""
 
-#: ../src/gldit/cairo-dock-module-manager.c:382
+#: ../src/gldit/cairo-dock-module-manager.c:390
 msgid ""
 "Could not create a configuration directory for this module.\n"
 "Please check that Cairo-Dock's configuration directory exists and is "
 "writable."
 msgstr ""
 
-#: ../src/gldit/cairo-dock-module-manager.c:399
-#: ../src/gldit/cairo-dock-module-manager.c:448
+#: ../src/gldit/cairo-dock-module-manager.c:407
+#: ../src/gldit/cairo-dock-module-manager.c:456
 msgid "Cannot open module configuration directory:"
 msgstr ""
 
-#: ../src/gldit/cairo-dock-module-manager.c:400
-#: ../src/gldit/cairo-dock-module-manager.c:449
+#: ../src/gldit/cairo-dock-module-manager.c:408
+#: ../src/gldit/cairo-dock-module-manager.c:457
 msgid "Please check that it exists and is writable."
 msgstr ""
 
-#: ../src/gldit/cairo-dock-struct.h:526 ../data/messages:1077
-#: ../data/messages:1085
+#: ../src/gldit/cairo-dock-struct.h:532 ../data/messages:1097
+#: ../data/messages:1105
 msgid "Default"
 msgstr "По умолчанию"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:196
+#: ../src/gldit/cairo-dock-themes-manager.c:202
 #, c-format
 msgid "Are you sure you want to overwrite theme %s?"
 msgstr "Вы уверены, что хотите перезаписать тему %s?"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:273
+#: ../src/gldit/cairo-dock-themes-manager.c:264
 msgid "Last modification on:"
 msgstr "Последние изменения:"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:347
+#: ../src/gldit/cairo-dock-themes-manager.c:337
 msgid "Your theme should now be available in this directory:"
 msgstr "Ваша тема теперь должна быть доступна в каталоге:"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:352
+#: ../src/gldit/cairo-dock-themes-manager.c:342
 msgid "Error when launching 'cairo-dock-package-theme' script"
 msgstr "Ошибка при запуске сценария 'cairo-dock-package-theme'"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:373
+#: ../src/gldit/cairo-dock-themes-manager.c:363
 #, c-format
 msgid ""
 "Could not access remote file %s. Maybe the server is down.\n"
@@ -1582,42 +1602,42 @@ msgstr ""
 "Попробуйте позднее или свяжитесь с нами на https://github.com/Cairo-Dock/"
 "cairo-dock-core/issues."
 
-#: ../src/gldit/cairo-dock-themes-manager.c:387
+#: ../src/gldit/cairo-dock-themes-manager.c:377
 #, c-format
 msgid "Are you sure you want to delete theme %s?"
 msgstr "Вы уверены, что хотите удалить тему %s?"
 
-#: ../src/gldit/cairo-dock-themes-manager.c:389
+#: ../src/gldit/cairo-dock-themes-manager.c:379
 msgid "Are you sure you want to delete these themes?"
 msgstr "Вы уверены, что хотите удалить эти темы?"
 
-#: ../src/implementations/cairo-dock-gio-vfs.c:345
-#: ../src/implementations/cairo-dock-gio-vfs.c:530
+#: ../src/implementations/cairo-dock-gio-vfs.c:341
+#: ../src/implementations/cairo-dock-gio-vfs.c:528
 msgid "File System"
 msgstr ""
 
-#: ../src/implementations/cairo-dock-hiding-effect.c:593 ../data/messages:41
-#: ../data/messages:213
+#: ../src/implementations/cairo-dock-hiding-effect.c:594 ../data/messages:41
+#: ../data/messages:217
 msgid "Move down"
 msgstr "Переместить вниз"
 
-#: ../src/implementations/cairo-dock-hiding-effect.c:601 ../data/messages:43
-#: ../data/messages:103 ../data/messages:215
+#: ../src/implementations/cairo-dock-hiding-effect.c:602 ../data/messages:43
+#: ../data/messages:107 ../data/messages:219
 msgid "Fade out"
 msgstr "Затемнение"
 
-#: ../src/implementations/cairo-dock-hiding-effect.c:609 ../data/messages:45
-#: ../data/messages:217
+#: ../src/implementations/cairo-dock-hiding-effect.c:610 ../data/messages:45
+#: ../data/messages:221
 msgid "Semi transparent"
 msgstr "Полупрозрачность"
 
-#: ../src/implementations/cairo-dock-hiding-effect.c:618 ../data/messages:47
-#: ../data/messages:219
+#: ../src/implementations/cairo-dock-hiding-effect.c:619 ../data/messages:47
+#: ../data/messages:223
 msgid "Zoom out"
 msgstr "Уменьшить масштаб"
 
-#: ../src/implementations/cairo-dock-hiding-effect.c:626 ../data/messages:49
-#: ../data/messages:221
+#: ../src/implementations/cairo-dock-hiding-effect.c:627 ../data/messages:49
+#: ../data/messages:225
 msgid "Folding"
 msgstr "Сворачивание"
 
@@ -2679,8 +2699,8 @@ msgstr "https://launchpad.net/~cairo-dock-team/+archive/ubuntu/ppa"
 msgid "https://launchpad.net/~cairo-dock-team/+archive/ubuntu/weekly"
 msgstr "https://launchpad.net/~cairo-dock-team/+archive/ubuntu/weekly"
 
-#: ../Help/data/messages:263 ../Help/data/messages:265 ../data/messages:1039
-#: ../data/messages:1071 ../data/messages:1111
+#: ../Help/data/messages:263 ../Help/data/messages:265 ../data/messages:1059
+#: ../data/messages:1091 ../data/messages:1131
 msgid "Icon"
 msgstr "Значок"
 
@@ -2774,8 +2794,8 @@ msgstr ""
 "Для слоя виджетов CompizFusion, установите поведение в Compiz на: "
 "(класс=Cairo-dock и тип=utility)"
 
-#: ../Help/data/messages:305 ../data/messages:21 ../data/messages:59
-#: ../data/messages:193 ../data/messages:253 ../data/messages:935
+#: ../Help/data/messages:305 ../data/messages:21 ../data/messages:63
+#: ../data/messages:197 ../data/messages:261 ../data/messages:955
 msgid "Visibility:"
 msgstr "Видимость:"
 
@@ -2791,7 +2811,7 @@ msgstr "На слое виджетов"
 msgid "Should be visible on all desktops?"
 msgstr "Показывать на всех рабочих столах?"
 
-#: ../Help/data/messages:319 ../data/messages:595
+#: ../Help/data/messages:319 ../data/messages:615
 msgid "Decorations"
 msgstr "Оформление"
 
@@ -2866,33 +2886,33 @@ msgstr "Изображение переднего плана:"
 msgid "Foreground tansparency:"
 msgstr "Прозрачность переднего плана:"
 
-#: ../data/messages:1 ../data/messages:911
+#: ../data/messages:1 ../data/messages:931
 msgid "Behavior"
 msgstr "Поведение"
 
-#: ../data/messages:3 ../data/messages:155 ../data/messages:913
+#: ../data/messages:3 ../data/messages:159 ../data/messages:933
 msgid "Position on the screen"
 msgstr "Местоположение на экране"
 
-#: ../data/messages:5 ../data/messages:157 ../data/messages:915
+#: ../data/messages:5 ../data/messages:161 ../data/messages:935
 msgid "Choose which border of the screen the dock will be placed on:"
 msgstr "С какой стороны экрана расположить панель:"
 
-#: ../data/messages:15 ../data/messages:175 ../data/messages:929
+#: ../data/messages:15 ../data/messages:179 ../data/messages:949
 msgid "Multi-screens"
 msgstr "Несколько экранов"
 
-#: ../data/messages:17 ../data/messages:189
+#: ../data/messages:17 ../data/messages:193
 msgid "Visibility of the main dock"
 msgstr "Видимость основной панели"
 
-#: ../data/messages:19 ../data/messages:191 ../data/messages:933
+#: ../data/messages:19 ../data/messages:195
 msgid ""
 "Modes are sorted from the most intrusive to the less intrusive.\n"
 "When the dock is hidden or below a window, place the mouse on the screen's "
 "border to call it back.\n"
-"When the dock pops up on shortcut, it will appear at the position of your "
-"mouse. The rest of the time, it stays invisible, thus acting like a menu."
+"When the dock pops up on shortcut, it will only appear when recalled. The "
+"rest of the time, it stays invisible, thus acting like a menu."
 msgstr ""
 "Режимы отсортированы в пордяке \"назойливости\", от более назойливого к "
 "менее.\n"
@@ -2901,57 +2921,66 @@ msgstr ""
 "Если панель появляется при клавиатурном сокращении, то она появится в "
 "позиции курсора. Остальное время оставаясь невидимой, как системное меню."
 
-#: ../data/messages:25 ../data/messages:197 ../data/messages:939
+#: ../data/messages:25 ../data/messages:201 ../data/messages:959
 msgid "Reserve space for the dock"
 msgstr "Зарезервировать место под панель"
 
-#: ../data/messages:27 ../data/messages:199 ../data/messages:941
+#: ../data/messages:27 ../data/messages:203 ../data/messages:961
 msgid "Keep the dock below"
 msgstr "Держать позади"
 
-#: ../data/messages:29 ../data/messages:201 ../data/messages:943
+#: ../data/messages:29 ../data/messages:205 ../data/messages:963
 msgid "Hide the dock when it overlaps the current window"
 msgstr "Скрыть панель когда она перекроет текущее окно."
 
-#: ../data/messages:31 ../data/messages:203 ../data/messages:945
+#: ../data/messages:31 ../data/messages:207 ../data/messages:965
 msgid "Hide the dock whenever it overlaps any window"
 msgstr "Прятать панель, если она перекроет любое окно"
 
-#: ../data/messages:33 ../data/messages:205 ../data/messages:947
+#: ../data/messages:33 ../data/messages:209 ../data/messages:967
 msgid "Keep the dock hidden"
 msgstr "Держать скрытой"
 
-#: ../data/messages:35 ../data/messages:207
+#: ../data/messages:35 ../data/messages:211
 msgid "Pop-up on shortcut"
 msgstr "Всплывать по клавиатурному сокращению"
 
-#: ../data/messages:37 ../data/messages:209
+#: ../data/messages:37 ../data/messages:213
 msgid "Effect used to hide the dock:"
 msgstr "Эффект при скрытии панели:"
 
-#: ../data/messages:39 ../data/messages:71 ../data/messages:211
+#: ../data/messages:39 ../data/messages:75 ../data/messages:215
 msgid "None"
 msgstr "Отсутствует"
 
-#: ../data/messages:51 ../data/messages:245
+#: ../data/messages:51 ../data/messages:249
 msgid ""
-"When you press the shortcut, the dock will show itself at the potition of "
-"your mouse. The rest of the time, it stays invisible, thus acting like a "
-"menu."
+"When you press the shortcut, the dock will show itself. The rest of the "
+"time, it stays invisible, thus acting like a menu."
 msgstr ""
 "При нажатии комбинации клавиш панель будет появляться в позиции курсора "
 "мыши. Остальное время находясь в невидимом состоянии, таким образом действуя "
 "как меню."
 
-#: ../data/messages:53 ../data/messages:247
+#: ../data/messages:53 ../data/messages:251
 msgid "Keyboard shortcut to pop-up the dock:"
 msgstr "Клавиатурное сокращение:"
 
-#: ../data/messages:55
+#: ../data/messages:55 ../data/messages:253
+msgid ""
+"When you press the shortcut, the dock will show itself at the potition of "
+"your mouse instead of its usual position. Only available on X11."
+msgstr ""
+
+#: ../data/messages:57 ../data/messages:255
+msgid "Pop-up the dock at the current mouse position:"
+msgstr ""
+
+#: ../data/messages:59
 msgid "Visibility of sub-docks"
 msgstr "Видимость суб-панелей"
 
-#: ../data/messages:57 ../data/messages:251
+#: ../data/messages:61 ../data/messages:259
 msgid ""
 "they will appear either when you click or when you linger over the icon "
 "pointing on it."
@@ -2959,15 +2988,15 @@ msgstr ""
 "они будут появляться если вы щёлкните на значке, либо если наведёте на него "
 "курсор мыши."
 
-#: ../data/messages:61 ../data/messages:255
+#: ../data/messages:65 ../data/messages:263
 msgid "Appear on mouse over"
 msgstr "При наведении курсора"
 
-#: ../data/messages:63 ../data/messages:257
+#: ../data/messages:67 ../data/messages:265
 msgid "Appear on click"
 msgstr "При щелчке"
 
-#: ../data/messages:67
+#: ../data/messages:71
 msgid ""
 "None       : Don't show opened windows in the dock.\n"
 "Minimalistic: Mix applications with its launcher, show other windows only if "
@@ -2985,136 +3014,136 @@ msgstr ""
 "Раздельно : Отделить панель задач от панели запуска и показывать только те "
 "окна, что находятся на текущем рабочем столе."
 
-#: ../data/messages:69
+#: ../data/messages:73
 msgid "Behaviour of the Taskbar:"
 msgstr "Поведение панели задач:"
 
-#: ../data/messages:73
+#: ../data/messages:77
 msgid "Minimalistic"
 msgstr "Минималистично"
 
-#: ../data/messages:75
+#: ../data/messages:79
 msgid "Integrated"
 msgstr "Совместно"
 
-#: ../data/messages:77
+#: ../data/messages:81
 msgid "Separated"
 msgstr "Раздельно"
 
-#: ../data/messages:79 ../data/messages:283
+#: ../data/messages:83 ../data/messages:291
 msgid "Place new icons"
 msgstr "Поместить новые значки"
 
-#: ../data/messages:81 ../data/messages:285
+#: ../data/messages:85 ../data/messages:293
 msgid "At the beginning of the dock"
 msgstr "В начале панели"
 
-#: ../data/messages:83 ../data/messages:287
+#: ../data/messages:87 ../data/messages:295
 msgid "Before the launchers"
 msgstr "Перед значками запуска"
 
-#: ../data/messages:85 ../data/messages:289
+#: ../data/messages:89 ../data/messages:297
 msgid "After the launchers"
 msgstr "После значков запуска"
 
-#: ../data/messages:87 ../data/messages:291
+#: ../data/messages:91 ../data/messages:299
 msgid "At the end of the dock"
 msgstr "В конце панели"
 
-#: ../data/messages:89 ../data/messages:293
+#: ../data/messages:93 ../data/messages:301
 msgid "After a given icon"
 msgstr "После указанного значка"
 
-#: ../data/messages:91 ../data/messages:295
+#: ../data/messages:95 ../data/messages:303
 msgid "Place new icons after this one"
 msgstr "Поместить новые значки после этого"
 
-#: ../data/messages:93
+#: ../data/messages:97
 msgid "Icons' animations and effects"
 msgstr "Эффекты и анимация значков"
 
-#: ../data/messages:95
+#: ../data/messages:99
 msgid "On mouse hover:"
 msgstr "При наведении курсора:"
 
-#: ../data/messages:97
+#: ../data/messages:101
 msgid "On click:"
 msgstr "При щелчке:"
 
-#: ../data/messages:99
+#: ../data/messages:103
 msgid "On appearance/disappearance:"
 msgstr "При появлении/исчезновении:"
 
-#: ../data/messages:101
+#: ../data/messages:105
 msgid "Evaporate"
 msgstr "Испарение"
 
-#: ../data/messages:105
+#: ../data/messages:109
 msgid "Explode"
 msgstr "Взрыв"
 
-#: ../data/messages:107
+#: ../data/messages:111
 msgid "Break"
 msgstr "Разрыв"
 
-#: ../data/messages:109
+#: ../data/messages:113
 msgid "Black Hole"
 msgstr "Чёрная дыра"
 
-#: ../data/messages:111
+#: ../data/messages:115
 msgid "Random"
 msgstr "Случайно"
 
-#: ../data/messages:121 ../data/messages:559 ../data/messages:707
-#: ../data/messages:821 ../data/messages:855 ../data/messages:893
+#: ../data/messages:125 ../data/messages:579 ../data/messages:727
+#: ../data/messages:841 ../data/messages:875 ../data/messages:913
 msgid "Custom"
 msgstr "Пользовательский"
 
-#: ../data/messages:123 ../data/messages:761
+#: ../data/messages:127 ../data/messages:781
 msgid "Colour"
 msgstr "Цвет"
 
-#: ../data/messages:127
+#: ../data/messages:131
 msgid "Choose a theme of icons :"
 msgstr "Выберите тему значков:"
 
-#: ../data/messages:129 ../data/messages:963
+#: ../data/messages:133 ../data/messages:983
 msgid "Icons size:"
 msgstr "Размер значков:"
 
-#: ../data/messages:131 ../data/messages:969
+#: ../data/messages:135 ../data/messages:989
 msgid "Very small"
 msgstr "Очень маленькие"
 
-#: ../data/messages:133 ../data/messages:971
+#: ../data/messages:137 ../data/messages:991
 msgid "Small"
 msgstr "Маленькие"
 
-#: ../data/messages:135 ../data/messages:973
+#: ../data/messages:139 ../data/messages:993
 msgid "Medium"
 msgstr "Средние"
 
-#: ../data/messages:137 ../data/messages:975
+#: ../data/messages:141 ../data/messages:995
 msgid "Big"
 msgstr "Большие"
 
-#: ../data/messages:139 ../data/messages:977
+#: ../data/messages:143 ../data/messages:997
 msgid "Very Big"
 msgstr "Очень большие"
 
-#: ../data/messages:143 ../data/messages:535
+#: ../data/messages:147 ../data/messages:555
 msgid "Choose the default view for main docks :"
 msgstr "Выберите вид основной панели:"
 
-#: ../data/messages:145 ../data/messages:539
+#: ../data/messages:149 ../data/messages:559
 msgid "You can overwrite this parameter for each sub-dock."
 msgstr "Вы можете перезаписать этот параметр для каждой суб-панели."
 
-#: ../data/messages:147 ../data/messages:541
+#: ../data/messages:151 ../data/messages:561
 msgid "Choose the default view for sub-docks :"
 msgstr "Выберите вид суб-панели:"
 
-#: ../data/messages:151
+#: ../data/messages:155
 msgid ""
 "Many applets provide shortkeys for their actions. As soon as an applet is "
 "enabled, its shortkeys become available.\n"
@@ -3126,7 +3155,7 @@ msgstr ""
 "Дважды щёлкните на строке и нажмите комбинацию клавиш, которую вы хотите "
 "использовать для соответствующего действия."
 
-#: ../data/messages:167 ../data/messages:925
+#: ../data/messages:171 ../data/messages:945
 msgid ""
 "When set to 0 the dock will position itself relative to the left corner if "
 "horizontal and the top corner if vertical. When set to 1 it will position "
@@ -3140,15 +3169,15 @@ msgstr ""
 "относительно нижнего угла и при значении 0.5 расположение будет "
 "выравниваться относительно середины экрана."
 
-#: ../data/messages:169 ../data/messages:927
+#: ../data/messages:173 ../data/messages:947
 msgid "Relative alignment:"
 msgstr "Выравнивать относительно:"
 
-#: ../data/messages:177 ../data/messages:949
+#: ../data/messages:181 ../data/messages:969
 msgid "Offset from the screen's edge"
 msgstr "Смещение от границы экрана"
 
-#: ../data/messages:179 ../data/messages:951
+#: ../data/messages:183 ../data/messages:971
 msgid ""
 "Gap from the absolute position on the screen's edge, in pixels. You can also "
 "move the dock by holding the ALT or CTRL key and the left mouse button."
@@ -3157,11 +3186,11 @@ msgstr ""
 "перетаскивать панель удерживая нажатой клавишу ALT или CTRL и левой кнопки "
 "мыши."
 
-#: ../data/messages:181 ../data/messages:953
+#: ../data/messages:185 ../data/messages:973
 msgid "Lateral offset:"
 msgstr "Боковое смещение:"
 
-#: ../data/messages:183 ../data/messages:955
+#: ../data/messages:187 ../data/messages:975
 msgid ""
 "in pixels. You can also move the dock by holding the ALT or CTRL key and the "
 "left mouse button."
@@ -3169,79 +3198,79 @@ msgstr ""
 "в пикселях. Также вы можете перетаскивать панель удерживая нажатой клавишу "
 "ALT или CTRL и левой кнопки мыши."
 
-#: ../data/messages:185 ../data/messages:957
+#: ../data/messages:189 ../data/messages:977
 msgid "Distance to the screen edge:"
 msgstr "Дистанция до границы экрана:"
 
-#: ../data/messages:187
+#: ../data/messages:191
 msgid "Accessibility"
 msgstr "Доп.Возможности"
 
-#: ../data/messages:223
+#: ../data/messages:227
 msgid "The higher, the faster the dock will appear"
 msgstr "Чем выше значение, тем бстрее будет появляться панель"
 
-#: ../data/messages:225
+#: ../data/messages:229
 msgid "Callback sensitivity:"
 msgstr "Чувствительность:"
 
-#: ../data/messages:227
+#: ../data/messages:231
 msgid "high"
 msgstr "высокая"
 
-#: ../data/messages:229
+#: ../data/messages:233
 msgid "low"
 msgstr "низкая"
 
-#: ../data/messages:231
+#: ../data/messages:235
 msgid "How to call the dock back:"
 msgstr "Каким образом вызывать панель:"
 
-#: ../data/messages:233
+#: ../data/messages:237
 msgid "Hit the screen's border"
 msgstr "Прикосновение к краю экрана"
 
-#: ../data/messages:235
+#: ../data/messages:239
 msgid "Hit where the dock is"
 msgstr "Прикосновение к месту где панель"
 
-#: ../data/messages:237
+#: ../data/messages:241
 msgid "Hit the screen's corner"
 msgstr "Прикосновение к углу экрана"
 
-#: ../data/messages:239
+#: ../data/messages:243
 msgid "Hit a zone"
 msgstr "Коснуться зоны"
 
-#: ../data/messages:241
+#: ../data/messages:245
 msgid "Size of the zone :"
 msgstr "Размер зоны:"
 
-#: ../data/messages:243
+#: ../data/messages:247
 msgid "Image to display on the zone :"
 msgstr "Изображение для зоны:"
 
-#: ../data/messages:249
+#: ../data/messages:257
 msgid "Sub-docks' visibility"
 msgstr "Видимость суб-панелей"
 
-#: ../data/messages:259 ../data/messages:263
+#: ../data/messages:267 ../data/messages:271
 msgid "in ms."
 msgstr "в мсек."
 
-#: ../data/messages:261
+#: ../data/messages:269
 msgid "Delay before displaying a sub-dock:"
 msgstr "Задержка появления суб-панели:"
 
-#: ../data/messages:265
+#: ../data/messages:273
 msgid "Delay before leaving a sub-dock takes effect:"
 msgstr "Задержка перед примением эффекта при покидании суб-панели:"
 
-#: ../data/messages:267
+#: ../data/messages:275
 msgid "TaskBar"
 msgstr "Панель задач"
 
-#: ../data/messages:271
+#: ../data/messages:279
 msgid ""
 "Cairo-Dock will then act as your taskbar. It is recommended to remove any "
 "other taskbars."
@@ -3249,11 +3278,11 @@ msgstr ""
 "Cairo-Dock будет вести себя как панель задач, рекомендуется убрать все "
 "остальные панели."
 
-#: ../data/messages:273
+#: ../data/messages:281
 msgid "Show currently opened applications in the dock?"
 msgstr "Показывать запущенные приложения в панели?"
 
-#: ../data/messages:275
+#: ../data/messages:283
 msgid ""
 "Allows launchers to act as applications when their programs are running and "
 "displays a marker on icons to indicate this. You can launch other occurences "
@@ -3263,23 +3292,23 @@ msgstr ""
 "запущено, при этом на значке появится сигнальный индикатор. Также, вы можете "
 "запустить другую копию приложения с помощью комбинации SHIFT+щелчок."
 
-#: ../data/messages:277
+#: ../data/messages:285
 msgid "Mix launchers and applications"
 msgstr "Объединить значки запуска с их приложениями?"
 
-#: ../data/messages:279
+#: ../data/messages:287
 msgid "Only show applications on current desktop"
 msgstr "Показывать приложения только текущего рабочего стола?"
 
-#: ../data/messages:281
+#: ../data/messages:289
 msgid "Only show icons whose windows are minimised"
 msgstr "Показывать значки только минимизированных окон?"
 
-#: ../data/messages:297
+#: ../data/messages:305
 msgid "Automatically add a separator"
 msgstr "Автоматически добавлять разделитель"
 
-#: ../data/messages:299
+#: ../data/messages:307
 msgid ""
 "This allows you to group all the windows of a given application into a "
 "unique sub-dock, and to act on all of the windows at the same time."
@@ -3287,23 +3316,23 @@ msgstr ""
 "Позволит сгруппировать все окна определённого приложения в одной суб-панель, "
 "что обеспечит одновременное управление этими окнами."
 
-#: ../data/messages:301
+#: ../data/messages:309
 msgid "Group windows from the same application in a sub-dock ?"
 msgstr "Сгруппировывать окна одного приложения в суб-панель?"
 
-#: ../data/messages:303 ../data/messages:313
+#: ../data/messages:311 ../data/messages:321
 msgid "Enter the class of the applications, separated by a semi-colon ';'"
 msgstr "введите класс приложений, разделяя их знаком \";\""
 
-#: ../data/messages:305 ../data/messages:315
+#: ../data/messages:313 ../data/messages:323
 msgid "\t\tExcept the following classes:"
 msgstr "\t\tКроме следующих классов:"
 
-#: ../data/messages:307
+#: ../data/messages:315
 msgid "Representation"
 msgstr "Представление"
 
-#: ../data/messages:309
+#: ../data/messages:317
 msgid ""
 "If not set, the icon provided by X for each application will be used. If "
 "set, the same icon as the corresponding launcher will be used for each "
@@ -3313,11 +3342,11 @@ msgstr ""
 "предоставленный графической средой. В противном случае, будут использованы "
 "значки самих приложений."
 
-#: ../data/messages:311
+#: ../data/messages:319
 msgid "Overwrite the X icon with the launchers' icon?"
 msgstr "Заместить значки приложений?"
 
-#: ../data/messages:317
+#: ../data/messages:325
 msgid ""
 "A composite manager is required to display the thumbnail.\n"
 "OpenGL is required to draw the icon bent backwards."
@@ -3325,108 +3354,108 @@ msgstr ""
 "Композитный менеджер необходим для отрисовки эскизов.\n"
 "OpenGL необходим для отрисовки значков с загибом."
 
-#: ../data/messages:319
+#: ../data/messages:327
 msgid "How to draw minimised windows ?"
 msgstr "Как отрисовывать свёрнутые окна?"
 
-#: ../data/messages:321
+#: ../data/messages:329
 msgid "Make the icon transparent"
 msgstr "Сделать значок прозрачным?"
 
-#: ../data/messages:323
+#: ../data/messages:331
 msgid "Show a window's thumbnail"
 msgstr "Показывать эскизы свёрнутых окон"
 
-#: ../data/messages:325
+#: ../data/messages:333
 msgid "Draw it bent backwards"
 msgstr "Рисовать с загибом"
 
-#: ../data/messages:327
+#: ../data/messages:335
 msgid "Transparency of icons whose window is minimised:"
 msgstr "Прозрачность значков (не)свёрнутых окон:"
 
-#: ../data/messages:329 ../data/messages:483 ../data/messages:609
-#: ../data/messages:635 ../data/messages:733
+#: ../data/messages:337 ../data/messages:499 ../data/messages:629
+#: ../data/messages:655 ../data/messages:753
 msgid "Opaque"
 msgstr "непрозрачный"
 
-#: ../data/messages:331 ../data/messages:481 ../data/messages:607
-#: ../data/messages:633 ../data/messages:731
+#: ../data/messages:339 ../data/messages:497 ../data/messages:627
+#: ../data/messages:653 ../data/messages:751
 msgid "Transparent"
 msgstr "прозрачный"
 
-#: ../data/messages:333
+#: ../data/messages:341
 msgid "Play a short animation of the icon when its window becomes active"
 msgstr "Анимировать значок, когда его окно становится активным?"
 
-#: ../data/messages:335
+#: ../data/messages:343
 msgid "\"...\" will be added at the end if the name is too long."
 msgstr ""
 "Если имя файла слишком длинное, то к концу имени будет добавлено \"...\"."
 
-#: ../data/messages:337
+#: ../data/messages:345
 msgid "Maximum number of characters in application name:"
 msgstr "Максимальное количество знаков в имени:"
 
-#: ../data/messages:339
+#: ../data/messages:347
 msgid "Interaction"
 msgstr "Взаимодействие"
 
-#: ../data/messages:341
+#: ../data/messages:349
 msgid "Action on middle-click on the related application"
 msgstr "Действия при среднем щелчке на приложении"
 
-#: ../data/messages:343
+#: ../data/messages:351
 msgid "Nothing"
 msgstr "Нет"
 
-#: ../data/messages:347
+#: ../data/messages:355
 msgid "Minimize"
 msgstr "Свернуть"
 
-#: ../data/messages:349
+#: ../data/messages:357
 msgid "Launch new"
 msgstr "Запустить новый"
 
-#: ../data/messages:351
+#: ../data/messages:359
 msgid "Lower"
 msgstr "Ниже"
 
-#: ../data/messages:353
+#: ../data/messages:361
 msgid "This is the default behaviour of most taskbars."
 msgstr "Стандартное поведение большинства панелей задач."
 
-#: ../data/messages:355
+#: ../data/messages:363
 msgid ""
 "Minimise the window when its icon is clicked, if it was already the active "
 "window ?"
 msgstr ""
 "Свернуть окно при щелчке на его значке, если в данный момент оно активно?"
 
-#: ../data/messages:357
+#: ../data/messages:365
 msgid "Only if your Window Manager supports it."
 msgstr "Только если поддерживается оконным менеджером."
 
-#: ../data/messages:359
+#: ../data/messages:367
 msgid ""
 "Present windows preview on click when several windows are grouped together"
 msgstr ""
 "Отображение предварительного просмотра окон при щелчке мыши, когда несколько "
 "окон сгруппированы"
 
-#: ../data/messages:361
+#: ../data/messages:369
 msgid "Highlight applications requiring your attention with a dialog bubble"
 msgstr "Если требуется ваше внимание, оповещать облачком напоминаний?"
 
-#: ../data/messages:363
+#: ../data/messages:371
 msgid "in seconds"
 msgstr "в секундах"
 
-#: ../data/messages:365
+#: ../data/messages:373
 msgid "Duration of the dialog:"
 msgstr "Продолжительность уведомления:"
 
-#: ../data/messages:367
+#: ../data/messages:375
 msgid ""
 "It will notify you even if, for instance, you are watching a movie in full "
 "screen or you are on another desktop.\n"
@@ -3434,31 +3463,86 @@ msgstr ""
 "Вы получите уведомление, даже если вы смотрите фильм на полном экране или "
 "находитесь на другом рабочем столе.\n"
 
-#: ../data/messages:369
+#: ../data/messages:377
 msgid "Force the following applications to demand your attention"
 msgstr "Принудительно уведомлять вас о следующих приложениях?"
 
-#: ../data/messages:371
+#: ../data/messages:379
 msgid "Highlight applications demanding your attention with an animation"
 msgstr "Если требуется ваше внимание, оповещать с помощью анимации?"
 
-#: ../data/messages:375
+#: ../data/messages:383
 msgid "Enable new code paths on X11 to test for regressions."
 msgstr "Включить новые пути к коду X11 для тестирования регрессий."
 
-#: ../data/messages:377
+#: ../data/messages:385
 msgid "Experimental drawing code (X11)"
 msgstr "Экспериментальный код для рисования (X11)"
 
-#: ../data/messages:379
+#: ../data/messages:387
+msgid "Additional UI scaling"
+msgstr ""
+
+#: ../data/messages:389
+msgid ""
+"Scale the UI additionally by this factor. You can use this as a workaround "
+"if the dock appears too small or too large."
+msgstr ""
+
+#: ../data/messages:391
+msgid "UI scaling factor :"
+msgstr ""
+
+#: ../data/messages:393 ../data/messages:567 ../data/messages:689
+#: ../data/messages:811
+msgid "smaller"
+msgstr "меньший"
+
+#: ../data/messages:395 ../data/messages:691 ../data/messages:813
+msgid "bigger"
+msgstr "больший"
+
+#: ../data/messages:397
+msgid ""
+"Select to only apply the above scaling factor when running in an environment "
+"with a specific display server."
+msgstr ""
+
+#: ../data/messages:399
+msgid "Apply scaling on display server:"
+msgstr ""
+
+#: ../data/messages:401
+msgid "X11"
+msgstr ""
+
+#: ../data/messages:403
+msgid "Wayland"
+msgstr ""
+
+#: ../data/messages:405
+msgid "Always"
+msgstr ""
+
+#: ../data/messages:407
+msgid ""
+"Select this if fonts in menus are already scaled by GTK (\"Scaling factor\" "
+"setting on the \"Fonts\" tab of GNOME Tweaks)."
+msgstr ""
+
+#: ../data/messages:409
+msgid "Do not scale fonts in menus"
+msgstr ""
+
+#: ../data/messages:411
 msgid "Animations speed"
 msgstr "Скорость анимации"
 
-#: ../data/messages:381
+#: ../data/messages:413
 msgid "Animate sub-docks when they appear"
 msgstr "Анимировать суб-панель при появлении?"
 
-#: ../data/messages:383
+#: ../data/messages:415
 msgid ""
 "Icons will appear folded on themselves and will then unfold until they fill "
 "the whole dock. The smaller this value, the faster this will be."
@@ -3467,53 +3551,53 @@ msgstr ""
 "пор, пока не заполнят всю панель. Чем меньше значение, тем быстрее "
 "развернутся."
 
-#: ../data/messages:385
+#: ../data/messages:417
 msgid "Animation unfolding duration:"
 msgstr "Скорость анимации разворачивания:"
 
-#: ../data/messages:387 ../data/messages:395 ../data/messages:399
-#: ../data/messages:407 ../data/messages:411
+#: ../data/messages:419 ../data/messages:427 ../data/messages:431
+#: ../data/messages:439 ../data/messages:443
 msgid "fast"
 msgstr "быстро"
 
-#: ../data/messages:389 ../data/messages:397 ../data/messages:401
-#: ../data/messages:409 ../data/messages:413
+#: ../data/messages:421 ../data/messages:429 ../data/messages:433
+#: ../data/messages:441 ../data/messages:445
 msgid "slow"
 msgstr "медленно"
 
-#: ../data/messages:391 ../data/messages:403
+#: ../data/messages:423 ../data/messages:435
 msgid "The more there are, the slower it will be"
 msgstr "Чем больше значение, тем медленнее раскрытие"
 
-#: ../data/messages:393
+#: ../data/messages:425
 msgid "Number of steps in the zoom animation (grow/shrink):"
 msgstr "Количество шагов анимации приближения (возрастать/сужаться):"
 
-#: ../data/messages:405
+#: ../data/messages:437
 msgid "Number of steps in the auto-hide animation (move up/move down):"
 msgstr "Количество шагов анимации авто-скрытия (движений вверх/вниз):"
 
-#: ../data/messages:415
+#: ../data/messages:447
 msgid "Refresh rate"
 msgstr "Частота обновления"
 
-#: ../data/messages:417 ../data/messages:421 ../data/messages:425
+#: ../data/messages:449 ../data/messages:453 ../data/messages:457
 msgid "in Hz. This is to adjust behaviour relative to your CPU power."
 msgstr "в Гц. Зависит от мощности вашего процессора."
 
-#: ../data/messages:419
+#: ../data/messages:451
 msgid "Refresh rate when moving cursor into the dock:"
 msgstr "Частота обновления при перемещении курсора в док-панели:"
 
-#: ../data/messages:423
+#: ../data/messages:455
 msgid "Animation frequency for the OpenGL backend:"
 msgstr "Частота анимации для бэкэнда OpenGL:"
 
-#: ../data/messages:427
+#: ../data/messages:459
 msgid "Animation frequency for the Cairo backend:"
 msgstr "Частота анимации для бэкэнда Cairo:"
 
-#: ../data/messages:429
+#: ../data/messages:461
 msgid ""
 "The transparency gradation pattern will then be re-calculated in real time. "
 "May need more CPU power."
@@ -3521,15 +3605,15 @@ msgstr ""
 "Шаблон градации прозрачности будет просчитываться в реальном времени. Может "
 "потребоваться больше ресурсов процессора."
 
-#: ../data/messages:431
+#: ../data/messages:463
 msgid "Reflections should be calculated in real-time?"
 msgstr "Вычислять отражения в рельном времени?"
 
-#: ../data/messages:433
+#: ../data/messages:465
 msgid "Connection to the Internet"
 msgstr "Соединение с Интернет"
 
-#: ../data/messages:435
+#: ../data/messages:467
 msgid ""
 "Maximum time in seconds that you allow the connection to the server to take. "
 "This only limits the connection phase,  once the dock has connected this "
@@ -3539,11 +3623,11 @@ msgstr ""
 "фазе подключения, т.е как только произойдёт подключение, этот параметр не "
 "будет больше использоваться."
 
-#: ../data/messages:437
+#: ../data/messages:469
 msgid "Connection timeout :"
 msgstr "Лимит соединения:"
 
-#: ../data/messages:439
+#: ../data/messages:471
 msgid ""
 "Maximum time in seconds that you allow the whole operation to last. Some "
 "themes can be up to a few MB."
@@ -3551,157 +3635,135 @@ msgstr ""
 "Максимальное время для завершения всей загрузки. Некоторые темы имеют размер "
 "лишь несколько МБ."
 
-#: ../data/messages:441
+#: ../data/messages:473
 msgid "Maximum time to download a file:"
 msgstr "Максимальное время для скачивание файла:"
 
-#: ../data/messages:443
+#: ../data/messages:475
 msgid "Use this option if you experience problems to connect."
 msgstr "Используйте эту опцию, если испытываете проблемы с подключением."
 
-#: ../data/messages:445
+#: ../data/messages:477
 msgid "Force IPv4 ?"
 msgstr "Принудительно IPv4?"
 
-#: ../data/messages:447
-msgid "Use this option if you connect to the Internet through a proxy."
-msgstr "Используйте эту опцию, если выходите в интернет через прокси."
-
-#: ../data/messages:449
-msgid "Are you behind a proxy ?"
-msgstr "Вы используете прокси?"
-
-#: ../data/messages:451
-msgid "Proxy name :"
-msgstr "Имя прокси-сервера:"
-
-#: ../data/messages:453
-msgid "Port :"
-msgstr "Порт:"
-
-#: ../data/messages:455 ../data/messages:459
-msgid ""
-"Let empty if you don't need to log-in to the proxy with a user/password."
-msgstr ""
-"Оставьте пустым, если не используете авторизированный вход через прокси."
-
-#: ../data/messages:457
-msgid "User :"
-msgstr "Пользователь:"
-
-#: ../data/messages:461
-msgid "Password :"
-msgstr "Пароль:"
-
-#: ../data/messages:471 ../data/messages:489 ../data/messages:993
+#: ../data/messages:487 ../data/messages:505 ../data/messages:1013
 msgid "Colour gradation"
 msgstr "Градиентом"
 
-#: ../data/messages:473
+#: ../data/messages:489
 msgid "Use a background image."
 msgstr "Использовать изображение заднего фона."
 
-#: ../data/messages:477 ../data/messages:699 ../data/messages:753
-#: ../data/messages:773 ../data/messages:811
+#: ../data/messages:493 ../data/messages:719 ../data/messages:773
+#: ../data/messages:793 ../data/messages:831
 msgid "Image file:"
 msgstr "Изображение:"
 
-#: ../data/messages:479
+#: ../data/messages:495
 msgid "Image's transparency :"
 msgstr "Прозрачность изображения:"
 
-#: ../data/messages:485 ../data/messages:999
+#: ../data/messages:501 ../data/messages:1019
 msgid "Repeat image as a pattern to fill background?"
 msgstr "Повторять изображении в виде шаблона?"
 
-#: ../data/messages:487
+#: ../data/messages:503
 msgid "Use a colour gradation."
 msgstr "Использовать цветной градиент."
 
-#: ../data/messages:491 ../data/messages:1001
+#: ../data/messages:507 ../data/messages:1021
 msgid "Bright colour:"
 msgstr "Светлый цвет:"
 
-#: ../data/messages:493 ../data/messages:1003
+#: ../data/messages:509 ../data/messages:1023
 msgid "Dark colour:"
 msgstr "Тёмный цвет:"
 
-#: ../data/messages:495
+#: ../data/messages:511
 msgid "In degrees, in relation to the vertical"
 msgstr "В градусах, относительно вертикали."
 
-#: ../data/messages:497
+#: ../data/messages:513
 msgid "Angle of the gradation :"
 msgstr "Угол наколна градиента:"
 
-#: ../data/messages:499
+#: ../data/messages:515
 msgid "If not nul, it will form stripes."
 msgstr "Если не ноль, то будет использована форма полосок."
 
-#: ../data/messages:501
+#: ../data/messages:517
 msgid "Repeat the gradation this number of times:"
 msgstr "Повторять градиент следующее количество раз:"
 
-#: ../data/messages:503
+#: ../data/messages:519
 msgid "Percentage of the bright colour:"
 msgstr "Процент светлого цвета:"
 
-#: ../data/messages:505
+#: ../data/messages:521
 msgid "Background when hidden"
 msgstr "Фон при скрытой панели"
 
-#: ../data/messages:507
+#: ../data/messages:523
 msgid "Several applets can be visible even when the dock is hidden"
 msgstr "Некоторые апплеты могут быть видны, даже когда док-панель скрыта"
 
-#: ../data/messages:509
+#: ../data/messages:525
 msgid "Default background color when the dock is hidden"
 msgstr "Цвет фона по умолчанию, когда док-панель скрыта"
 
-#: ../data/messages:511
+#: ../data/messages:527
 msgid "External Frame"
 msgstr "Внешняя рамка"
 
-#: ../data/messages:513 ../data/messages:517 ../data/messages:523
-#: ../data/messages:583 ../data/messages:661
+#: ../data/messages:529 ../data/messages:533 ../data/messages:539
+#: ../data/messages:603 ../data/messages:681
 msgid "in pixels."
 msgstr "в пикселях."
 
-#: ../data/messages:515 ../data/messages:567 ../data/messages:765
-#: ../data/messages:901
+#: ../data/messages:531 ../data/messages:587 ../data/messages:785
+#: ../data/messages:921
 msgid "Corner radius"
 msgstr "Радиус закругления углов"
 
-#: ../data/messages:519 ../data/messages:569 ../data/messages:903
+#: ../data/messages:535 ../data/messages:589 ../data/messages:923
 msgid "Outline width"
 msgstr "Ширина контура"
 
-#: ../data/messages:521 ../data/messages:563 ../data/messages:827
-#: ../data/messages:859 ../data/messages:897
+#: ../data/messages:537 ../data/messages:583 ../data/messages:847
+#: ../data/messages:879 ../data/messages:917
 msgid "Outline colour"
 msgstr "Цвет контура"
 
-#: ../data/messages:525
+#: ../data/messages:541
 msgid "Margin between the frame and the icons or their reflects :"
 msgstr "Расстояние от рамки до значков или их отражений:"
 
-#: ../data/messages:527
+#: ../data/messages:543
 msgid "Are the bottom left and right corners rounded?"
 msgstr "Закруглять левый и правый нижние углы?"
 
-#: ../data/messages:529 ../data/messages:1005
+#: ../data/messages:545 ../data/messages:1025
 msgid "Stretch the dock to always fill the screen"
 msgstr "Растягивать панель на всю ширину экрана?"
 
-#: ../data/messages:533
+#: ../data/messages:547
+msgid "Docks' content will still stay visible"
+msgstr ""
+
+#: ../data/messages:549
+msgid "Allow the dock to extend beyond the screen"
+msgstr ""
+
+#: ../data/messages:553
 msgid "Main Dock"
 msgstr "Основная панель"
 
-#: ../data/messages:537
+#: ../data/messages:557
 msgid "Sub-Docks"
 msgstr "Суб-панели"
 
-#: ../data/messages:543
+#: ../data/messages:563
 msgid ""
 "You can specify a ratio for the size of the sub-docks' icons, in relation to "
 "the main docks' icons size"
@@ -3709,76 +3771,72 @@ msgstr ""
 "Вы можете указать отношение размеров значков на суб-панелях относительно "
 "размеров значков на главной панели"
 
-#: ../data/messages:545
+#: ../data/messages:565
 msgid "Ratio for the size of the sub-docks' icons :"
 msgstr "Отношение размеров значков на суб-панелях:"
 
-#: ../data/messages:547 ../data/messages:669 ../data/messages:791
-msgid "smaller"
-msgstr "меньший"
-
-#: ../data/messages:549
+#: ../data/messages:569
 msgid "larger"
 msgstr "больше"
 
-#: ../data/messages:551
+#: ../data/messages:571
 msgid "Dialogs"
 msgstr "Диалоги"
 
-#: ../data/messages:553
+#: ../data/messages:573
 msgid "Bubble"
 msgstr "Облачко напоминания"
 
-#: ../data/messages:561 ../data/messages:857 ../data/messages:883
-#: ../data/messages:895
+#: ../data/messages:581 ../data/messages:877 ../data/messages:903
+#: ../data/messages:915
 msgid "Background colour"
 msgstr "Цвет фона"
 
-#: ../data/messages:565 ../data/messages:861 ../data/messages:881
+#: ../data/messages:585 ../data/messages:881 ../data/messages:901
 msgid "Text colour"
 msgstr "Цвет текста"
 
-#: ../data/messages:571
+#: ../data/messages:591
 msgid "Shape of the bubble:"
 msgstr "Форма облачка:"
 
-#: ../data/messages:573 ../data/messages:867 ../data/messages:905
+#: ../data/messages:593 ../data/messages:887 ../data/messages:925
 msgid "Font"
 msgstr "Шрифт"
 
-#: ../data/messages:575 ../data/messages:869
+#: ../data/messages:595 ../data/messages:889
 msgid "Otherwise the default's system one will be used."
 msgstr "В противном случае будет использован системный шрифт."
 
-#: ../data/messages:577 ../data/messages:871 ../data/messages:907
+#: ../data/messages:597 ../data/messages:891 ../data/messages:927
 msgid "Use a custom font for the text?"
 msgstr "Использовать другой шрифт для текста?"
 
-#: ../data/messages:579 ../data/messages:873 ../data/messages:909
+#: ../data/messages:599 ../data/messages:893 ../data/messages:929
 msgid "Text font:"
 msgstr "Шрифт:"
 
-#: ../data/messages:581 ../data/messages:637
+#: ../data/messages:601 ../data/messages:657
 msgid "Buttons"
 msgstr "Кнопки"
 
-#: ../data/messages:585
+#: ../data/messages:605
 msgid "Size of buttons in the info-bubbles (width x height) :"
 msgstr "Размер кнопок в облачках напоминаний (ширина х высота):"
 
-#: ../data/messages:587
+#: ../data/messages:607
 msgid "Name of an image to use for the yes/ok button :"
 msgstr "Изображение для кнопок Да/Нет:"
 
-#: ../data/messages:589
+#: ../data/messages:609
 msgid "Name of an image to use for the no/cancel button :"
 msgstr "Изображение для кнопок Нет/Отмена:"
 
-#: ../data/messages:591
+#: ../data/messages:611
 msgid "Size of the icon displayed next to the text :"
 msgstr "Размер значка рядом с текстом:"
 
-#: ../data/messages:597
+#: ../data/messages:617
 msgid ""
 "This can be customized for each desklet separately.\n"
 "Choose 'Custom decoration' to define your own decorations below"
@@ -3786,11 +3844,11 @@ msgstr ""
 "Вы можете настроить отдельно для каждого десклета отдельно.\n"
 "Выберите 'Изменить оформление', чтобы настроить его самостоятельно."
 
-#: ../data/messages:599
+#: ../data/messages:619
 msgid "Choose a default decoration for all desklets :"
 msgstr "Выберите оформление для всех десклетов:"
 
-#: ../data/messages:601
+#: ../data/messages:621
 msgid ""
 "It's an image that will be displayed below the drawings, like a frame for "
 "example. Leave empty to not use any."
@@ -3798,47 +3856,47 @@ msgstr ""
 "Изображение показываемое позади рисунка, например рамка. Оставьте пустым, "
 "чтобы не использовать."
 
-#: ../data/messages:603
+#: ../data/messages:623
 msgid "Background image :"
 msgstr "Фоновое изображение:"
 
-#: ../data/messages:605
+#: ../data/messages:625
 msgid "Background transparency :"
 msgstr "Фоновая прозрачность:"
 
-#: ../data/messages:611
+#: ../data/messages:631
 msgid "in pixels. Use this to adjust the left position of the drawings."
 msgstr "в пикселях. Определяет левую позицию рисунка."
 
-#: ../data/messages:613
+#: ../data/messages:633
 msgid "Left offset :"
 msgstr "Левое смещение:"
 
-#: ../data/messages:615
+#: ../data/messages:635
 msgid "in pixels. Use this to adjust the top position of the drawings."
 msgstr "в пикселях. Определяет верхнюю позицию рисунка."
 
-#: ../data/messages:617
+#: ../data/messages:637
 msgid "Top offset :"
 msgstr "Верхнее смещение:"
 
-#: ../data/messages:619
+#: ../data/messages:639
 msgid "in pixels. Use this to adjust the right position of the drawings."
 msgstr "в пикселях. Определяет правую позицию рисунка."
 
-#: ../data/messages:621
+#: ../data/messages:641
 msgid "Right offset :"
 msgstr "Правое смещение:"
 
-#: ../data/messages:623
+#: ../data/messages:643
 msgid "in pixels. Use this to adjust the bottom position of the drawings."
 msgstr "в пикселях. Определяет нижнюю позицию рисунка."
 
-#: ../data/messages:625
+#: ../data/messages:645
 msgid "Bottom offset :"
 msgstr "Нижнее смещение:"
 
-#: ../data/messages:627
+#: ../data/messages:647
 msgid ""
 "It's an image that will be displayed above the drawings, like a reflection "
 "for example. Leave empty to not use any."
@@ -3846,101 +3904,97 @@ msgstr ""
 "Изображение показываемое поверх рисунка, например отражение. Оставьте "
 "пустым, чтобы не использовать."
 
-#: ../data/messages:629
+#: ../data/messages:649
 msgid "Foreground image :"
 msgstr "Изображение переднего плана:"
 
-#: ../data/messages:631
+#: ../data/messages:651
 msgid "Foreground tansparency :"
 msgstr "Прозрачность переднего плана:"
 
-#: ../data/messages:639
+#: ../data/messages:659
 msgid "Buttons size :"
 msgstr "Размер кнопок:"
 
-#: ../data/messages:641 ../data/messages:647
+#: ../data/messages:661 ../data/messages:667
 msgid "Name of an image to use for the 'rotate' button :"
 msgstr "Изображение для кнопки 'Вращать':"
 
-#: ../data/messages:643
+#: ../data/messages:663
 msgid "Name of an image to use for the 'reattach' button :"
 msgstr "Изображение для кнопки 'Открепить':"
 
-#: ../data/messages:645
+#: ../data/messages:665
 msgid "Name of an image to use for the 'depth rotate' button :"
 msgstr "Изображение для кнопки 'Вращать 3D':"
 
-#: ../data/messages:651
+#: ../data/messages:671
 msgid "Icons' themes"
 msgstr "Темы значков"
 
-#: ../data/messages:653
+#: ../data/messages:673
 msgid "Choose an icon theme :"
 msgstr "Выберите тему значков:"
 
-#: ../data/messages:655
+#: ../data/messages:675
 msgid "Image filename to use as a background for icons :"
 msgstr "Изображение для фона значков:"
 
-#: ../data/messages:657
+#: ../data/messages:677
 msgid "Icons size"
 msgstr "Размер значков"
 
-#: ../data/messages:659 ../data/messages:685
+#: ../data/messages:679 ../data/messages:705
 msgid "Icons' size at rest (width x height) :"
 msgstr "Размер значков в состоянии покоя (ширина x высота):"
 
-#: ../data/messages:663
+#: ../data/messages:683
 msgid "Space between icons :"
 msgstr "Расстояние между значками:"
 
-#: ../data/messages:665
+#: ../data/messages:685
 msgid ""
 "You can choose to make the icons smaller, leaving an extra gap around them."
 msgstr ""
 
-#: ../data/messages:667
+#: ../data/messages:687
 msgid "Extra icon scale :"
 msgstr ""
 
-#: ../data/messages:671 ../data/messages:793
-msgid "bigger"
-msgstr "больший"
-
-#: ../data/messages:673
+#: ../data/messages:693
 msgid "Zoom effect"
 msgstr "Эффект приближения"
 
-#: ../data/messages:675
+#: ../data/messages:695
 msgid "set to 1 if you don't want the icons to zoom when you hover over them."
 msgstr ""
 "Установите значение 1, если не хотите чтобы иконки увеличивались при "
 "наведении на них."
 
-#: ../data/messages:677
+#: ../data/messages:697
 msgid "Maximum zoom of the icons :"
 msgstr "Максимальное увеличение значков:"
 
-#: ../data/messages:679
+#: ../data/messages:699
 msgid ""
 "in pixels. Outside of this space (centered on the mouse), there is no zoom."
 msgstr ""
 "в пикселях. Эффекта приближения не будет сверх этого радиуса (центр по "
 "курсору мыши)."
 
-#: ../data/messages:681
+#: ../data/messages:701
 msgid "Width of the space in which the zoom will be effective :"
 msgstr "Радиус действия эффекта приближения:"
 
-#: ../data/messages:683
+#: ../data/messages:703
 msgid "Separators"
 msgstr "Разделители"
 
-#: ../data/messages:687
+#: ../data/messages:707
 msgid "Force separator's image size to stay constant?"
 msgstr "Принудительно оставлять размер изображения разделителя постоянным?"
 
-#: ../data/messages:689
+#: ../data/messages:709
 msgid ""
 "Only the default, 3D-plane and curve views support flat and physical "
 "separators. Flat separators are rendered differently according to the view."
@@ -3949,68 +4003,68 @@ msgstr ""
 "и физические разделители. Плоские разделители просчитываются относительно "
 "выбранного вида."
 
-#: ../data/messages:691
+#: ../data/messages:711
 msgid "How to draw the separators?"
 msgstr "Как отрисовывать разделители?"
 
-#: ../data/messages:693
+#: ../data/messages:713
 msgid "Use an image."
 msgstr "Использовать изображение."
 
-#: ../data/messages:695
+#: ../data/messages:715
 msgid "Flat separator"
 msgstr "Плоский разделитель"
 
-#: ../data/messages:697
+#: ../data/messages:717
 msgid "Physical separator"
 msgstr "Физический разделитель"
 
-#: ../data/messages:701
+#: ../data/messages:721
 msgid ""
 "Make the separator's image revolve when dock is on top/on the left/on the "
 "right?"
 msgstr "Вращать разделитель, когда панель находится сверху/слева/справа?"
 
-#: ../data/messages:709
+#: ../data/messages:729
 msgid "Colour of flat separators :"
 msgstr "Цвет плоских разделителей:"
 
-#: ../data/messages:711
+#: ../data/messages:731
 msgid "Reflections"
 msgstr "Отражения"
 
-#: ../data/messages:713
+#: ../data/messages:733
 msgid "Reflection visibility"
 msgstr "Видимость отражений"
 
-#: ../data/messages:715
+#: ../data/messages:735
 msgid "light"
 msgstr "слабо"
 
-#: ../data/messages:717
+#: ../data/messages:737
 msgid "strong"
 msgstr "сильно"
 
-#: ../data/messages:719
+#: ../data/messages:739
 msgid ""
 "In percent of the icon's size. This parameter influence the total height of "
 "the dock."
 msgstr ""
 "В процентах от размера значка. Этот параметр влияет на общий размер панели."
 
-#: ../data/messages:721
+#: ../data/messages:741
 msgid "Height of the reflection:"
 msgstr "Высота отражения:"
 
-#: ../data/messages:723
+#: ../data/messages:743
 msgid "small"
 msgstr "низко"
 
-#: ../data/messages:725
+#: ../data/messages:745
 msgid "tall"
 msgstr "высоко"
 
-#: ../data/messages:727
+#: ../data/messages:747
 msgid ""
 "It is their transparency when the dock is at rest; they will \"materialize\" "
 "progressively as the dock grows up. The closer to 0, the more transparent "
@@ -4020,47 +4074,47 @@ msgstr ""
 "\"материализоваться\" по мере появления панели. Чем ближе значение к 0, тем "
 "прозрачней они будут."
 
-#: ../data/messages:729
+#: ../data/messages:749
 msgid "Icons' transparency at rest :"
 msgstr "Прозрачность значков в состоянии покоя:"
 
-#: ../data/messages:735
+#: ../data/messages:755
 msgid "Link the icons with a string"
 msgstr "Связать значок со строчкой"
 
-#: ../data/messages:737
+#: ../data/messages:757
 msgid "Linewidth of the string, in pixels (0 to not use string) :"
 msgstr "Ширина линии строки, в пикселях (0 — не использовать строку):"
 
-#: ../data/messages:739
+#: ../data/messages:759
 msgid "Colour of the string (red, blue, green, alpha) :"
 msgstr "Цвет строки (к,с,з,a):"
 
-#: ../data/messages:743
+#: ../data/messages:763
 msgid "Indicator of the active window"
 msgstr "Индикатор активного окна"
 
-#: ../data/messages:751 ../data/messages:755 ../data/messages:759
+#: ../data/messages:771 ../data/messages:775 ../data/messages:779
 msgid "Frame"
 msgstr "Рамка"
 
-#: ../data/messages:757
+#: ../data/messages:777
 msgid "Fill background"
 msgstr "Заполнять фон"
 
-#: ../data/messages:763
+#: ../data/messages:783
 msgid "Linewidth"
 msgstr "Ширина линии"
 
-#: ../data/messages:767 ../data/messages:799
+#: ../data/messages:787 ../data/messages:819
 msgid "Draw indicator above the icon?"
 msgstr "Рисовать индикатор поверх значка?"
 
-#: ../data/messages:769
+#: ../data/messages:789
 msgid "Indicator of active launcher"
 msgstr "Индикатор активного значка запуска"
 
-#: ../data/messages:771
+#: ../data/messages:791
 msgid ""
 "Indicators are drawn on launchers icons to show that they have already been "
 "launched. Leave blank to use the default one."
@@ -4068,7 +4122,7 @@ msgstr ""
 "Индикаторы отрисовываются на значках, чтобы показать, что приложение уже "
 "запущено. Оставьте пустым, чтобы использовать стандартное."
 
-#: ../data/messages:775
+#: ../data/messages:795
 msgid ""
 "The indicator is drawn on active launchers, but you may want to display it "
 "on applications too."
@@ -4076,11 +4130,11 @@ msgstr ""
 "Индикатор отображается только на активных значках, но вы можете настроить "
 "показ и на приложениях."
 
-#: ../data/messages:777
+#: ../data/messages:797
 msgid "Display an indicator on application icons too ?"
 msgstr "Отображать индикатор также и на значках приложений?"
 
-#: ../data/messages:779
+#: ../data/messages:799
 msgid ""
 "Relatively to the icons' size. You can use this parameter to adjust the "
 "indicator's vertical position.\n"
@@ -4092,11 +4146,11 @@ msgstr ""
 "Если индикатор связаy со значком, то смещение будет вверх, в противном "
 "случае вниз."
 
-#: ../data/messages:781
+#: ../data/messages:801
 msgid "Vertical offset :"
 msgstr "Вертикальное смещение:"
 
-#: ../data/messages:783
+#: ../data/messages:803
 msgid ""
 "If the indicator is linked to the icon, it will then be zoomed like the icon "
 "and the offset will be upwards.\n"
@@ -4108,11 +4162,11 @@ msgstr ""
 "В противном случае он будет отрисован прямо на панели и его смещение будет "
 "вниз."
 
-#: ../data/messages:785
+#: ../data/messages:805
 msgid "Link the indicator with its icon?"
 msgstr "Связать индикатор с этим значком?"
 
-#: ../data/messages:787
+#: ../data/messages:807
 msgid ""
 "You can choose to make the indicator smaller or bigger than the icons. The "
 "bigger the value is, the bigger the indicator is. 1 means the indicator will "
@@ -4122,11 +4176,11 @@ msgstr ""
 "значки. Чем больше значение параметра, тем больше индикаторы. Значение 1 "
 "означет, что индикатор будет такого же размера что и значок."
 
-#: ../data/messages:789
+#: ../data/messages:809
 msgid "Indicator size ratio :"
 msgstr "Разница в размерах:"
 
-#: ../data/messages:795
+#: ../data/messages:815
 msgid ""
 "Use it to make the indicator follow the orientation of the dock (top/bottom/"
 "right/left)."
@@ -4134,27 +4188,27 @@ msgstr ""
 "Используйте, чтобы ориентировать индикатор относительно расположения панели "
 "(сверху, снизу, справа, слева)."
 
-#: ../data/messages:797
+#: ../data/messages:817
 msgid "Rotate the indicator with dock?"
 msgstr "Вращать индикатор вместе с панелью?"
 
-#: ../data/messages:801
+#: ../data/messages:821
 msgid "Indicator of grouped windows"
 msgstr "Индикатор сгрупированных окон"
 
-#: ../data/messages:803
+#: ../data/messages:823
 msgid "How to show that several icons are grouped :"
 msgstr "Как показывать сгруппированные значки:"
 
-#: ../data/messages:805
+#: ../data/messages:825
 msgid "Draw an emblem"
 msgstr "Показывать эмблему"
 
-#: ../data/messages:807
+#: ../data/messages:827
 msgid "Draw the sub-dock's icons as a stack"
 msgstr "Отрисовывать значок суб-панели как стопку"
 
-#: ../data/messages:809
+#: ../data/messages:829
 msgid ""
 "It only makes sense if you chose to group the applis of the same class "
 "together. Leave blank to use the default one."
@@ -4162,107 +4216,116 @@ msgstr ""
 "Сработает только если вы выберите группу приложений с одинаковым классом. "
 "Оставьте пустым, чтобы использовать стандартное."
 
-#: ../data/messages:813
+#: ../data/messages:833
 msgid "Zoom the indicator with its icon?"
 msgstr "Увеличивать индикатор вместе со значком?"
 
-#: ../data/messages:815
+#: ../data/messages:835
 msgid "Progress bars"
 msgstr "Индикаторы прогресса"
 
-#: ../data/messages:823
+#: ../data/messages:843
 msgid "Start color"
 msgstr "Начальный цвет"
 
-#: ../data/messages:825
+#: ../data/messages:845
 msgid "End color"
 msgstr "Конечный цвет"
 
-#: ../data/messages:829
+#: ../data/messages:849
 msgid "Bar thickness"
 msgstr "Ширина панели"
 
-#: ../data/messages:831
+#: ../data/messages:851
 msgid "Labels"
 msgstr "Подписи"
 
-#: ../data/messages:833
+#: ../data/messages:853
 msgid "Label visibility"
 msgstr "Видимость подписи"
 
-#: ../data/messages:835
+#: ../data/messages:855
 msgid "Show labels:"
 msgstr "Показывать подписи:"
 
-#: ../data/messages:839
+#: ../data/messages:859
 msgid "On pointed icon"
 msgstr "На наведённом значке"
 
-#: ../data/messages:841
+#: ../data/messages:861
 msgid "On all icons"
 msgstr "На всех значках"
 
-#: ../data/messages:843
+#: ../data/messages:863
 msgid "Neighbouring labels visibility:"
 msgstr "Видимость соседних надписей:"
 
-#: ../data/messages:845
+#: ../data/messages:865
 msgid "more visible"
 msgstr "более"
 
-#: ../data/messages:847
+#: ../data/messages:867
 msgid "less visible"
 msgstr "менее"
 
-#: ../data/messages:863
+#: ../data/messages:883
 msgid "Draw the outline of the text?"
 msgstr "Обрисовывать текст?"
 
-#: ../data/messages:865
+#: ../data/messages:885
 msgid "Margin around the text (in pixels) :"
 msgstr "Окантовка вокруг текста (в пикселях):"
 
-#: ../data/messages:875
+#: ../data/messages:895
 msgid "Quick-info are short information drawn on the icons."
 msgstr "Краткая справка отображаемая на значке."
 
-#: ../data/messages:877
+#: ../data/messages:897
 msgid "Quick-info"
 msgstr "Краткая справка"
 
-#: ../data/messages:879
+#: ../data/messages:899
 msgid "Use the same look as the labels?"
 msgstr "Использовать тот же вид, что и на подписях?"
 
-#: ../data/messages:899
+#: ../data/messages:919
 msgid "Text colour:"
 msgstr "Цвет текста:"
 
-#: ../data/messages:931
+#: ../data/messages:951
 msgid "Visibility of the dock"
 msgstr "Видимость панели"
 
-#: ../data/messages:965 ../data/messages:989
+#: ../data/messages:953
+msgid ""
+"Modes are sorted from the most intrusive to the less intrusive.\n"
+"When the dock is hidden or below a window, place the mouse on the screen's "
+"border to call it back.\n"
+"When the dock pops up on shortcut, it will appear at the position of your "
+"mouse. The rest of the time, it stays invisible, thus acting like a menu."
+msgstr ""
+
+#: ../data/messages:985 ../data/messages:1009
 msgid "Same as main dock"
 msgstr "То же, что и у основной панели"
 
-#: ../data/messages:967
+#: ../data/messages:987
 msgid "Tiny"
 msgstr "Крошечный"
 
-#: ../data/messages:981
+#: ../data/messages:1001
 msgid "Leave it empty to use the same view as the main dock."
 msgstr "Оставьте пустым, чтобы использовать тот же вид, что и основная панель."
 
-#: ../data/messages:983
+#: ../data/messages:1003
 msgid "Choose the view for this dock :/"
 msgstr "Выберите вид для этой панели :/"
 
-#: ../data/messages:987
+#: ../data/messages:1007
 msgid "Fill the background with:"
 msgstr "Заполнить задний фон:"
 
-#: ../data/messages:995
+#: ../data/messages:1015
 msgid ""
 "Any format allowed; if empty, the colour gradation will be used as a fall "
 "back."
@@ -4270,27 +4333,27 @@ msgstr ""
 "Можно использовать любой формат; если оставить пустым, то будет использован "
 "градиент."
 
-#: ../data/messages:997
+#: ../data/messages:1017
 msgid "Image filename to use as a background :"
 msgstr "Изображение для фона:"
 
-#: ../data/messages:1007
+#: ../data/messages:1027
 msgid "Load theme"
 msgstr "Загрузить тему"
 
-#: ../data/messages:1009
+#: ../data/messages:1029
 msgid "You can even paste an internet URL."
 msgstr "Вы можете предоставить URL ссылку."
 
-#: ../data/messages:1011
+#: ../data/messages:1031
 msgid "...or drag and drop a theme package here :"
 msgstr "... или перетащить пакет с темой прямо сюда:"
 
-#: ../data/messages:1013
+#: ../data/messages:1033
 msgid "Theme loading options"
 msgstr "Опции загрузки темы"
 
-#: ../data/messages:1015
+#: ../data/messages:1035
 msgid ""
 "If you tick this box, your launchers will be deleted and replaced by the "
 "ones provided in the new theme. Otherwise the current launchers will be "
@@ -4300,11 +4363,11 @@ msgstr ""
 "из предоставленной темы. В противном случае, текущие значки запуска будут "
 "сохранёны и только их изображения будут заменены."
 
-#: ../data/messages:1017
+#: ../data/messages:1037
 msgid "Use the new theme's launchers?"
 msgstr "Использовать значки запуска из новой темы?"
 
-#: ../data/messages:1019
+#: ../data/messages:1039
 msgid ""
 "Otherwise the current behaviour will be kept. This defines the dock's "
 "position, behavioural settings such as auto-hide, using taskbar or not, etc."
@@ -4313,27 +4376,27 @@ msgstr ""
 "расположение на панели, параметры поведения, такие как авто-скрытие, "
 "использование панели задач и т.д."
 
-#: ../data/messages:1021
+#: ../data/messages:1041
 msgid "Use the new theme's behaviour?"
 msgstr "Использовать поведение из новой темы?"
 
-#: ../data/messages:1023
+#: ../data/messages:1043
 msgid "Save"
 msgstr "Сохранить"
 
-#: ../data/messages:1025
+#: ../data/messages:1045
 msgid "You will then be able to re-open it at any time."
 msgstr "Потом вы сможете открывать её в любое время."
 
-#: ../data/messages:1027
+#: ../data/messages:1047
 msgid "Save current behaviour also?"
 msgstr "Сохранить также текущее поведение?"
 
-#: ../data/messages:1029
+#: ../data/messages:1049
 msgid "Save current launchers also?"
 msgstr "Сохранить также текущие значки запуска?"
 
-#: ../data/messages:1031
+#: ../data/messages:1051
 msgid ""
 "The dock will build a complete tarball of your current theme, allowing you "
 "to easily exchange it with other people."
@@ -4341,88 +4404,88 @@ msgstr ""
 "Будет создан полный тарбол вашей темы, которым вы с лёгкостью сможете "
 "обмениваться с другими пользователями."
 
-#: ../data/messages:1033
+#: ../data/messages:1053
 msgid "Build a package of the theme?"
 msgstr "Создать пакет с темой?"
 
-#: ../data/messages:1035
+#: ../data/messages:1055
 msgid "Directory in which the package will be saved:"
 msgstr "Каталог, в котором будет сохранен пакет:"
 
-#: ../data/messages:1037 ../data/messages:1069 ../data/messages:1109
+#: ../data/messages:1057 ../data/messages:1089 ../data/messages:1129
 msgid "Desktop Entry"
 msgstr "Элемент рабочего стола"
 
-#: ../data/messages:1041 ../data/messages:1073 ../data/messages:1113
+#: ../data/messages:1061 ../data/messages:1093 ../data/messages:1133
 msgid "Name of the container it belongs to:"
 msgstr "Название контейнера, которому он принадлежит:"
 
-#: ../data/messages:1043
+#: ../data/messages:1063
 msgid "Sub-dock's name:"
 msgstr "Название суб-панели:"
 
-#: ../data/messages:1045
+#: ../data/messages:1065
 msgid "New sub-dock"
 msgstr "Новая суб-панель"
 
-#: ../data/messages:1047
+#: ../data/messages:1067
 msgid "How to render the icon:"
 msgstr "Как визуализировать значок:"
 
-#: ../data/messages:1049
+#: ../data/messages:1069
 msgid "Use an image"
 msgstr "Использовать изображение"
 
-#: ../data/messages:1051
+#: ../data/messages:1071
 msgid "Draw sub-dock's content as emblems"
 msgstr "Отрисовывать содержимое суб-панели как эмблемы"
 
-#: ../data/messages:1053
+#: ../data/messages:1073
 msgid "Draw sub-dock's content as stack"
 msgstr "Отрисовывать содержимое суб-панели как стопку"
 
-#: ../data/messages:1055
+#: ../data/messages:1075
 msgid "Draw sub-dock's content inside a box"
 msgstr "Отрисовывать содержимое суб-панели внутри рамки"
 
-#: ../data/messages:1057 ../data/messages:1079
+#: ../data/messages:1077 ../data/messages:1099
 msgid "Image's name or path:"
 msgstr "Название изображения или путь к нему:"
 
-#: ../data/messages:1059 ../data/messages:1087 ../data/messages:1117
+#: ../data/messages:1079 ../data/messages:1107 ../data/messages:1137
 msgid "Extra parameters"
 msgstr "Дополнительные параметры"
 
-#: ../data/messages:1061
+#: ../data/messages:1081
 msgid "Name of the view used for the sub-dock:"
 msgstr "Название представления, используемого для суб-панели:"
 
-#: ../data/messages:1063
+#: ../data/messages:1083
 msgid "If '0' the container will be displayed on every viewport."
 msgstr ""
 "Если значение «0», то контейнер будет отображаться на каждом окне просмотра."
 
-#: ../data/messages:1065 ../data/messages:1105
+#: ../data/messages:1085 ../data/messages:1125
 msgid "Only show in this specific viewport:"
 msgstr "Отображать только в этом конкретном окне просмотра:"
 
-#: ../data/messages:1067 ../data/messages:1107 ../data/messages:1119
+#: ../data/messages:1087 ../data/messages:1127 ../data/messages:1139
 msgid "Order you want for this launcher among the others:"
 msgstr "Порядковое значение для этой кнопки запуска среди остальных:"
 
-#: ../data/messages:1075
+#: ../data/messages:1095
 msgid "Launcher's name:"
 msgstr "Название кнопки запуска:"
 
-#: ../data/messages:1081
+#: ../data/messages:1101
 msgid "Example: nautilus --no-desktop, gedit, etc. It will be run in a shell."
 msgstr ""
 
-#: ../data/messages:1083
+#: ../data/messages:1103
 msgid "Command to launch on click:"
 msgstr "Команда запуска по щелчку мыши:"
 
-#: ../data/messages:1089
+#: ../data/messages:1109
 msgid ""
 "If you chose to mix launcher and applications, this option will deactivate "
 "this behaviour for this launcher only. It can be useful for instance for a "
@@ -4434,11 +4497,11 @@ msgstr ""
 "полезно, например, для кнопки запуска, которая запускает скрипт в терминале, "
 "но вы при этом не хотите, чтобы значок терминала пропадал с панели задач."
 
-#: ../data/messages:1091
+#: ../data/messages:1111
 msgid "Don't link the launcher with its window"
 msgstr "Отключить связь кнопки запуска с её окном"
 
-#: ../data/messages:1093
+#: ../data/messages:1113
 msgid ""
 "The only reason you may want to modify this parameter is if you made this "
 "launcher by hands. If you dropped it into the dock from the menu, it is "
@@ -4451,34 +4514,34 @@ msgstr ""
 "стоит. Он определяет класс программы, что полезно для связи приложения с его "
 "кнопкой запуска."
 
-#: ../data/messages:1095
+#: ../data/messages:1115
 msgid "Class of the program:"
 msgstr "Класс программы:"
 
-#: ../data/messages:1097
+#: ../data/messages:1117
 msgid "Run in a terminal?"
 msgstr "Запускать в терминале?"
 
-#: ../data/messages:1099
+#: ../data/messages:1119
 msgid ""
 "Launch the command in this directory. Only supported for custom commands."
 msgstr ""
 
-#: ../data/messages:1101
+#: ../data/messages:1121
 msgid "Working directory:"
 msgstr ""
 
-#: ../data/messages:1103
+#: ../data/messages:1123
 msgid "If '0' the launcher will be displayed on every viewport."
 msgstr ""
 "Если значение «0», то кнопка запуска будет отображаться на каждом окне "
 "просмотра."
 
-#: ../data/messages:1115
+#: ../data/messages:1135
 msgid "Separators' appearance is defined in the global configuration."
 msgstr "Внешний вид разделителей определяется в глобальной конфигурации."
 
-#: ../data/messages:1122
+#: ../data/messages:1142
 msgid ""
 "<b>The basic 2D view of Cairo-Dock</b>\n"
 "Perfect if you want to make the dock look like a panel."
@@ -4487,19 +4550,19 @@ msgstr ""
 "Идеально подходит, если вы хотите, чтобы док-панель выглядела как обычная "
 "панель."
 
-#: ../data/messages:1123
+#: ../data/messages:1143
 msgid "<b>New version: <span color='red'>GLX-Dock 3.4</span>!</b>"
 msgstr "<b>Новая версия: <span color='red'>GLX-Dock 3.4</span>!</b>"
 
-#: ../data/messages:1125
+#: ../data/messages:1145
 msgid "- <b>Menus</b>: added the possibility to customise them"
 msgstr "- <b>Меню</b>: добавлена поддержка элементов меню"
 
-#: ../data/messages:1127
+#: ../data/messages:1147
 msgid "- <b>Style</b>: unified the style of all components of the dock"
 msgstr "- <b>Стиль</b>: унифицирован стиль всех компонентов док-панели"
 
-#: ../data/messages:1129
+#: ../data/messages:1149
 msgid ""
 "- Better integration with <b>Compiz</b> (e.g. when using the <b>Cairo-Dock "
 "session</b>) and Cinnamon"
@@ -4507,7 +4570,7 @@ msgstr ""
 "- Улучшена интеграция с Compiz (например, при использовании сеанса Cairo-"
 "Dock) и Cinnamon"
 
-#: ../data/messages:1131
+#: ../data/messages:1151
 msgid ""
 "- <b>Applications Menu</b> and <b>Logout</b> applets will wait the end of an "
 "update before displaying notifications"
@@ -4515,7 +4578,7 @@ msgstr ""
 "- Апплеты <b>Меню приложений</b> и <b>Завершить сеанс</b> будут ждать "
 "окончания обновления, прежде чем показать уведомления"
 
-#: ../data/messages:1133
+#: ../data/messages:1153
 msgid ""
 "- Various improvements for <b>Applications Menu</b>, <b>Shortcuts</b>, "
 "<b>Status-Notifier</b> and <b>Terminal</b> applets"
@@ -4523,21 +4586,21 @@ msgstr ""
 "- Различные улучшения для апплетов: <b>Меню приложений</b>, <b>Shortcuts</"
 "b>, <b>Status-Notifier</b> и <b>Терминал</b>"
 
-#: ../data/messages:1135
+#: ../data/messages:1155
 msgid "- Start working on <b>EGL</b> and <b>Wayland</b> support"
 msgstr "- Начало работы над поддержкой <b>EGL</b> и <b>Wayland</b>"
 
-#: ../data/messages:1137
+#: ../data/messages:1157
 msgid "- And as always ... various bug fixes and improvements!"
 msgstr "- И как всегда... различные исправления ошибок и улучшения!"
 
-#: ../data/messages:1139
+#: ../data/messages:1159
 msgid "If you like the project, please donate and/or contribute :-)"
 msgstr ""
 "Если вам нравится проект, пожалуйста, сделайте пожертвование и/или внесите "
 "вклад :-)"
 
-#: ../data/messages:1141
+#: ../data/messages:1161
 msgid ""
 "Note: We're switching from Bzr to Git on Github, feel free to fork! https://"
 "github.com/Cairo-Dock"
@@ -4545,70 +4608,93 @@ msgstr ""
 "Примечание: Мы переходим с Bzr на Git в Github, не стесняйтесь делать форк! "
 "https://github.com/Cairo-Dock"
 
-#: ../data/messages:1143
+#: ../data/messages:1163
 msgid "<b>New version: <span color='red'>GLX-Dock 3.5</span>!</b>"
 msgstr ""
 
-#: ../data/messages:1145
+#: ../data/messages:1165
 msgid "- Many bug fixes and improvements!"
 msgstr ""
 
-#: ../data/messages:1147
+#: ../data/messages:1167
 msgid "<b>New version: <span color='red'>GLX-Dock 3.6</span>!</b>"
 msgstr ""
 
-#: ../data/messages:1149
+#: ../data/messages:1169
 msgid ""
 "- <b>Wayland support</b>: main features work under select compositors "
 "(Wayfire, KWin, Labwc, Cosmic, etc.)."
 msgstr ""
 
-#: ../data/messages:1151
+#: ../data/messages:1171
 msgid ""
 "<b>note</b>: some limitations remain, be sure to check our Wiki page for "
 "more information"
 msgstr ""
 
-#: ../data/messages:1153
+#: ../data/messages:1173
 msgid ""
 "- <b>HiDPI support</b>: the dock now supports high-resolution screens (with "
 "integer scale factors)"
 msgstr ""
 
-#: ../data/messages:1155
+#: ../data/messages:1175
 msgid ""
 "- Reworked the detection of applications, fixing many issues with "
 "misidentified apps"
 msgstr ""
 
-#: ../data/messages:1157
+#: ../data/messages:1177
 msgid ""
 "- <b>Weather</b> applet updated, switched to new provider (note: need to re-"
 "enter your location)"
 msgstr ""
 
-#: ../data/messages:1159
+#: ../data/messages:1179
 msgid ""
 "- Translation updates in several languages, thanks to everyone who "
 "contributed on Launchpad!"
 msgstr ""
 
-#: ../data/messages:1161
+#: ../data/messages:1181
 msgid "- Many additional bug fixes and updates!"
 msgstr ""
 
-#: ../data/messages:1163
+#: ../data/messages:1183
 msgid ""
 "Note: the old project website will be discontinued, please refer to our "
 "Github Wiki for up-to-date information: https://github.com/Cairo-Dock/cairo-"
 "dock-core/wiki"
 msgstr ""
 
-#: ../data/messages:1165
+#: ../data/messages:1185
 msgid ""
 "Please report any problems you find on our Github issues page: https://"
 "github.com/Cairo-Dock/cairo-dock-core/issues"
 msgstr ""
+
+#~ msgid "Use this option if you connect to the Internet through a proxy."
+#~ msgstr "Используйте эту опцию, если выходите в интернет через прокси."
+
+#~ msgid "Are you behind a proxy ?"
+#~ msgstr "Вы используете прокси?"
+
+#~ msgid "Proxy name :"
+#~ msgstr "Имя прокси-сервера:"
+
+#~ msgid "Port :"
+#~ msgstr "Порт:"
+
+#~ msgid ""
+#~ "Let empty if you don't need to log-in to the proxy with a user/password."
+#~ msgstr ""
+#~ "Оставьте пустым, если не используете авторизированный вход через прокси."
+
+#~ msgid "User :"
+#~ msgstr "Пользователь:"
+
+#~ msgid "Password :"
+#~ msgstr "Пароль:"
 
 #~ msgid ""
 #~ "You are running Cairo-Dock in a Wayland session.\n"
