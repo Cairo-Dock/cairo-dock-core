@@ -4386,7 +4386,7 @@ msgstr "Nome do lançador:"
 
 #: ../data/messages:1081
 msgid "Example: nautilus --no-desktop, gedit, etc. It will be run in a shell."
-msgstr ""
+msgstr "Exemplo: nautilus --no-desktop, gedit, etc."
 
 #: ../data/messages:1083
 msgid "Command to launch on click:"

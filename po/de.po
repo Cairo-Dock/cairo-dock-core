@@ -7,14 +7,14 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cairo-dock-core\n"
 "Report-Msgid-Bugs-To: fabounet@glx-dock.org\n"
-"PO-Revision-Date: 2015-02-01 13:46+0000\n"
-"Last-Translator: Tobias Bannert <Unknown>\n"
+"PO-Revision-Date: 2026-11-05 10:57+0000\n"
+"Last-Translator: Thomas Seeker <Unknown>\n"
 "Language-Team: German <de@li.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2015-02-02 05:47+0000\n"
+"X-Launchpad-Export-Date: 2026-12-05 13:04+0000\n"
 "X-Generator: Launchpad (build 17306)\n"
 
 #: ../src/cairo-dock-gui-advanced.c:121 ../src/cairo-dock-widget-plugins.c:164
@@ -402,15 +402,18 @@ msgstr ""
 "  Rainer Endres https://launchpad.net/~endresrainer\n"
 "  Sascha https://launchpad.net/~skbierm-deactivatedaccount\n"
 "  SpaceCafé https://launchpad.net/~spacecafe\n"
+"  Thomas Seeker https://launchpad.net/~thomasseeker\n"
 "  Tim Schulz https://launchpad.net/~timschulz1998\n"
 "  Tobias Bannert https://launchpad.net/~toba\n"
 "  Ubuntuxer https://launchpad.net/~johannes-schw\n"
 "  aviary-o2 https://launchpad.net/~vaviary\n"
 "  bauerj https://launchpad.net/~jhnn-br\n"
+"  chai5Quo https://launchpad.net/~chai5quo-deactivatedaccount\n"
 "  cmdrhenner https://launchpad.net/~cmdrhenner\n"
 "  codingfreak https://launchpad.net/~codingfreak\n"
 "  entertain https://launchpad.net/~v-admin-faq4pcs-de\n"
 "  snorreflorre https://launchpad.net/~reinmitmir\n"
+"  stepstra https://launchpad.net/~stepstra\n"
 "  toomuch https://launchpad.net/~toomuch\n"
 "  u2ix https://launchpad.net/~u2ix"
 
@@ -3280,7 +3283,7 @@ msgstr "Fahren Sie in die Bildschirmecke"
 
 #: ../data/messages:239
 msgid "Hit a zone"
-msgstr "In einen Bereich bewegen"
+msgstr "Legen Sie einen Bereich fest"
 
 #: ../data/messages:241
 msgid "Size of the zone :"
@@ -4517,7 +4520,7 @@ msgstr "Name des Starters:"
 
 #: ../data/messages:1081
 msgid "Example: nautilus --no-desktop, gedit, etc. It will be run in a shell."
-msgstr ""
+msgstr "Beispiel: nautilus --no-desktop, gedit, usw."
 
 #: ../data/messages:1083
 msgid "Command to launch on click:"
