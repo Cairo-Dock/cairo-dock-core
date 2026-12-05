@@ -503,7 +503,7 @@ void cairo_dock_end_draw_image_buffer_cairo (CairoDockImageBuffer *pImage)
 }
 
 
-gboolean cairo_dock_begin_draw_image_buffer_opengl (CairoDockImageBuffer *pImage, GldiContainer *pContainer, gint iRenderingMode)
+gboolean cairo_dock_begin_draw_image_buffer_opengl_full (CairoDockImageBuffer *pImage, GldiContainer *pContainer, gint iRenderingMode, int scale)
 {
 	int iWidth, iHeight;
 	// cd_debug ("container: %p (realized: %d, size: %dx%d), image size: %dx%d",
@@ -571,33 +571,35 @@ gboolean cairo_dock_begin_draw_image_buffer_opengl (CairoDockImageBuffer *pImage
 	else
 		return FALSE;
 	
-	gint scale = 1;
-	GdkWindow *gdkwindow = pContainer ? gldi_container_get_gdk_window (pContainer) : NULL;
-	if (gdkwindow) scale = gdk_window_get_scale_factor (gdkwindow);
-	else
+	if (scale <= 0)
 	{
-		gboolean bDockScale = FALSE;
-		if (CAIRO_DOCK_IS_DOCK (pContainer))
+		GdkWindow *gdkwindow = pContainer ? gldi_container_get_gdk_window (pContainer) : NULL;
+		if (gdkwindow) scale = gdk_window_get_scale_factor (gdkwindow);
+		else
 		{
-			CairoDock *pDock = CAIRO_DOCK (pContainer);
-			if (pDock->iScaleFactor != 0)
+			gboolean bDockScale = FALSE;
+			if (CAIRO_DOCK_IS_DOCK (pContainer))
 			{
-				scale = pDock->iScaleFactor;
-				bDockScale = TRUE;
+				CairoDock *pDock = CAIRO_DOCK (pContainer);
+				if (pDock->iScaleFactor != 0)
+				{
+					scale = pDock->iScaleFactor;
+					bDockScale = TRUE;
+				}
 			}
-		}
-		
-		if (!bDockScale)
-		{
-			if (g_pPrimaryContainer) gdkwindow = gldi_container_get_gdk_window (g_pPrimaryContainer);
-			if (gdkwindow) scale = gdk_window_get_scale_factor (gdkwindow);
-			else
+			
+			if (!bDockScale)
 			{
-				// no container yet, or the container is not on a monitor, try to guess
-				// likely not necessary, as we will redraw the container when it is first shown
-				int N = 0;
-				GdkMonitor *const *pMonitors = gldi_desktop_get_monitors (&N);
-				if (N && pMonitors && *pMonitors) scale = gdk_monitor_get_scale_factor (*pMonitors);
+				if (g_pPrimaryContainer) gdkwindow = gldi_container_get_gdk_window (g_pPrimaryContainer);
+				if (gdkwindow) scale = gdk_window_get_scale_factor (gdkwindow);
+				else
+				{
+					// no container yet, or the container is not on a monitor, try to guess
+					// likely not necessary, as we will redraw the container when it is first shown
+					int N = 0;
+					GdkMonitor *const *pMonitors = gldi_desktop_get_monitors (&N);
+					if (N && pMonitors && *pMonitors) scale = gdk_monitor_get_scale_factor (*pMonitors);
+				}
 			}
 		}
 	}
@@ -626,6 +628,11 @@ gboolean cairo_dock_begin_draw_image_buffer_opengl (CairoDockImageBuffer *pImage
 	glColor4f (1., 1., 1., 1.);
 	
 	return TRUE;
+}
+
+gboolean cairo_dock_begin_draw_image_buffer_opengl (CairoDockImageBuffer *pImage, GldiContainer *pContainer, gint iRenderingMode)
+{
+	return cairo_dock_begin_draw_image_buffer_opengl_full (pImage, pContainer, iRenderingMode, 0);
 }
 
 void cairo_dock_end_draw_image_buffer_opengl (CairoDockImageBuffer *pImage, GldiContainer *pContainer)
