@@ -785,7 +785,7 @@ static gboolean s_bGotConfig = FALSE;
 // whether we received the initial list of views already
 static gboolean s_bListViewsDone = FALSE;
 
-static void _add_vis_watch_cb (gboolean bSuccess, G_GNUC_UNUSED gpointer user_data);
+static void _add_views_watch_cb (gboolean bSuccess, G_GNUC_UNUSED gpointer user_data);
 static void _list_views_cb (const struct json_object *arr);
 static void _process_view (const gchar *event, const struct json_object *view);
 static void _got_configuration (struct json_object *conf);
@@ -845,11 +845,11 @@ static void _got_configuration (struct json_object *conf)
 	
 	// add a callback to check if we succeeded
 	struct cb_data *cb1 = g_new0 (struct cb_data, 1);
-	cb1->cb = _add_vis_watch_cb;
+	cb1->cb = _add_views_watch_cb;
 	g_queue_push_tail (&s_cb_queue, cb1);
 }
 
-static void _add_vis_watch_cb (gboolean bSuccess, G_GNUC_UNUSED gpointer user_data)
+static void _add_views_watch_cb (gboolean bSuccess, G_GNUC_UNUSED gpointer user_data)
 {
 	if (!bSuccess)
 	{
@@ -1541,11 +1541,5 @@ static void _init_appid_tracking (void)
 		GLDI_RUN_FIRST, NULL);
 }
 
-#else // HAVE_WAYLAND_PROTOCOLS
-
-void cd_init_wayfire_backend (void) {
-	cd_message("Cairo-Dock was not built with Wayfire IPC support");
-}
-
-#endif
+#endif // HAVE_WAYLAND_PROTOCOLS
 
