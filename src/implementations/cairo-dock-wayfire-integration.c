@@ -407,6 +407,7 @@ static void _start_watch_events (void);
 static gboolean s_bHaveAbove = FALSE; // whether Wayfire provides the "view-above" event
 static gboolean s_bCanSticky = FALSE;
 static gboolean s_bCanAbove = FALSE;
+static gboolean s_bCanMoveWorkspace = FALSE;
 static gboolean s_bHaveMenuProps = FALSE; // if gtk-shell and kde-appmenu properties are available
 static gboolean s_bCoordsFloat = FALSE; // coordinates are reported as floats (newer Wayfire versions)
 
@@ -746,6 +747,25 @@ void gldi_wf_is_above_or_below (GldiWindowActor *actor, gboolean *bIsAbove, gboo
 		GldiWfWindowActor *wfactor = (GldiWfWindowActor*)actor;
 		*bIsAbove = wfactor->bAbove;
 	}
+}
+
+static void _move_to_workspace (GldiWindowActor *actor, G_GNUC_UNUSED int iNumDesktop, int iViewportX, int iViewportY)
+{
+	if (! (s_bCanMoveWorkspace && s_bWatchWMEvents)) return;
+	GldiWfWindowActor *wactor = (GldiWfWindowActor*)actor;
+	uint32_t id = wactor->view_id;
+	if (!id) return;
+	
+	struct json_object *obj = json_object_new_object ();
+	json_object_object_add (obj, "method", json_object_new_string ("vswitch/send-view"));
+	struct json_object *data = json_object_new_object ();
+	json_object_object_add (data, "x", json_object_new_uint64 (iViewportX));
+	json_object_object_add (data, "y", json_object_new_uint64 (iViewportY));
+	json_object_object_add (data, "view-id", json_object_new_uint64 (id));
+	json_object_object_add (obj, "data", data);
+	
+	_call_ipc (obj, NULL, NULL); // we give the ID as the parameter in case wactor is destroyed before the callback
+	json_object_put (obj);
 }
 
 static void _reset_object (GldiObject *obj)
@@ -1394,6 +1414,8 @@ gboolean cd_init_wayfire_backend (struct wl_registry *registry) {
 				s_bCanSticky = TRUE;
 			else if (! s_bCanAbove && ! strcmp (value, "wm-actions/set-always-on-top"))
 				s_bCanAbove = TRUE;
+			else if (! s_bCanMoveWorkspace && ! strcmp (value, "vswitch/send-view"))
+				s_bCanMoveWorkspace = TRUE;
 #ifdef HAVE_EVDEV
 			else if (! p.grab_shortkey && ! strcmp (value, "command/register-binding"))
 				{ p.grab_shortkey = _bind_key; any_found = TRUE; }
@@ -1409,6 +1431,7 @@ gboolean cd_init_wayfire_backend (struct wl_registry *registry) {
 		// need to be able to list and watch views to set these
 		s_bCanSticky = FALSE;
 		s_bCanAbove = FALSE;
+		s_bCanMoveWorkspace = FALSE;
 	}
 	
 	gboolean bSuccess = FALSE;
@@ -1440,6 +1463,7 @@ gboolean cd_init_wayfire_backend (struct wl_registry *registry) {
 					wmb.is_above_or_below = gldi_wf_is_above_or_below;
 					_init_window_maping ();
 				}
+				if (s_bCanMoveWorkspace) wmb.move_to_viewport_abs = _move_to_workspace;
 				_init_appid_tracking ();
 				wmb.get_supported_actions = _get_supported_actions;
 				wmb.is_same_output = _dock_is_same_output;
