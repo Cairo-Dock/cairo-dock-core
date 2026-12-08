@@ -408,6 +408,7 @@ static void _start_watch_events (void);
 static gboolean s_bHaveAbove = FALSE; // whether Wayfire provides the "view-above" event
 static gboolean s_bCanSticky = FALSE;
 static gboolean s_bCanAbove = FALSE;
+static gboolean s_bCanLower = FALSE;
 static gboolean s_bCanMoveWorkspace = FALSE;
 static gboolean s_bHaveMenuProps = FALSE; // if gtk-shell and kde-appmenu properties are available
 static gboolean s_bCoordsFloat = FALSE; // coordinates are reported as floats (newer Wayfire versions)
@@ -667,7 +668,7 @@ static void _get_supported_actions (gboolean *bCanFullscreen, gboolean *bCanStic
 	// note: there is no capabilities event, we just guess based on the requests that are available
 	if (bCanFullscreen) *bCanFullscreen = TRUE;
 	if (bCanSticky) *bCanSticky = FALSE;
-	if (bCanBelow) *bCanBelow = FALSE;
+	if (bCanBelow) *bCanBelow = s_bCanLower && s_bWatchWMEvents;
 	if (bCanAbove) *bCanAbove = FALSE;
 	if (bCanKill) *bCanKill = FALSE;
 	if (bCanSticky) *bCanSticky = s_bCanSticky && s_bWatchWMEvents;
@@ -744,6 +745,24 @@ static void _is_above_or_below (GldiWindowActor *actor, gboolean *bIsAbove, gboo
 		GldiWfWindowActor *wfactor = (GldiWfWindowActor*)actor;
 		*bIsAbove = wfactor->bAbove;
 	}
+}
+
+static void _lower (GldiWindowActor *actor)
+{
+	if (! (s_bCanLower && s_bWatchWMEvents)) return;
+	GldiWfWindowActor *wactor = (GldiWfWindowActor*)actor;
+	uint32_t id = wactor->view_id;
+	if (!id) return;
+	
+	struct json_object *obj = json_object_new_object ();
+	json_object_object_add (obj, "method", json_object_new_string ("wm-actions/send-to-back"));
+	struct json_object *data = json_object_new_object ();
+	json_object_object_add (data, "state", json_object_new_boolean (1));
+	json_object_object_add (data, "view-id", json_object_new_uint64 (id));
+	json_object_object_add (obj, "data", data);
+	
+	_call_ipc (obj, NULL, NULL);
+	json_object_put (obj);
 }
 
 static void _move_to_workspace (GldiWindowActor *actor, G_GNUC_UNUSED int iNumDesktop, int iViewportX, int iViewportY)
@@ -1411,6 +1430,8 @@ gboolean cd_init_wayfire_backend (struct wl_registry *registry) {
 				s_bCanSticky = TRUE;
 			else if (! s_bCanAbove && ! strcmp (value, "wm-actions/set-always-on-top"))
 				s_bCanAbove = TRUE;
+			else if (! s_bCanLower && ! strcmp (value, "wm-actions/send-to-back"))
+				s_bCanLower = TRUE;
 			else if (! s_bCanMoveWorkspace && ! strcmp (value, "vswitch/send-view"))
 				s_bCanMoveWorkspace = TRUE;
 #ifdef HAVE_EVDEV
@@ -1454,6 +1475,7 @@ gboolean cd_init_wayfire_backend (struct wl_registry *registry) {
 				}
 				
 				if (s_bCanAbove) wmb.set_above = _set_above;
+				if (s_bCanLower) wmb.lower = _lower;
 				if (s_bCanSticky) wmb.set_sticky = _set_sticky;
 				if (s_bCanAbove || s_bCanSticky) wmb.is_above_or_below = _is_above_or_below;
 				if (s_bCanMoveWorkspace) wmb.move_to_viewport_abs = _move_to_workspace;
