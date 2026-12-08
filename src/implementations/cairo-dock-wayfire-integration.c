@@ -94,6 +94,7 @@ typedef enum {
 	NB_NOTIFICATIONS_WAYFIRE_WINDOW_MANAGER = NB_NOTIFICATIONS_WAYLAND_WM_MANAGER
 } CairoWfWMNotifications;
 
+#define IS_WAYFIRE_WINDOW_ACTOR(obj) gldi_object_is_manager_child (GLDI_OBJECT(obj), &myWayfireWindowObjectMgr)
 
 // Helper function to signal failure and free one element of the queue
 static void _cb_fail (gpointer data)
@@ -526,8 +527,7 @@ static void _check_menu_props (uint32_t id)
 
 static gboolean _wf_on_window_created (G_GNUC_UNUSED gpointer data, GldiWindowActor *actor)
 {
-	if (!(s_bCanAbove || s_bCanSticky || s_bHaveMenuProps)) return GLDI_NOTIFICATION_LET_PASS;
-	if (!gldi_object_is_manager_child (GLDI_OBJECT(actor), &myWayfireWindowObjectMgr)) return GLDI_NOTIFICATION_LET_PASS;
+	cd_return_val_if_fail (IS_WAYFIRE_WINDOW_ACTOR (actor), GLDI_NOTIFICATION_LET_PASS);
 	
 	GldiWfWindowActor *wfactor = (GldiWfWindowActor*)actor;
 	if (!wfactor->wactor.cClassExtra) return GLDI_NOTIFICATION_LET_PASS;
@@ -580,8 +580,7 @@ static gboolean _wf_on_window_created (G_GNUC_UNUSED gpointer data, GldiWindowAc
 
 static gboolean _wf_on_window_destroyed (G_GNUC_UNUSED gpointer data, GldiWindowActor *actor)
 {
-	if (!(s_bCanAbove || s_bCanSticky || s_bHaveMenuProps)) return GLDI_NOTIFICATION_LET_PASS;
-	if (!gldi_object_is_manager_child (GLDI_OBJECT(actor), &myWayfireWindowObjectMgr)) return GLDI_NOTIFICATION_LET_PASS;
+	cd_return_val_if_fail (IS_WAYFIRE_WINDOW_ACTOR (actor), GLDI_NOTIFICATION_LET_PASS);
 	
 	GldiWfWindowActor *wfactor = (GldiWfWindowActor*)actor;
 	if (!wfactor->view_id) return GLDI_NOTIFICATION_LET_PASS;
@@ -598,8 +597,7 @@ static gboolean _wf_on_window_destroyed (G_GNUC_UNUSED gpointer data, GldiWindow
 static gboolean _wf_on_window_class_changed (G_GNUC_UNUSED gpointer ptr, GldiWindowActor *actor,
 	G_GNUC_UNUSED const gchar *cOldClass, G_GNUC_UNUSED const gchar *cOldWmClass)
 {
-	if (!(s_bCanAbove || s_bCanSticky || s_bHaveMenuProps)) return GLDI_NOTIFICATION_LET_PASS;
-	if (!gldi_object_is_manager_child (GLDI_OBJECT(actor), &myWayfireWindowObjectMgr)) return GLDI_NOTIFICATION_LET_PASS;
+	cd_return_val_if_fail (IS_WAYFIRE_WINDOW_ACTOR (actor), GLDI_NOTIFICATION_LET_PASS);
 	
 	GldiWfWindowActor *wfactor = (GldiWfWindowActor*)actor;
 	uint32_t old_id = wfactor->view_id;
@@ -635,9 +633,8 @@ static void _add_existing_actor (gpointer ptr, G_GNUC_UNUSED gpointer data)
 	if (actor->bDisplayed) _wf_on_window_created (NULL, actor);
 }
 
-static void _init_window_maping (void)
+static void _init_window_mapping (void)
 {
-	if (! (s_bCanAbove || s_bCanSticky || s_bHaveMenuProps)) return;
 	if (s_bWatchWMEvents) return; // already started
 	
 	s_pActorMap = g_hash_table_new (NULL, NULL);
@@ -1148,7 +1145,7 @@ static void _process_view (const gchar *event, const struct json_object *view)
 
 static gboolean _dock_is_same_output (const GldiWindowActor *actor, const CairoDock *pDock)
 {
-	if (!gldi_object_is_manager_child (GLDI_OBJECT(actor), &myWayfireWindowObjectMgr)) return FALSE;
+	cd_return_val_if_fail (IS_WAYFIRE_WINDOW_ACTOR (actor), GLDI_NOTIFICATION_LET_PASS);
 	
 	GldiWfWindowActor *wfactor = (GldiWfWindowActor*)actor;
 	uint32_t dock_output = GPOINTER_TO_UINT (pDock->pVisibilityData);
@@ -1458,12 +1455,9 @@ gboolean cd_init_wayfire_backend (struct wl_registry *registry) {
 				
 				if (s_bCanAbove) wmb.set_above = _set_above;
 				if (s_bCanSticky) wmb.set_sticky = _set_sticky;
-				if (s_bCanAbove || s_bCanSticky)
-				{
-					wmb.is_above_or_below = _is_above_or_below;
-					_init_window_maping ();
-				}
+				if (s_bCanAbove || s_bCanSticky) wmb.is_above_or_below = _is_above_or_below;
 				if (s_bCanMoveWorkspace) wmb.move_to_viewport_abs = _move_to_workspace;
+				_init_window_mapping ();
 				_init_appid_tracking ();
 				wmb.get_supported_actions = _get_supported_actions;
 				wmb.is_same_output = _dock_is_same_output;
