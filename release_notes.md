@@ -2,6 +2,20 @@
 
 The purpose of this document is to collect future release notes during development. The last entry will typically be the current, unreleased development version.
 
+
+## 3.8.0 (unreleased)
+
+Main changes:
+
+ - Support tracking window positions on Wayfire (in the Switcher applet).
+
+Breaking changes, known issues:
+
+ - On Wayfire, tracking window overlaps now requires setting `workarounds.app_id_mode = full` in
+   Wayfire's config (in `wayfire.ini` or in WCM). See [here](https://github.com/WayfireWM/wayfire/wiki/Configuration#workaroundsapp_id_mode)
+   or [here](https://github.com/Cairo-Dock/cairo-dock-core/wiki/Tips-&-tricks#additional-window-states) for more information.
+ - On Wayfire, tracking workspaces only works with a single output. If you have multiple outputs, the switcher applet will likely be wrong.
+
 ## 3.7.0
 
 Main changes:
