@@ -96,7 +96,7 @@ typedef enum {
 
 
 // Helper function to signal failure and free one element of the queue
-void _cb_fail (gpointer data)
+static void _cb_fail (gpointer data)
 {
 	if (data)
 	{
@@ -113,7 +113,7 @@ void _cb_fail (gpointer data)
 	}
 }
 
-void _handle_broken_socket (void)
+static void _handle_broken_socket (void)
 {
 	if (s_sidIO) g_source_remove (s_sidIO); // will close the socket and free s_pIOChannel as well
 	s_sidIO = 0;
@@ -677,7 +677,7 @@ static void _get_supported_actions (gboolean *bCanFullscreen, gboolean *bCanStic
 	if (bCanAbove) *bCanAbove = s_bCanAbove && s_bWatchWMEvents;
 }
 
-void gldi_wf_set_sticky (GldiWindowActor *actor, gboolean bSticky)
+static void _set_sticky (GldiWindowActor *actor, gboolean bSticky)
 {
 	if (! (s_bCanSticky && s_bWatchWMEvents)) return;
 	GldiWfWindowActor *wactor = (GldiWfWindowActor*)actor;
@@ -714,7 +714,7 @@ static void _set_above_cb (gboolean bSuccess, gpointer ptr)
 	g_free (ptr);
 }
 
-void gldi_wf_set_above (GldiWindowActor *actor, gboolean bAbove)
+static void _set_above (GldiWindowActor *actor, gboolean bAbove)
 {
 	if (! (s_bCanAbove && s_bWatchWMEvents)) return;
 	GldiWfWindowActor *wactor = (GldiWfWindowActor*)actor;
@@ -739,7 +739,7 @@ void gldi_wf_set_above (GldiWindowActor *actor, gboolean bAbove)
 	json_object_put (obj);
 }
 
-void gldi_wf_is_above_or_below (GldiWindowActor *actor, gboolean *bIsAbove, gboolean *bIsBelow)
+static void _is_above_or_below (GldiWindowActor *actor, gboolean *bIsAbove, gboolean *bIsBelow)
 {
 	if (bIsBelow) *bIsBelow = FALSE;
 	if (bIsAbove)
@@ -1146,7 +1146,7 @@ static void _process_view (const gchar *event, const struct json_object *view)
 	}
 }
 
-gboolean _dock_is_same_output (const GldiWindowActor *actor, const CairoDock *pDock)
+static gboolean _dock_is_same_output (const GldiWindowActor *actor, const CairoDock *pDock)
 {
 	if (!gldi_object_is_manager_child (GLDI_OBJECT(actor), &myWayfireWindowObjectMgr)) return FALSE;
 	
@@ -1456,11 +1456,11 @@ gboolean cd_init_wayfire_backend (struct wl_registry *registry) {
 					return FALSE;
 				}
 				
-				if (s_bCanAbove) wmb.set_above = gldi_wf_set_above;
-				if (s_bCanSticky) wmb.set_sticky = gldi_wf_set_sticky;
+				if (s_bCanAbove) wmb.set_above = _set_above;
+				if (s_bCanSticky) wmb.set_sticky = _set_sticky;
 				if (s_bCanAbove || s_bCanSticky)
 				{
-					wmb.is_above_or_below = gldi_wf_is_above_or_below;
+					wmb.is_above_or_below = _is_above_or_below;
 					_init_window_maping ();
 				}
 				if (s_bCanMoveWorkspace) wmb.move_to_viewport_abs = _move_to_workspace;
@@ -1500,6 +1500,7 @@ gboolean cd_init_wayfire_backend (struct wl_registry *registry) {
 #else // HAVE_JSON
 
 void cd_init_wayfire_backend (void) {
+	_init_appid_tracking (); // should still work
 	cd_message("Cairo-Dock was not built with Wayfire IPC support");
 }
 
