@@ -154,7 +154,7 @@ void gldi_object_register_notification (gpointer pObject, GldiNotificationType i
 	cd_return_if_fail (pObject != NULL);
 	// grab the notifications tab
 	GPtrArray *pNotificationsTab = GLDI_OBJECT(pObject)->pNotificationsTab;
-	if (!pNotificationsTab || pNotificationsTab->len < iNotifType)
+	if (!pNotificationsTab || pNotificationsTab->len <= iNotifType)
 	{
 		cd_warning ("someone tried to register to an inexisting notification (%d) on an object of type '%s'", iNotifType, gldi_object_get_type(pObject));
 		return ;  // don't try to create/resize the notifications tab, since noone will emit this notification.
