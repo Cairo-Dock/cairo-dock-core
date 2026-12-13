@@ -1479,8 +1479,6 @@ gboolean cd_init_wayfire_backend (struct wl_registry *registry) {
 				if (s_bCanSticky) wmb.set_sticky = _set_sticky;
 				if (s_bCanAbove || s_bCanSticky) wmb.is_above_or_below = _is_above_or_below;
 				if (s_bCanMoveWorkspace) wmb.move_to_viewport_abs = _move_to_workspace;
-				_init_window_mapping ();
-				_init_appid_tracking ();
 				wmb.get_supported_actions = _get_supported_actions;
 				wmb.is_same_output = _dock_is_same_output;
 				wmb.flags = GINT_TO_POINTER (GLDI_WM_HAVE_WINDOW_GEOMETRY | GLDI_WM_HAVE_WORKSPACES | GLDI_WM_INDEPENDENT_OUTPUTS);
@@ -1500,6 +1498,9 @@ gboolean cd_init_wayfire_backend (struct wl_registry *registry) {
 				gldi_object_install_notifications (&myWayfireWindowObjectMgr, NB_NOTIFICATIONS_WAYFIRE_WINDOW_MANAGER);
 				// parent object
 				gldi_object_set_manager (GLDI_OBJECT (&myWayfireWindowObjectMgr), &myWaylandWMObjectMgr);
+				
+				_init_window_mapping ();
+				_init_appid_tracking ();
 			}
 			
 			if (any_found) gldi_desktop_manager_register_backend (&p, "Wayfire");
