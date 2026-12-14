@@ -443,7 +443,8 @@ static void _draw_flat_separator_opengl (Icon *icon, CairoDock *pDock, G_GNUC_UN
 	}
 	else
 	{
-		glTranslatef (icon->fDrawY + fSizeY/2, pDock->container.iWidth - (icon->fDrawX + fSizeX/2), 0.);
+		glTranslatef (icon->fDrawY + (pDock->container.bDirectionUp ? icon->fHeight * icon->fScale - fSizeY/2 : fSizeY/2),
+			pDock->container.iWidth - (icon->fDrawX + fSizeX/2), 0.);
 		glBegin(GL_LINES);
 		glVertex3f(-.5*fSizeY, 0., 0.);
 		glVertex3f( .5*fSizeY, 0., 0.);
