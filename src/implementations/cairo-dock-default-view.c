@@ -101,7 +101,7 @@ static void cd_calculate_max_dock_size_default (CairoDock *pDock)
 }
 
 
-static void _draw_flat_separator (Icon *icon, G_GNUC_UNUSED CairoDock *pDock, cairo_t *pCairoContext, G_GNUC_UNUSED double fDockMagnitude)
+static void _draw_flat_separator (Icon *icon, CairoDock *pDock, cairo_t *pCairoContext, G_GNUC_UNUSED double fDockMagnitude)
 {
 	double fSizeX = icon->fWidth * icon->fScale, fSizeY = icon->fHeight;
 	cairo_set_operator (pCairoContext, CAIRO_OPERATOR_OVER);
@@ -110,9 +110,18 @@ static void _draw_flat_separator (Icon *icon, G_GNUC_UNUSED CairoDock *pDock, ca
 		gldi_style_colors_set_separator_color (pCairoContext);
 	else
 		gldi_color_set_cairo (pCairoContext, &myIconsParam.fSeparatorColor);
-	cairo_move_to (pCairoContext, icon->fDrawX + .5 * fSizeX, icon->fDrawY + (pDock->container.bDirectionUp ? icon->fHeight * icon->fScale - fSizeY : 0));
+	
 	cairo_set_line_width (pCairoContext, myDocksParam.iDockLineWidth);
-	cairo_rel_line_to (pCairoContext, 0., fSizeY);
+	if (pDock->container.bIsHorizontal)
+	{
+		cairo_move_to (pCairoContext, icon->fDrawX + .5 * fSizeX, icon->fDrawY + (pDock->container.bDirectionUp ? icon->fHeight * icon->fScale - fSizeY : 0));
+		cairo_rel_line_to (pCairoContext, 0., fSizeY);
+	}
+	else
+	{
+		cairo_move_to (pCairoContext, icon->fDrawY + (pDock->container.bDirectionUp ? icon->fHeight * icon->fScale - fSizeY : 0), icon->fDrawX + .5 * fSizeX);
+		cairo_rel_line_to (pCairoContext, fSizeY, 0.);
+	}
 	cairo_stroke (pCairoContext);
 }
 
@@ -417,7 +426,8 @@ static void _draw_flat_separator_opengl (Icon *icon, CairoDock *pDock, G_GNUC_UN
 	}
 	else
 	{
-		glTranslatef (icon->fDrawY + fSizeY/2, pDock->container.iWidth - (icon->fDrawX + fSizeX/2), 0.);
+		glTranslatef (icon->fDrawY + (pDock->container.bDirectionUp ? icon->fHeight * icon->fScale - fSizeY/2 : fSizeY/2),
+			pDock->container.iWidth - (icon->fDrawX + fSizeX/2), 0.);
 		glBegin(GL_LINES);
 		glVertex3f(-.5*fSizeY, 0., 0.);
 		glVertex3f( .5*fSizeY, 0., 0.);
