@@ -450,11 +450,7 @@ void cairo_dock_apply_image_buffer_texture_with_limit (const CairoDockImageBuffe
 
 // to draw on image buffers
 static GLuint s_iFboId = 0;
-static gboolean s_bRedirected = FALSE;
 static gboolean s_bOffscreen = FALSE; // whether we are rendering with an "offscreen" context
-static GLuint s_iRedirectedTexture = 0;
-static gint s_iRedirectWidth = 0;
-static gint s_iRedirectHeight = 0;
 
 void cairo_dock_create_icon_fbo (void)  // it has been found that you get a speed boost if your textures is the same size and you use 1 FBO for them. => c'est le cas general dans le dock. Du coup on est gagnant a ne faire qu'un seul FBO pour toutes les icones.
 {
@@ -463,10 +459,6 @@ void cairo_dock_create_icon_fbo (void)  // it has been found that you get a spee
 	cd_return_if_fail (s_iFboId == 0);
 	
 	glGenFramebuffersEXT(1, &s_iFboId);
-	
-	s_iRedirectWidth = myIconsParam.iIconWidth * (1 + myIconsParam.fAmplitude);  // use a common size (it can be any size, but we'll often use it to draw on icons, so this choice will often avoid a glScale).
-	s_iRedirectHeight = myIconsParam.iIconHeight * (1 + myIconsParam.fAmplitude);
-	s_iRedirectedTexture = cairo_dock_create_texture_from_raw_data (NULL, s_iRedirectWidth, s_iRedirectHeight);
 }
 
 void cairo_dock_destroy_icon_fbo (void)
@@ -475,15 +467,17 @@ void cairo_dock_destroy_icon_fbo (void)
 		return;
 	glDeleteFramebuffersEXT (1, &s_iFboId);
 	s_iFboId = 0;
-	
-	_cairo_dock_delete_texture (s_iRedirectedTexture);
-	s_iRedirectedTexture = 0;
 }
 
 
 cairo_t *cairo_dock_begin_draw_image_buffer_cairo (CairoDockImageBuffer *pImage, gint iRenderingMode, cairo_t *pCairoContext)
 {
 	cd_return_val_if_fail (pImage->pSurface != NULL, NULL);
+	if (iRenderingMode < 0 || iRenderingMode > 1)
+	{
+		cd_critical ("Unsupported rendering mode!");
+		return NULL;
+	}
 	cairo_t *ctx = pCairoContext;
 	if (! ctx)
 	{
@@ -505,6 +499,13 @@ void cairo_dock_end_draw_image_buffer_cairo (CairoDockImageBuffer *pImage)
 
 gboolean cairo_dock_begin_draw_image_buffer_opengl_full (CairoDockImageBuffer *pImage, GldiContainer *pContainer, gint iRenderingMode, int scale)
 {
+	cd_return_val_if_fail (pImage->iTexture != 0, FALSE);
+	if (iRenderingMode < 0 || iRenderingMode > 1)
+	{
+		cd_critical ("Unsupported rendering mode!");
+		return FALSE;
+	}
+	
 	int iWidth, iHeight;
 	// cd_debug ("container: %p (realized: %d, size: %dx%d), image size: %dx%d",
 	// 	pContainer, pContainer? gtk_widget_get_realized (pContainer->pWidget) : 0,
@@ -545,11 +546,10 @@ gboolean cairo_dock_begin_draw_image_buffer_opengl_full (CairoDockImageBuffer *p
 		iWidth = pImage->iWidth, iHeight = pImage->iHeight;
 		
 		glBindFramebufferEXT (GL_FRAMEBUFFER_EXT, s_iFboId);  // we redirect on our FBO.
-		s_bRedirected = (iRenderingMode == 2);
 		glFramebufferTexture2DEXT (GL_FRAMEBUFFER_EXT,
 			GL_COLOR_ATTACHMENT0_EXT,
 			GL_TEXTURE_2D,
-			s_bRedirected ? s_iRedirectedTexture : pImage->iTexture,
+			pImage->iTexture,
 			0);  // attach the texture to FBO color attachment point.
 		
 		GLenum status = glCheckFramebufferStatusEXT (GL_FRAMEBUFFER_EXT);
@@ -613,18 +613,8 @@ gboolean cairo_dock_begin_draw_image_buffer_opengl_full (CairoDockImageBuffer *p
 	glMatrixMode (GL_MODELVIEW);
 	glLoadIdentity ();
 	glScalef (scale, scale, 1.f);
-	
-	if (s_bRedirected)  // adapt to the size of the redirected texture
-	{
-		glScalef ((double)s_iRedirectWidth/iWidth, (double)s_iRedirectHeight/iHeight, 1.);  // no need to revert the y-axis, since we'll apply the redirected texture on the image's texture, which will invert it.
-		glTranslatef (iWidth/2, iHeight/2, - iHeight/2);  // translate to the middle of the drawing space.
-	}
-	else
-	{
-		glScalef (1., -1., 1.);  // revert y-axis since texture are drawn reversed
-		glTranslatef (iWidth/2, -iHeight/2, - iHeight/2);  // translate to the middle of the drawing space.
-	}
-	
+	glScalef (1., -1., 1.);  // revert y-axis since texture are drawn reversed
+	glTranslatef (iWidth/2, -iHeight/2, - iHeight/2);  // translate to the middle of the drawing space.
 	glColor4f (1., 1., 1., 1.);
 	
 	return TRUE;
@@ -661,26 +651,6 @@ void cairo_dock_end_draw_image_buffer_opengl (CairoDockImageBuffer *pImage, Gldi
 	}
 	else if (s_iFboId != 0)
 	{
-		if (s_bRedirected)  // copy in our texture
-		{
-			glFramebufferTexture2DEXT (GL_FRAMEBUFFER_EXT,
-				GL_COLOR_ATTACHMENT0_EXT,
-				GL_TEXTURE_2D,
-				pImage->iTexture,
-				0);  // now we draw in icon's texture.
-			_cairo_dock_enable_texture ();
-			_cairo_dock_set_blend_source ();
-			
-			int iWidth, iHeight;  // texture' size
-			iWidth = pImage->iWidth, iHeight = pImage->iHeight;
-			
-			glLoadIdentity ();
-			glTranslatef (iWidth/2, iHeight/2, - iHeight/2);
-			_cairo_dock_apply_texture_at_size_with_alpha (s_iRedirectedTexture, iWidth, iHeight, 1.);
-			
-			_cairo_dock_disable_texture ();
-			s_bRedirected = FALSE;
-		}
 		glBindFramebufferEXT(GL_FRAMEBUFFER_EXT, 0);  // switch back to window-system-provided framebuffer
 		glFramebufferTexture2DEXT (GL_FRAMEBUFFER_EXT,
 			GL_COLOR_ATTACHMENT0_EXT,
