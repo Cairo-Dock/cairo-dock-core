@@ -1038,8 +1038,8 @@ static void reset_object (GldiObject *obj)
 	if (icon->pAppInfo) gldi_object_unref (GLDI_OBJECT (icon->pAppInfo));
 	
 	cairo_dock_unload_image_buffer (&icon->image);
-	
 	cairo_dock_unload_image_buffer (&icon->label);
+	cairo_dock_unload_image_buffer (&icon->original_image);
 	
 	cairo_dock_destroy_icon_overlays (icon);
 }
