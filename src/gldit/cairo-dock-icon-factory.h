@@ -137,6 +137,9 @@ struct _Icon {
 	gint iAllocatedWidth, iAllocatedHeight;  // buffer image size actually allocated (surface/texture size)
 	CairoDockImageBuffer image; // the image of the icon
 	CairoDockImageBuffer label; // the label above the icon
+	// original icon image, saved by implementations that put a transformed version in image;
+	// currently used by the applications-manager for minimized apps
+	CairoDockImageBuffer original_image;
 	GList *pOverlays;  // a list of CairoOverlay
 	CairoDataRenderer *pDataRenderer;
 	CairoDockTransition *pTransition;

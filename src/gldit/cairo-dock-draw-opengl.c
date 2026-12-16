@@ -849,8 +849,11 @@ void cairo_dock_draw_icon_texture (Icon *pIcon, GldiContainer *pContainer)
 		pIcon->fAlpha);
 }
 
-static inline void  _draw_icon_bent_backwards (Icon *pIcon, GldiContainer *pContainer, GLuint iOriginalTexture, double f)
+static inline void _draw_icon_bent_backwards (Icon *pIcon, GldiContainer *pContainer, double f)
 {
+	GLuint iOriginalTexture = pIcon->original_image.iTexture;
+	cd_return_if_fail (iOriginalTexture != 0);
+	
 	gldi_gl_container_set_perspective_view_for_icon (pIcon);
 	
 	int iWidth, iHeight;
@@ -879,41 +882,42 @@ static gboolean _transition_step (Icon *pIcon, gpointer data)
 	if (pDock == NULL)
 		return FALSE;
 	
-	GLuint iOriginalTexture = GPOINTER_TO_INT (data);
 	double f = cairo_dock_get_transition_fraction (pIcon);
 	if (!pIcon->pAppli->bIsHidden)
 		f = 1 - f;
 	
-	_draw_icon_bent_backwards (pIcon, CAIRO_CONTAINER (pDock), iOriginalTexture, f);
+	_draw_icon_bent_backwards (pIcon, CAIRO_CONTAINER (pDock), f);
 	return TRUE;
 }
-static void _free_transition_data (gpointer data)
+static void _maybe_reset_icon_image (gpointer data)
 {
-	GLuint iOriginalTexture = GPOINTER_TO_INT (data);
-	_cairo_dock_delete_texture (iOriginalTexture);
+	Icon *pIcon = (Icon*)data;
+	if (! pIcon->pAppli->bIsHidden)
+	{
+		cd_return_if_fail (pIcon->original_image.pSurface != NULL);
+		
+		cairo_dock_unload_image_buffer (&pIcon->image);
+		pIcon->image = pIcon->original_image;
+		memset (&pIcon->original_image, 0, sizeof (CairoDockImageBuffer));
+		cairo_dock_redraw_icon (pIcon);
+	}
 }
 void cairo_dock_draw_hidden_appli_icon (Icon *pIcon, GldiContainer *pContainer, gboolean bStateChanged)
 {
+	if (!pIcon->original_image.pSurface)
+	{
+		// save the original icon image
+		pIcon->original_image = pIcon->image;
+		memset (&pIcon->image, 0, sizeof (CairoDockImageBuffer));
+		
+		// create a new blank image
+		cairo_surface_t *pSurface = cairo_dock_create_blank_surface (pIcon->original_image.iWidth, pIcon->original_image.iHeight);
+		cairo_dock_load_image_buffer_from_surface (&pIcon->image, pSurface, pIcon->original_image.iWidth, pIcon->original_image.iHeight);
+	}
+	
 	if (bStateChanged)
 	{
 		cairo_dock_remove_transition_on_icon (pIcon);
-		
-		GLuint iOriginalTexture;
-		if (pIcon->pAppli->bIsHidden)
-		{
-			iOriginalTexture = pIcon->image.iTexture;
-			pIcon->image.iTexture = cairo_dock_create_texture_from_surface (pIcon->image.pSurface);
-			/// Using FBOs copies the texture data (pixels) within VRAM only:
-			/// - setup & bind FBO
-			/// - setup destination texture (using glTexImage() w/ pixels = 0)
-			/// - add (blank but sized) destination texture as color attachment
-			/// - bind source texture to texture target
-			/// - draw quad w/ glTexCoors describing src area, projection/modelview matrices & glVertexes describing dst area
-		}
-		else
-		{
-			iOriginalTexture = cairo_dock_create_texture_from_surface (pIcon->image.pSurface);
-		}
 		
 		cairo_dock_set_transition_on_icon (pIcon, pContainer,
 			(CairoDockTransitionRenderFunc) NULL,
@@ -921,14 +925,15 @@ void cairo_dock_draw_hidden_appli_icon (Icon *pIcon, GldiContainer *pContainer, 
 			TRUE,  // slow
 			500,  // ms
 			TRUE,  // remove when finished
-			GINT_TO_POINTER (iOriginalTexture),
-			_free_transition_data);
+			pIcon,
+			_maybe_reset_icon_image);
 	}
 	else if (pIcon->pAppli->bIsHidden)
 	{
-		if (!cairo_dock_begin_draw_icon (pIcon, 2))
+		if (!cairo_dock_begin_draw_icon (pIcon, 0))
 			return ;
-		_draw_icon_bent_backwards (pIcon, pContainer, pIcon->image.iTexture, 1.);
+		_draw_icon_bent_backwards (pIcon, pContainer, 1.);
 		cairo_dock_end_draw_icon (pIcon);
 	}
+	else cd_warning ("Called for non-hidden appli!");
 }

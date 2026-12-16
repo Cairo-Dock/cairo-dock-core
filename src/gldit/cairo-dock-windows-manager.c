@@ -542,6 +542,8 @@ static void reset_object (GldiObject *obj)
 		g_free (actor->pDBusProps->cGTKAppID);
 		g_free (actor->pDBusProps);
 	}
+	
+	cairo_dock_unload_image_buffer (&actor->thumbnail_image);
 }
 
 void gldi_register_windows_manager (void)

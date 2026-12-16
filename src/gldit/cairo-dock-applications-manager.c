@@ -41,7 +41,8 @@
 #include "cairo-dock-dock-manager.h"
 #include "cairo-dock-desktop-manager.h"  // NOTIFICATION_DESKTOP_CHANGED
 #include "cairo-dock-class-manager-priv.h"
-#include "cairo-dock-draw-opengl.h"  // cairo_dock_create_texture_from_surface
+#include "cairo-dock-draw.h"  // cairo_dock_erase_cairo_context
+#include "cairo-dock-draw-opengl.h"  // cairo_dock_create_texture_from_surface + cairo_dock_draw_hidden_appli_icon
 #include "cairo-dock-keyfile-utilities.h"  // cairo_dock_open_key_file
 #include "cairo-dock-windows-manager-priv.h"
 #include "cairo-dock-overlay.h"  // cairo_dock_print_overlay_on_icon
@@ -58,6 +59,7 @@ GldiObjectManager myAppliIconObjectMgr;
 // dependencies
 extern CairoDock *g_pMainDock;
 extern gboolean g_bUseOpenGL;
+extern GldiContainer *g_pPrimaryContainer;
 //extern int g_iDamageEvent;
 
 // private
@@ -82,6 +84,30 @@ static Icon *_get_appli_icon (GldiWindowActor *actor)
 }
 
 
+static void _grab_thumbnail_surface (Icon *icon);
+static void _render_icon_thumbnail (Icon *icon);
+
+static int _get_icon_render_scale (Icon *icon)
+{
+	GldiContainer *pContainer = cairo_dock_get_icon_container (icon);
+	GdkWindow *gdkwindow = pContainer ? gldi_container_get_gdk_window (pContainer) : NULL;
+	if (gdkwindow) return gdk_window_get_scale_factor (gdkwindow);
+	else
+	{
+		if (pContainer && CAIRO_DOCK_IS_DOCK (pContainer))
+		{
+			CairoDock *pDock = CAIRO_DOCK (pContainer);
+			if (pDock->iScaleFactor) return pDock->iScaleFactor;
+		}
+		
+		if (g_pPrimaryContainer) gdkwindow = gldi_container_get_gdk_window (g_pPrimaryContainer);
+		if (gdkwindow) return gdk_window_get_scale_factor (gdkwindow);
+	}
+	return 1;
+}
+
+static void _create_appli_icon (GldiWindowActor *actor, gpointer ptr);
+
   ///////////////
  // Callbacks //
 ///////////////
@@ -92,17 +118,7 @@ static gboolean _on_window_created (G_GNUC_UNUSED gpointer data, GldiWindowActor
 	Icon *pIcon = _get_appli_icon (actor);
 	cd_return_val_if_fail (pIcon == NULL, GLDI_NOTIFICATION_LET_PASS);
 	
-	// create an appli-icon
-	pIcon = cairo_dock_create_icon_from_window (actor);
-	if (pIcon != NULL)
-	{
-		// insert into the dock
-		if (myTaskbarParam.bShowAppli)
-		{
-			cd_message (" insertion de %s ...", pIcon->cName);
-			gldi_appli_icon_insert_in_dock (pIcon, g_pMainDock, CAIRO_DOCK_ANIMATE_ICON);
-		}
-	}
+	_create_appli_icon (actor, GUINT_TO_POINTER (1));
 	
 	return GLDI_NOTIFICATION_LET_PASS;
 }
@@ -293,7 +309,19 @@ static gboolean _on_window_state_changed (G_GNUC_UNUSED gpointer data, GldiWindo
 		if (myTaskbarParam.iMinimizedWindowRenderType == 1 && (pParentDock != NULL || myTaskbarParam.bHideVisibleApplis))
 		{
 			// on redessine avec ou sans la miniature, suivant le nouvel etat.
-			cairo_dock_load_icon_image (icon, CAIRO_CONTAINER (pParentDock));
+			if (actor->bIsHidden)
+			{
+				_grab_thumbnail_surface (icon);
+				_render_icon_thumbnail (icon);
+			}
+			else if (icon->original_image.pSurface)
+			{
+				// reset original image
+				cairo_dock_unload_image_buffer (&icon->image);
+				icon->image = icon->original_image;
+				memset (&icon->original_image, 0, sizeof (CairoDockImageBuffer));
+			}
+			
 			if (pParentDock)
 			{
 				cairo_dock_redraw_icon (icon);
@@ -476,18 +504,27 @@ static void cairo_dock_unregister_appli (Icon *icon)
 	}
 }
 
-static void _create_appli_icon (GldiWindowActor *actor, CairoDock *pDock)
+static void _create_appli_icon (GldiWindowActor *actor, gpointer ptr)
 {
+	guint bAnimate = GPOINTER_TO_UINT (ptr);
+	
+	// create an appli-icon
 	Icon *pIcon = cairo_dock_create_icon_from_window (actor);
 	if (pIcon != NULL)
 	{
-		if (myTaskbarParam.bShowAppli && pDock)
+		// insert into the dock
+		CairoDock *pParentDock = NULL;
+		if (myTaskbarParam.bShowAppli && g_pMainDock)
 		{
-			gldi_appli_icon_insert_in_dock (pIcon, g_pMainDock, ! CAIRO_DOCK_ANIMATE_ICON);
+			cd_message (" insertion de %s ...", pIcon->cName);
+			pParentDock = gldi_appli_icon_insert_in_dock (pIcon, g_pMainDock, bAnimate);
 		}
+		
+		if (myTaskbarParam.iMinimizedWindowRenderType == 1 && actor->bIsHidden && pParentDock)
+			_grab_thumbnail_surface (pIcon);
 	}
 }
-void cairo_dock_start_applications_manager (CairoDock *pDock)
+void cairo_dock_start_applications_manager (G_GNUC_UNUSED CairoDock *pDock)
 {
 	cd_return_if_fail (!s_bAppliManagerIsRunning);
 	
@@ -495,7 +532,7 @@ void cairo_dock_start_applications_manager (CairoDock *pDock)
 	cairo_dock_set_group_exceptions (myTaskbarParam.cGroupException);
 	
 	// create an appli-icon for each window.
-	gldi_windows_foreach (FALSE, (GFunc)_create_appli_icon, pDock);  // ordered by creation date; this allows us to set the correct age to the icon, which is constant. On the next updates, the z-order (which is dynamic) will be set.
+	gldi_windows_foreach (FALSE, (GFunc)_create_appli_icon, GUINT_TO_POINTER (0));  // ordered by creation date; this allows us to set the correct age to the icon, which is constant. On the next updates, the z-order (which is dynamic) will be set.
 	
 	s_bAppliManagerIsRunning = TRUE;
 }
@@ -624,6 +661,143 @@ void cairo_dock_set_icons_geometry_for_window_manager (CairoDock *pDock)
  // Applis manager : icons //
 ////////////////////////////
 
+
+static gboolean _copy_texture_to_image_buffer (CairoDockImageBuffer *pImage, guint iTexWidth, guint iTexHeight,
+	guint iScale, GLuint iTexture)
+{
+	if (!cairo_dock_begin_draw_image_buffer_opengl_full (pImage, NULL, 0, iScale)) // NULL: no container, render in a surfaceless GL context
+	{
+		cd_warning ("Cannot render to texture");
+		return FALSE;
+	}
+	else
+	{
+		int iWidth = pImage->iTexWidth;
+		int iHeight = pImage->iTexHeight;
+		
+		// note: iTexWidth > 0 and iTexHeight > 0 if we got a valid texture
+		double sw = ((double)iWidth) / (iTexWidth * iScale);
+		double sh = ((double)iHeight) / (iTexHeight * iScale);
+		
+		int w, h;
+		if (sw < sh)
+		{
+			w = iWidth / iScale;
+			h = sw * iTexHeight;
+		}
+		else
+		{
+			w = sh * iTexWidth;
+			h = iHeight / iScale;
+		}
+		
+		_cairo_dock_enable_texture ();
+		_cairo_dock_set_blend_pbuffer ();
+		_cairo_dock_apply_texture_at_size (iTexture, w, h);
+		_cairo_dock_disable_texture ();
+		cairo_dock_end_draw_image_buffer_opengl (pImage, NULL); // NULL: no container
+	}
+	return TRUE;
+}
+
+static void _grab_thumbnail_surface (Icon *icon)
+{
+	GldiWindowActor *pAppli = icon->pAppli;
+	cairo_dock_unload_image_buffer (&pAppli->thumbnail_image);
+	
+	int iWidth = cairo_dock_icon_get_allocated_width (icon);
+	int iHeight = cairo_dock_icon_get_allocated_height (icon);
+	if (iWidth <= 0 || iHeight <= 0) return;
+	guint iScale = _get_icon_render_scale (icon);
+	
+	// create the thumbnail (window preview).
+	if (g_bUseOpenGL)  // in OpenGL, we should be able to use the texture-from-pixmap mechanism
+	{
+		int iTexWidth, iTexHeight;
+		GLuint iTexture = gldi_window_get_texture (pAppli, &iTexWidth, &iTexHeight);
+		if (iTexture)
+		{
+			pAppli->thumbnail_image.iWidth = iWidth;
+			pAppli->thumbnail_image.iHeight = iHeight;
+			pAppli->thumbnail_image.iTexture = cairo_dock_create_texture_from_raw_data (NULL, iWidth * iScale, iHeight * iScale);
+			pAppli->thumbnail_image.iTexWidth = iWidth * iScale;
+			pAppli->thumbnail_image.iTexHeight = iHeight * iScale;
+			
+			if (!pAppli->thumbnail_image.iTexture) cd_warning ("Cannot create new icon texture");
+			else
+			{
+				if (!_copy_texture_to_image_buffer (&pAppli->thumbnail_image, iTexWidth, iTexHeight, iScale, iTexture))
+					cairo_dock_unload_image_buffer (&pAppli->thumbnail_image);
+			}
+			
+			_cairo_dock_delete_texture (iTexture);
+		}
+	}
+	if (!pAppli->thumbnail_image.iTexture) // if not opengl or didn't work, get the content of the pixmap from the X server.
+	{
+		pAppli->thumbnail_image.pSurface = gldi_window_get_thumbnail_surface (pAppli, iWidth, iHeight);
+		if (pAppli->thumbnail_image.pSurface)
+		{
+			pAppli->thumbnail_image.iWidth = iWidth;
+			pAppli->thumbnail_image.iHeight = iHeight;
+		}
+	}
+}
+
+
+static void _render_icon_thumbnail (Icon *icon)
+{
+	GldiWindowActor *pAppli = icon->pAppli;
+	if (!(pAppli->thumbnail_image.pSurface || pAppli->thumbnail_image.iTexture)) return;
+	
+	if (!icon->original_image.pSurface)
+	{
+		// save the original icon image
+		icon->original_image = icon->image;
+		memset (&icon->image, 0, sizeof (CairoDockImageBuffer));
+		
+		// create a new blank image
+		cairo_surface_t *pSurface = cairo_dock_create_blank_surface (icon->original_image.iWidth, icon->original_image.iHeight);
+		cairo_dock_load_image_buffer_from_surface (&icon->image, pSurface, icon->original_image.iWidth, icon->original_image.iHeight);
+	}
+	
+	gboolean bOpenGL = FALSE;
+	if (pAppli->thumbnail_image.iTexture && icon->original_image.iTexture)
+	{
+		// copy iThumbnailTexture to icon->image
+		bOpenGL = _copy_texture_to_image_buffer (&icon->image, icon->pAppli->thumbnail_image.iTexWidth,
+			icon->pAppli->thumbnail_image.iTexHeight, _get_icon_render_scale (icon), icon->pAppli->thumbnail_image.iTexture);
+	}
+	else if (pAppli->thumbnail_image.pSurface)
+	{
+		cairo_t *ctx = cairo_create (icon->image.pSurface);
+		cairo_dock_erase_cairo_context (ctx);
+		cairo_scale (ctx, (double) icon->image.iWidth / icon->pAppli->thumbnail_image.iWidth,
+			(double) icon->image.iHeight / icon->pAppli->thumbnail_image.iHeight);
+		cairo_set_source_surface (ctx, icon->pAppli->thumbnail_image.pSurface, 0, 0);
+		cairo_paint (ctx);
+		cairo_destroy (ctx);
+	}
+	else
+	{
+		cd_warning ("Cannot render thumbnail image on icon!");
+		icon->image = icon->original_image;
+		memset (&icon->original_image, 0, sizeof (CairoDockImageBuffer));
+		return;
+	}
+	
+	// draw the previous image as an emblem.
+	if (bOpenGL)
+	{
+		cairo_dock_print_overlay_on_icon_from_texture (icon, icon->original_image.iTexture, CAIRO_OVERLAY_LOWER_LEFT);
+	}
+	else
+	{
+		cairo_dock_print_overlay_on_icon_from_surface (icon, icon->original_image.pSurface, 0, 0, CAIRO_OVERLAY_LOWER_LEFT);
+	}
+}
+
+
 static void _load_appli (Icon *icon)
 {
 	if (cairo_dock_icon_is_being_removed (icon))
@@ -634,112 +808,47 @@ static void _load_appli (Icon *icon)
 	int iHeight = cairo_dock_icon_get_allocated_height (icon);
 	if (iWidth <= 0 || iHeight <= 0) return;
 	
-	// Note: pPrevSurface and iPrevTexture will be freed by the caller (cairo_dock_load_icon_image ())
-	cairo_surface_t *pPrevSurface = icon->image.pSurface;
-	GLuint iPrevTexture = icon->image.iTexture;
 	icon->image.pSurface = NULL;
 	icon->image.iTexture = 0;
+	cairo_dock_unload_image_buffer (&icon->original_image);
 	
-	// use the thumbnail in the case of a minimized window.
-	if (myTaskbarParam.iMinimizedWindowRenderType == 1 && icon->pAppli->bIsHidden)
+	// load the new icon
+	cairo_surface_t *pSurface = NULL;
+	// or use the class icon
+	if (myTaskbarParam.bOverWriteXIcons && ! cairo_dock_class_is_using_xicon (icon->cClass))
+		pSurface = cairo_dock_create_surface_from_class (icon->cClass, iWidth, iHeight);
+	// or use the X icon
+	if (pSurface == NULL)
+		pSurface = gldi_window_get_icon_surface (icon->pAppli, iWidth, iHeight);
+	// or use a default image
+	if (pSurface == NULL)  // some applis like xterm don't define any icon, set the default one.
 	{
-		// create the thumbnail (window preview).
-		if (g_bUseOpenGL)  // in OpenGL, we should be able to use the texture-from-pixmap mechanism
+		cd_debug ("%s (%p) doesn't define any icon, we set the default one.", icon->cName, icon->pAppli);
+		gchar *cIconPath = cairo_dock_search_image_s_path (CAIRO_DOCK_DEFAULT_APPLI_ICON_NAME);
+		if (cIconPath == NULL)  // image non trouvee.
 		{
-			int iTexWidth, iTexHeight;
-			GLuint iTexture = gldi_window_get_texture (icon->pAppli, &iTexWidth, &iTexHeight);
-			if (iTexture)
-			{
-				icon->image.iTexture = cairo_dock_create_texture_from_raw_data (NULL, iWidth, iHeight);
-				
-				if (! icon->image.iTexture) cd_warning ("Cannot create new icon texture");
-				else
-				{
-					if (! cairo_dock_begin_draw_icon (icon, 0))  // 0 <=> erase the current texture.
-					{
-						cd_warning ("Cannot render to icon texture");
-						_cairo_dock_delete_texture (icon->image.iTexture);
-						icon->image.iTexture = 0;
-					}
-					else
-					{
-						// note: iTexWidth > 0 and iTexHeight > 0 if we got a valid texture
-						double sw = ((double)iWidth) / iTexWidth;
-						double sh = ((double)iHeight) / iTexHeight;
-						
-						int w, h;
-						if (sw < sh)
-						{
-							w = iWidth;
-							h = sw * iTexHeight;
-						}
-						else
-						{
-							w = sh * iTexWidth;
-							h = iHeight;
-						}
-						
-						_cairo_dock_enable_texture ();
-						_cairo_dock_set_blend_pbuffer ();
-						_cairo_dock_apply_texture_at_size (iTexture, w, h);
-						_cairo_dock_disable_texture ();
-						cairo_dock_end_draw_icon (icon);
-					}
-				}
-				
-				_cairo_dock_delete_texture (iTexture);
-			}
+			cIconPath = g_strdup (GLDI_SHARE_DATA_DIR"/icons/"CAIRO_DOCK_DEFAULT_APPLI_ICON_NAME);
 		}
-		if (icon->image.iTexture == 0)  // if not opengl or didn't work, get the content of the pixmap from the X server.
-		{
-			cairo_surface_t *pThumbnailSurface = gldi_window_get_thumbnail_surface (icon->pAppli, iWidth, iHeight);
-			cairo_dock_load_image_buffer_from_surface (&icon->image, pThumbnailSurface, iWidth, iHeight);
-		}
-		// draw the previous image as an emblem.
-		if (icon->image.iTexture != 0 && iPrevTexture != 0)
-		{
-			cairo_dock_print_overlay_on_icon_from_texture (icon, iPrevTexture, CAIRO_OVERLAY_LOWER_LEFT);
-		}
-		else if (icon->image.pSurface != NULL && pPrevSurface != NULL)
-		{
-			cairo_dock_print_overlay_on_icon_from_surface (icon, pPrevSurface, 0, 0, CAIRO_OVERLAY_LOWER_LEFT);
-		}
+		pSurface = cairo_dock_create_surface_from_image_simple (cIconPath,
+			iWidth,
+			iHeight);
+		g_free (cIconPath);
 	}
-	
-	// in other cases (or if the preview couldn't be used)
-	if (icon->image.iTexture == 0 && icon->image.pSurface == NULL)
+	if (pSurface != NULL)
+		cairo_dock_load_image_buffer_from_surface (&icon->image, pSurface, iWidth, iHeight);
+
+	// special cases for minimized windows
+	if (icon->pAppli->bIsHidden)
 	{
-		cairo_surface_t *pSurface = NULL;
-		// or use the class icon
-		if (myTaskbarParam.bOverWriteXIcons && ! cairo_dock_class_is_using_xicon (icon->cClass))
-			pSurface = cairo_dock_create_surface_from_class (icon->cClass, iWidth, iHeight);
-		// or use the X icon
-		if (pSurface == NULL)
-			pSurface = gldi_window_get_icon_surface (icon->pAppli, iWidth, iHeight);
-		// or use a default image
-		if (pSurface == NULL)  // some applis like xterm don't define any icon, set the default one.
+		// draw the thumbnail
+		if (myTaskbarParam.iMinimizedWindowRenderType == 1) _render_icon_thumbnail (icon);
+		else if (myTaskbarParam.iMinimizedWindowRenderType == 2)
 		{
-			cd_debug ("%s (%p) doesn't define any icon, we set the default one.", icon->cName, icon->pAppli);
-			gchar *cIconPath = cairo_dock_search_image_s_path (CAIRO_DOCK_DEFAULT_APPLI_ICON_NAME);
-			if (cIconPath == NULL)  // image non trouvee.
-			{
-				cIconPath = g_strdup (GLDI_SHARE_DATA_DIR"/icons/"CAIRO_DOCK_DEFAULT_APPLI_ICON_NAME);
-			}
-			pSurface = cairo_dock_create_surface_from_image_simple (cIconPath,
-				iWidth,
-				iHeight);
-			g_free (cIconPath);
+			// bend the icon backwards
+			GldiContainer *pContainer = cairo_dock_get_icon_container (icon);
+			if (pContainer)
+				cairo_dock_draw_hidden_appli_icon (icon, pContainer, FALSE);
 		}
-		if (pSurface != NULL)
-			cairo_dock_load_image_buffer_from_surface (&icon->image, pSurface, iWidth, iHeight);
-	}
-	
-	// bent the icon in the case of a minimized window and if defined in the config.
-	if (icon->pAppli->bIsHidden && myTaskbarParam.iMinimizedWindowRenderType == 2)
-	{
-		GldiContainer *pContainer = cairo_dock_get_icon_container (icon);
-		if (pContainer)
-			cairo_dock_draw_hidden_appli_icon (icon, pContainer, FALSE);
 	}
 }
 
