@@ -486,6 +486,12 @@ static void _on_got_view_prop (wf_view_prop_cb_data *data, struct json_object *r
 						actor->pDBusProps->cKDEObjectPath = (value && *value) ? g_strdup (value) : NULL;
 						break;
 				}
+				if (actor == gldi_windows_get_active () &&
+					((actor->pDBusProps->cKDEServiceName && actor->pDBusProps->cKDEObjectPath) ||
+					 (actor->pDBusProps->cGTKBusName && actor->pDBusProps->cGTKMenuBarPath)))
+				{
+					gldi_object_notify (&myWindowObjectMgr, NOTIFICATION_WINDOW_ACTIVATED, actor);
+				}
 			}
 			else cd_warning ("No 'value' member in reply to get-view-property request");
 		}
