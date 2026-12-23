@@ -235,20 +235,13 @@ cairo_surface_t *gldi_window_get_icon_surface (GldiWindowActor *actor, int iWidt
 	return NULL;
 }
 
-cairo_surface_t *gldi_window_get_thumbnail_surface (GldiWindowActor *actor, int iWidth, int iHeight)
+void gldi_window_get_thumbnail_surface (GldiWindowActor *actor, gboolean bPreferOpenGL,
+	GCancellable *pCancel, GldiWindowThumbnailCallback pCB, gpointer user_data)
 {
-	cd_return_val_if_fail (actor != NULL, NULL);
+	cd_return_if_fail (actor != NULL && pCB != NULL);
 	if (s_backend.get_thumbnail_surface)
-		return s_backend.get_thumbnail_surface (actor, iWidth, iHeight);
-	return NULL;
-}
-
-GLuint gldi_window_get_texture (GldiWindowActor *actor, int *pWidth, int *pHeight)
-{
-	cd_return_val_if_fail (actor != NULL, 0);
-	if (s_backend.get_texture)
-		return s_backend.get_texture (actor, pWidth, pHeight);
-	return 0;
+		s_backend.get_thumbnail_surface (actor, bPreferOpenGL, pCancel, pCB, user_data);
+	else pCB (actor, NULL, user_data); // signal failure right now
 }
 
 GldiWindowActor *gldi_window_get_transient_for (GldiWindowActor *actor)
