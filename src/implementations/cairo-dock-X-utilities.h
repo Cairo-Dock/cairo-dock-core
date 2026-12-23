@@ -129,6 +129,8 @@ cairo_surface_t *cairo_dock_create_surface_from_xwindow (Window Xid, int iWidth,
 
 cairo_surface_t *cairo_dock_create_surface_from_xpixmap (Window XidWin, Pixmap Xid, int iWidth, int iHeight, gboolean bScale);
 
+cairo_surface_t *cairo_dock_wrap_xpixmap_cairo (Pixmap Xid, Visual *pVis);
+
 gboolean cairo_dock_get_xwindow_type (Window Xid, Window *pTransientFor);
 
 gboolean cairo_dock_xcomposite_is_available (void);
