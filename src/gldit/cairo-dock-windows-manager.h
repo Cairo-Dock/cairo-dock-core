@@ -93,7 +93,7 @@ struct _GldiWindowActor {
 	gboolean bIsSticky;
 	GldiWindowDBusProperties *pDBusProps; // DBus properties (if set, can be NULL)
 	CairoDockImageBuffer thumbnail_image;
-	gpointer reserved;
+	GCancellable *pCancelThumbnail; // cancellable for getting the thumbnail image
 	};
 
 

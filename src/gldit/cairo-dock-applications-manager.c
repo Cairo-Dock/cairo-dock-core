@@ -85,7 +85,6 @@ static Icon *_get_appli_icon (GldiWindowActor *actor)
 
 
 static void _grab_thumbnail_surface (Icon *icon);
-static void _render_icon_thumbnail (Icon *icon);
 
 static int _get_icon_render_scale (Icon *icon)
 {
@@ -151,6 +150,9 @@ static gboolean _on_window_destroyed (G_GNUC_UNUSED gpointer data, GldiWindowAct
 	
 	if (s_pCurrentActiveWindow == actor)
 		s_pCurrentActiveWindow = NULL;
+	
+	// cancel any ongoing operation for getting this window's thumbnail
+	if (actor->pCancelThumbnail) g_cancellable_cancel (actor->pCancelThumbnail); // we do not unref it, will be done in _on_got_thumbnail()
 	
 	return GLDI_NOTIFICATION_LET_PASS;
 }
@@ -309,11 +311,7 @@ static gboolean _on_window_state_changed (G_GNUC_UNUSED gpointer data, GldiWindo
 		if (myTaskbarParam.iMinimizedWindowRenderType == 1 && (pParentDock != NULL || myTaskbarParam.bHideVisibleApplis))
 		{
 			// on redessine avec ou sans la miniature, suivant le nouvel etat.
-			if (actor->bIsHidden)
-			{
-				_grab_thumbnail_surface (icon);
-				_render_icon_thumbnail (icon);
-			}
+			if (actor->bIsHidden) _grab_thumbnail_surface (icon);
 			else if (icon->original_image.pSurface)
 			{
 				// reset original image
@@ -700,47 +698,87 @@ static gboolean _copy_texture_to_image_buffer (CairoDockImageBuffer *pImage, gui
 	return TRUE;
 }
 
+static void _on_got_thumbnail (GldiWindowActor* actor, CairoDockImageBuffer *pImage, gpointer user_data);
+static void _render_icon_thumbnail (Icon *icon);
 static void _grab_thumbnail_surface (Icon *icon)
 {
 	GldiWindowActor *pAppli = icon->pAppli;
+	if (pAppli->pCancelThumbnail) return; // we are already in the process of getting a thumbnail
 	cairo_dock_unload_image_buffer (&pAppli->thumbnail_image);
 	
+	pAppli->pCancelThumbnail = g_cancellable_new ();
+	gldi_window_get_thumbnail_surface (pAppli, g_bUseOpenGL, pAppli->pCancelThumbnail, _on_got_thumbnail, NULL);
+}
+
+static void _on_got_thumbnail (GldiWindowActor* pAppli, CairoDockImageBuffer *pImage, G_GNUC_UNUSED gpointer user_data)
+{
+	if (pAppli->pCancelThumbnail) g_clear_object (&pAppli->pCancelThumbnail);
+	else cd_warning ("pCancelThumbnail == NULL");
+	
+	if (!pImage) return; // window closed or error
+	
+	if (!pAppli->bIsHidden || myTaskbarParam.iMinimizedWindowRenderType != 1) return; // we don't need it anymore
+	
+	Icon *icon = _get_appli_icon (pAppli);
+	if (!icon) return; // no icon anymore (could happen if settings changed?); should we still keep the image?
 	int iWidth = cairo_dock_icon_get_allocated_width (icon);
 	int iHeight = cairo_dock_icon_get_allocated_height (icon);
-	if (iWidth <= 0 || iHeight <= 0) return;
+	if (iWidth <= 0 || iHeight <= 0) return; // no need; or should we keep the image in case we need it later?
 	guint iScale = _get_icon_render_scale (icon);
 	
 	// create the thumbnail (window preview).
-	if (g_bUseOpenGL)  // in OpenGL, we should be able to use the texture-from-pixmap mechanism
+	if (pImage->iTexture) // we requested an OpenGL texture and got one
 	{
-		int iTexWidth, iTexHeight;
-		GLuint iTexture = gldi_window_get_texture (pAppli, &iTexWidth, &iTexHeight);
-		if (iTexture)
+		int iTexWidth = pImage->iTexWidth;
+		int iTexHeight = pImage->iTexHeight;
+		GLuint iTexture = pImage->iTexture;
+		
+		// scale and copy the texture
+		pAppli->thumbnail_image.iWidth = iWidth;
+		pAppli->thumbnail_image.iHeight = iHeight;
+		pAppli->thumbnail_image.iTexture = cairo_dock_create_texture_from_raw_data (NULL, iWidth * iScale, iHeight * iScale);
+		pAppli->thumbnail_image.iTexWidth = iWidth * iScale;
+		pAppli->thumbnail_image.iTexHeight = iHeight * iScale;
+		
+		if (!pAppli->thumbnail_image.iTexture) cd_warning ("Cannot create new icon texture");
+		else
 		{
-			pAppli->thumbnail_image.iWidth = iWidth;
-			pAppli->thumbnail_image.iHeight = iHeight;
-			pAppli->thumbnail_image.iTexture = cairo_dock_create_texture_from_raw_data (NULL, iWidth * iScale, iHeight * iScale);
-			pAppli->thumbnail_image.iTexWidth = iWidth * iScale;
-			pAppli->thumbnail_image.iTexHeight = iHeight * iScale;
-			
-			if (!pAppli->thumbnail_image.iTexture) cd_warning ("Cannot create new icon texture");
-			else
-			{
-				if (!_copy_texture_to_image_buffer (&pAppli->thumbnail_image, iTexWidth, iTexHeight, iScale, iTexture))
-					cairo_dock_unload_image_buffer (&pAppli->thumbnail_image);
-			}
-			
-			_cairo_dock_delete_texture (iTexture);
+			if (!_copy_texture_to_image_buffer (&pAppli->thumbnail_image, iTexWidth, iTexHeight, iScale, iTexture))
+				cairo_dock_unload_image_buffer (&pAppli->thumbnail_image);
 		}
 	}
-	if (!pAppli->thumbnail_image.iTexture) // if not opengl or didn't work, get the content of the pixmap from the X server.
+	else
 	{
-		pAppli->thumbnail_image.pSurface = gldi_window_get_thumbnail_surface (pAppli, iWidth, iHeight);
-		if (pAppli->thumbnail_image.pSurface)
+		// scale the cairo image to the correct size while keeping its aspect ratio (weirdly, we don't seem to have a function for this)
+		pAppli->thumbnail_image.pSurface = cairo_dock_create_blank_surface (iWidth, iHeight);
+		pAppli->thumbnail_image.iWidth = iWidth;
+		pAppli->thumbnail_image.iHeight = iHeight;
+		
+		// note: iTexWidth > 0 and iTexHeight > 0 if we got a valid texture
+		double sw = ((double)iWidth) / (pImage->iWidth);
+		double sh = ((double)iHeight) / (pImage->iHeight);
+		
+		int x = 0, y = 0;
+		if (sw < sh)
 		{
-			pAppli->thumbnail_image.iWidth = iWidth;
-			pAppli->thumbnail_image.iHeight = iHeight;
+			iHeight = sw * pImage->iHeight;
+			y = (pAppli->thumbnail_image.iHeight - iHeight) / 2;
 		}
+		else
+		{
+			iWidth = sh * pImage->iWidth;
+			x = (pAppli->thumbnail_image.iWidth - iWidth) / 2;
+		}
+		
+		cairo_t *ctx = cairo_create (pAppli->thumbnail_image.pSurface);
+		cairo_dock_apply_image_buffer_surface_at_size (pImage, ctx, iWidth, iHeight, x, y, 1.0);
+		cairo_destroy (ctx);
+	}
+	
+	if ((pAppli->thumbnail_image.iTexture || pAppli->thumbnail_image.pSurface) && icon->image.pSurface)
+	{
+		// if we already loaded an icon image, re-render (otherwise, this will be done from _load_appli() below)
+		_render_icon_thumbnail (icon);
 	}
 }
 
@@ -755,21 +793,25 @@ static void _render_icon_thumbnail (Icon *icon)
 		// save the original icon image
 		icon->original_image = icon->image;
 		memset (&icon->image, 0, sizeof (CairoDockImageBuffer));
-		
-		// create a new blank image
-		cairo_surface_t *pSurface = cairo_dock_create_blank_surface (icon->original_image.iWidth, icon->original_image.iHeight);
-		cairo_dock_load_image_buffer_from_surface (&icon->image, pSurface, icon->original_image.iWidth, icon->original_image.iHeight);
 	}
 	
 	gboolean bOpenGL = FALSE;
 	if (pAppli->thumbnail_image.iTexture && icon->original_image.iTexture)
 	{
+		// create a new blank image and texture
+		cairo_surface_t *pSurface = cairo_dock_create_blank_surface (icon->original_image.iWidth, icon->original_image.iHeight);
+		cairo_dock_load_image_buffer_from_surface (&icon->image, pSurface, icon->original_image.iWidth, icon->original_image.iHeight);
+		
 		// copy iThumbnailTexture to icon->image
 		bOpenGL = _copy_texture_to_image_buffer (&icon->image, icon->pAppli->thumbnail_image.iTexWidth,
 			icon->pAppli->thumbnail_image.iTexHeight, _get_icon_render_scale (icon), icon->pAppli->thumbnail_image.iTexture);
 	}
-	else if (pAppli->thumbnail_image.pSurface)
+	if (!bOpenGL && pAppli->thumbnail_image.pSurface)
 	{
+		icon->image.pSurface = cairo_dock_create_blank_surface (icon->original_image.iWidth, icon->original_image.iHeight);
+		icon->image.iWidth = icon->original_image.iWidth;
+		icon->image.iHeight = icon->original_image.iHeight;
+		
 		cairo_t *ctx = cairo_create (icon->image.pSurface);
 		cairo_dock_erase_cairo_context (ctx);
 		cairo_scale (ctx, (double) icon->image.iWidth / icon->pAppli->thumbnail_image.iWidth,
@@ -794,7 +836,9 @@ static void _render_icon_thumbnail (Icon *icon)
 	else
 	{
 		cairo_dock_print_overlay_on_icon_from_surface (icon, icon->original_image.pSurface, 0, 0, CAIRO_OVERLAY_LOWER_LEFT);
+		if (g_bUseOpenGL) cairo_dock_image_buffer_update_texture (&icon->image);
 	}
+	cairo_dock_redraw_icon (icon);
 }
 
 

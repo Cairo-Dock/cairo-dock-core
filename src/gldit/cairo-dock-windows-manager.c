@@ -537,6 +537,13 @@ static void reset_object (GldiObject *obj)
 	}
 	
 	cairo_dock_unload_image_buffer (&actor->thumbnail_image);
+	
+	if (actor->pCancelThumbnail)
+	{
+		cd_warning ("Pending thumbnail request for destroyed appli!");
+		g_cancellable_cancel (actor->pCancelThumbnail);
+		g_object_unref (actor->pCancelThumbnail);
+	}
 }
 
 void gldi_register_windows_manager (void)
