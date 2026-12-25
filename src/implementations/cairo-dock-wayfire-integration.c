@@ -1139,23 +1139,13 @@ static void _process_view (const gchar *event, const struct json_object *view)
 					cd_warning ("Cannot parse geometry for view %u", id);
 					return;
 				}
+								
+				pDock->pVisibilityData = GUINT_TO_POINTER (output_id); // always update output
+				if (rect.width == 0 || rect.height == 0) return; // initial state before having a valid window
 				
-				if (pDock->container.bIsHorizontal)
-				{
-					pDock->container.iWindowPositionX = rect.x;
-					pDock->container.iWindowPositionY = rect.y;
-					pDock->container.iWidth = rect.width;
-					pDock->container.iHeight = rect.height;
-				}
-				else
-				{
-					pDock->container.iWindowPositionX = rect.y;
-					pDock->container.iWindowPositionY = rect.x;
-					pDock->container.iWidth = rect.height;
-					pDock->container.iHeight = rect.width;
-				}
-				pDock->pVisibilityData = GUINT_TO_POINTER (output_id);
-				
+				rect.width = 0;  // we should not mess with the width / height got via
+				rect.height = 0; // real configure events
+				gldi_dock_configure_synthetic (pDock, &rect);
 				gldi_dock_visibility_refresh (pDock);
 			}
 		}
