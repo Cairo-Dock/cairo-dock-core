@@ -1270,7 +1270,7 @@ static gboolean _on_configure (GtkWidget* pWidget, GdkEventConfigure* pEvent, Ca
 			// pEvent->x and pEvent->y are zero in this case, we fake the expected position
 			if (pDock->container.bDirectionUp) iNewY = MAX(0, gldi_dock_get_screen_height (pDock) - iNewHeight);
 			else iNewY = 0;
-			iNewX = 0;
+			iNewX = MAX (0, (gldi_dock_get_screen_width (pDock) - iNewWidth) / 2);
 		}
 		else
 		{
@@ -1288,7 +1288,7 @@ static gboolean _on_configure (GtkWidget* pWidget, GdkEventConfigure* pEvent, Ca
 			// pEvent->x and pEvent->y are zero in this case, we fake the expected position
 			if (pDock->container.bDirectionUp) iNewY = MAX(0, gldi_dock_get_screen_width (pDock) - iNewHeight);
 			else iNewY = 0;
-			iNewX = 0;
+			iNewX = MAX (0, (gldi_dock_get_screen_height (pDock) - iNewWidth) / 2);;
 		}
 		else
 		{
