@@ -139,6 +139,7 @@ struct _GldiXWindowActor {
 	Window Xid;
 	gint iLastCheckTime;
 	Pixmap iBackingPixmap;
+	guint uSidUpdatePixmap; // idle event source for updating iBackingPixmap
 	Window XTransientFor;
 	guint iDemandsAttention;  // a mask of XAttentionFlag
 	gboolean bIgnored;
@@ -316,10 +317,19 @@ static void _update_backing_pixmap (GldiXWindowActor *actor)
 	{
 		if (actor->iBackingPixmap != 0) XFreePixmap (s_XDisplay, actor->iBackingPixmap);
 		else XCompositeRedirectWindow (s_XDisplay, actor->Xid, CompositeRedirectAutomatic); // first time, need to set up redirect
+		XSync (s_XDisplay, False);
 		actor->iBackingPixmap = XCompositeNameWindowPixmap (s_XDisplay, actor->Xid);
 		cd_debug ("new backing pixmap : %d", actor->iBackingPixmap);
 	}
 #endif
+}
+
+static gboolean _update_backing_pixmap_idle (gpointer ptr)
+{
+	GldiXWindowActor *actor = (GldiXWindowActor*)ptr;
+	if (!actor->actor.bIsHidden) _update_backing_pixmap (actor); // if the window became hidden in the meantime, there is no point
+	actor->uSidUpdatePixmap = 0;
+	return G_SOURCE_REMOVE;
 }
 
 static gboolean _remove_old_applis (Window *Xid, GldiXWindowActor *actor, gpointer iTimePtr)
@@ -661,8 +671,17 @@ static gboolean _cairo_dock_unstack_Xevents (G_GNUC_UNUSED gpointer data)
 					actor->bIsHidden     = bIsHidden;
 					actor->bIsMaximized  = bIsMaximized;
 					actor->bIsFullScreen = bIsFullScreen;
-					if (bHiddenChanged && ! bIsHidden)  // the window is now mapped => BackingPixmap is available.
-						_update_backing_pixmap (xactor);
+					
+#ifdef HAVE_XEXTEND
+					if (bHiddenChanged && ! bIsHidden)
+					{
+						/* The window is now mapped => BackingPixmap is available.
+						 * Note: doing this "too soon" can result in the contents being stale, so we
+						 * do the update from idle and also explicitly call XSync on it. */
+						if (!xactor->uSidUpdatePixmap)
+							xactor->uSidUpdatePixmap = g_idle_add (_update_backing_pixmap_idle, xactor);
+					}
+#endif
 					
 					// notify everybody
 					if (bDemandsAttention)
@@ -815,13 +834,16 @@ static gboolean _cairo_dock_unstack_Xevents (G_GNUC_UNUSED gpointer data)
 				actor->iViewPortX = x / gldi_desktop_get_width() + g_desktopGeometry.iCurrentViewportX;
 				actor->iViewPortY = y / gldi_desktop_get_height() + g_desktopGeometry.iCurrentViewportY;
 				
+#ifdef HAVE_XEXTEND
 				if (w != xactor->iWidthOrig || h != xactor->iHeightOrig)  // size has changed
 				{
 					xactor->iWidthOrig = w;
 					xactor->iHeightOrig = h;
-					_update_backing_pixmap (xactor);
+					if (!xactor->uSidUpdatePixmap)
+						xactor->uSidUpdatePixmap = g_idle_add (_update_backing_pixmap_idle, xactor);
 				}
-				
+#endif
+
 				// notify everybody
 				gldi_object_notify (&myWindowObjectMgr, NOTIFICATION_WINDOW_SIZE_POSITION_CHANGED, actor);
 			}
@@ -1908,8 +1930,10 @@ static void init_object (GldiObject *obj, gpointer attr)
 	actor->windowGeometry.width = iWidthExtent / cairo_dock_X_display_scale;
 	actor->windowGeometry.height = iHeightExtent / cairo_dock_X_display_scale;
 	
+#ifdef HAVE_XEXTEND
 	xactor->iWidthOrig = iWidthExtent;
 	xactor->iHeightOrig = iHeightExtent;
+#endif
 	
 	actor->iAge = s_iNumWindow;
 	if (s_iNumWindow == INT_MAX) s_iNumWindow = 1;
@@ -1921,7 +1945,9 @@ static void init_object (GldiObject *obj, gpointer attr)
 	if (myTaskbarParam.bShowAppli && myTaskbarParam.iMinimizedWindowRenderType == 1 && cairo_dock_xcomposite_is_available ())
 	{
 		XCompositeRedirectWindow (s_XDisplay, Xid, CompositeRedirectAutomatic);  // redirect the window content to the backing pixmap (the WM may or may not already do this).
+		//!! TODO: should we XSync here as well? (similarly to when a window is unminimized) Does not seem to be necessary though...
 		xactor->iBackingPixmap = XCompositeNameWindowPixmap (s_XDisplay, Xid);
+		cd_debug ("new window, backing pixmap: %d", xactor->iBackingPixmap);
 	}
 	#endif
 	
@@ -1954,6 +1980,8 @@ static void reset_object (GldiObject *obj)
 		XFreePixmap (s_XDisplay, actor->iBackingPixmap);
 		XCompositeUnredirectWindow (s_XDisplay, actor->Xid, CompositeRedirectAutomatic);
 	}
+	
+	if (actor->uSidUpdatePixmap) g_source_remove (actor->uSidUpdatePixmap);
 	#endif
 }
 
