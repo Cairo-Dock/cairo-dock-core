@@ -107,6 +107,24 @@ void gldi_dock_attach_applet (CairoDock *pDock, GldiModuleInstance *pInstance);
 */
 void gldi_dock_detach_applet (CairoDock *pDock, GldiModuleInstance *pInstance);
 
+/** Notify pDock that the mouse has possibly left it, just as if it
+*  received the "leave-notify-event" signal from GTK, similarly to
+*  \ref gldi_dock_leave_synthetic.
+*@param pDock a dock.
+*@param bRecheckMouse whether to check that the mouse is indeed outside of the dock;
+*   set this to FALSE if the mouse position has already been updated, e.g. by 
+*   a dock rendering backend
+*/
+void gldi_dock_leave_synthetic_full (CairoDock *pDock, gboolean bRecheckMouse);
+
+/** Notify pDock that its size and position has changed, based on an event received
+*   via an external mechanism (e.g. IPC). This will have the same effect as if the
+*   "configure" signal was emitted on its widget by GTK.
+*@param pDock a dock.
+*@param rect the new position and size.
+*/
+void gldi_dock_configure_synthetic (CairoDock *pDock, const GtkAllocation *rect);
+
 
 /* Functions defined in cairo-dock-dock-manager.c */
 
@@ -221,16 +239,6 @@ void cairo_dock_load_dock_background (CairoDock *pDock);
 void cairo_dock_trigger_load_dock_background (CairoDock *pDock);  // peu utile
 
 void cairo_dock_make_preview (CairoDock *pDock, const gchar *cPreviewPath);
-
-/** Notify pDock that the mouse has possibly left it, just as if it
-*  received the "leave-notify-event" signal from GTK, similarly to
-*  \ref gldi_dock_leave_synthetic.
-*@param pDock a dock.
-*@param bRecheckMouse whether to check that the mouse is indeed outside of the dock;
-*   set this to FALSE if the mouse position has already been updated, e.g. by 
-*   a dock rendering backend
-*/
-void gldi_dock_leave_synthetic_full (CairoDock *pDock, gboolean bRecheckMouse);
 
 G_END_DECLS
 #endif

@@ -1270,7 +1270,7 @@ static gboolean _on_configure (GtkWidget* pWidget, GdkEventConfigure* pEvent, Ca
 			// pEvent->x and pEvent->y are zero in this case, we fake the expected position
 			if (pDock->container.bDirectionUp) iNewY = MAX(0, gldi_dock_get_screen_height (pDock) - iNewHeight);
 			else iNewY = 0;
-			iNewX = 0;
+			iNewX = MAX (0, (gldi_dock_get_screen_width (pDock) - iNewWidth) / 2);
 		}
 		else
 		{
@@ -1288,7 +1288,7 @@ static gboolean _on_configure (GtkWidget* pWidget, GdkEventConfigure* pEvent, Ca
 			// pEvent->x and pEvent->y are zero in this case, we fake the expected position
 			if (pDock->container.bDirectionUp) iNewY = MAX(0, gldi_dock_get_screen_width (pDock) - iNewHeight);
 			else iNewY = 0;
-			iNewX = 0;
+			iNewX = MAX (0, (gldi_dock_get_screen_height (pDock) - iNewWidth) / 2);;
 		}
 		else
 		{
@@ -1418,7 +1418,32 @@ static gboolean _on_configure (GtkWidget* pWidget, GdkEventConfigure* pEvent, Ca
 	return FALSE;
 }
 
-
+void gldi_dock_configure_synthetic (CairoDock *pDock, const GtkAllocation *rect)
+{
+	GdkEventConfigure event = {0};
+	event.x = rect->x;
+	event.y = rect->y;
+	if (rect->width && rect->height)
+	{
+		event.width = rect->width;
+		event.height = rect->height;
+	}
+	else
+	{
+		// keep the current known width / height
+		if (pDock->container.bIsHorizontal)
+		{
+			event.width = pDock->container.iWidth;
+			event.height = pDock->container.iHeight;
+		}
+		else
+		{
+			event.height = pDock->container.iWidth;
+			event.width = pDock->container.iHeight;
+		}
+	}
+	_on_configure (pDock->container.pWidget, &event, pDock);
+}
 
 static gboolean s_bCouldDrop = FALSE;
 
@@ -2583,20 +2608,8 @@ static gboolean _move_resize_dock (CairoDock *pDock)
 		/// at least KWin will not send such events when repositioning
 		/// layer-shell surfaces. We simulate a configure event to be
 		/// able to do any adjustments required.
-		GdkEventConfigure event;
-		event.x = 0;
-		event.y = 0;
-		if (pDock->container.bIsHorizontal)
-		{
-			event.width = pDock->container.iWidth;
-			event.height = pDock->container.iHeight;
-		}
-		else
-		{
-			event.height = pDock->container.iWidth;
-			event.width = pDock->container.iHeight;
-		}
-		_on_configure (pDock->container.pWidget, &event, pDock);
+		GtkAllocation rect = {0};
+		gldi_dock_configure_synthetic (pDock, &rect);
 	}
 	return FALSE;
 }
