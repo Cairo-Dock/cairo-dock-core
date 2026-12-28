@@ -43,7 +43,6 @@
 #include "cairo-dock-dock-factory.h" // struct _CairoDock
 #include "cairo-dock-dock-manager.h" // myDockObjectMgr, needed for CAIRO_DOCK_IS_DOCK
 #include "cairo-dock-icon-facility.h" // cairo_dock_get_icon_container
-#include "cairo-dock-opengl-priv.h"
 #ifdef HAVE_WAYLAND_PROTOCOLS
 #include "cairo-dock-foreign-toplevel.h"
 #include "cairo-dock-plasma-window-manager.h"
@@ -246,17 +245,20 @@ static void _move_resize_dock (CairoDock *pDock)
 	int iNewWidth = pDock->iMaxDockWidth;
 	int iNewHeight = pDock->iMaxDockHeight;
 	
-	if (pDock->container.bIsHorizontal)
+	GdkWindow *gdk_window = gldi_container_get_gdk_window (CAIRO_CONTAINER (pDock));
+	if (gdk_window)
 	{
-		gdk_window_resize (gldi_container_get_gdk_window (CAIRO_CONTAINER (pDock)), iNewWidth, iNewHeight);
-		if (g_bUseOpenGL) gldi_gl_container_resized (CAIRO_CONTAINER (pDock), iNewWidth, iNewHeight);
+		// already visible, better to resize the GdkWindow
+		if (pDock->container.bIsHorizontal) gdk_window_resize (gdk_window, iNewWidth, iNewHeight);
+		else gdk_window_resize (gdk_window, iNewHeight, iNewWidth);
 	}
 	else
 	{
-		gdk_window_resize (gldi_container_get_gdk_window (CAIRO_CONTAINER (pDock)), iNewHeight, iNewWidth);
-		if (g_bUseOpenGL) gldi_gl_container_resized (CAIRO_CONTAINER (pDock), iNewHeight, iNewWidth);
+		// set the width / height on the window so that it will show up with the planned size
+		if (pDock->container.bIsHorizontal) gtk_window_resize (GTK_WINDOW (pDock->container.pWidget), iNewWidth, iNewHeight);
+		else gtk_window_resize (GTK_WINDOW (pDock->container.pWidget), iNewHeight, iNewWidth);
 	}
-
+	
 #ifdef HAVE_GTK_LAYER_SHELL
 	if (s_bHave_Layer_Shell)
 	{
