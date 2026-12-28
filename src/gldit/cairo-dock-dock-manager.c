@@ -2286,8 +2286,6 @@ static void init_object (GldiObject *obj, gpointer attr)
 		if (pParentDock == NULL)
 			pParentDock = g_pMainDock;
 		gtk_window_set_transient_for (GTK_WINDOW (pDock->container.pWidget), GTK_WINDOW (pParentDock->container.pWidget));
-		// need to set now, so that gldi_dock_init_internals () will not try to show this dock
-		pDock->iRefCount = 1;
 		// set it to improve the loading of icon images
 		pDock->iScaleFactor = pParentDock->iScaleFactor;
 	}
@@ -2354,6 +2352,9 @@ static void init_object (GldiObject *obj, gpointer attr)
 	}
 	else
 	{
+		// mark as subdock
+		pDock->iRefCount = 1;
+		
 		gtk_window_set_title (GTK_WINDOW (pDock->container.pWidget), "cairo-dock-sub");
 		
 		//\__________________ set additional params from its parent dock.
@@ -2376,7 +2377,6 @@ static void init_object (GldiObject *obj, gpointer attr)
 		if (!gldi_container_use_new_positioning_code ())
 		{
 			// in this case, dock was shown in gldi_dock_init_internals (), we need to hide again
-			pDock->iRefCount = 1;
 			gtk_widget_hide (pDock->container.pWidget);
 		}
 	}
@@ -2395,6 +2395,12 @@ static void init_object (GldiObject *obj, gpointer attr)
 		_reload_buffers_in_dock (pDock, FALSE, TRUE);
 	}
 	else cairo_dock_update_dock_size (pDock);
+	
+	if (gldi_container_use_new_positioning_code () && !dattr->bSubDock)
+	{
+		cairo_dock_move_resize_dock (pDock); // update the window's size (was not done in cairo_dock_update_dock_size() yet)
+		gtk_widget_show_all (pDock->container.pWidget); // show the dock now
+	}
 }
 
 static void reset_object (GldiObject *obj)
