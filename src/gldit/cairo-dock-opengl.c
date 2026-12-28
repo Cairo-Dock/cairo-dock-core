@@ -300,21 +300,6 @@ void gldi_gl_init_opengl_context ()
 		GL_LINEAR);
 }
 
-// TODO: remove that when Mesa 10.1 will be used by most people
-static gboolean _is_blacklisted (const gchar *cVersion, const gchar *cVendor, const gchar *cRenderer)
-{
-	cd_return_val_if_fail (cVersion && cVendor && cRenderer, FALSE);
-	if (strstr (cRenderer, "Mesa DRI Intel(R) Ivybridge Mobile") != NULL
-	    && (strstr (cVersion, "Mesa 9") != NULL // affect all versions <= 10.0
-	        || strstr (cVersion, "Mesa 10.0") != NULL)
-	    && strstr (cVendor, "Intel Open Source Technology Center") != NULL)
-	{
-		cd_warning ("This card is blacklisted due to a bug with your video drivers: Intel 4000 HD Ivybridge Mobile.\n Please install Mesa >= 10.1");
-		return TRUE;
-	}
-	return FALSE;
-}
-
 static gboolean _check_gl_extension (const char *extName)
 {
 	const char *glExtensions = (const char *) glGetString (GL_EXTENSIONS);
@@ -323,6 +308,7 @@ static gboolean _check_gl_extension (const char *extName)
 
 static void _post_initialize_opengl_backend (void)  // initialisation necessitant un contexte opengl.
 {
+	// we need a context to use glGetString, this is why we are doing it now
 	s_bInitialized = TRUE;
 	g_openglConfig.bNonPowerOfTwoAvailable = _check_gl_extension ("GL_ARB_texture_non_power_of_two");
 	g_openglConfig.bFboAvailable = _check_gl_extension ("GL_EXT_framebuffer_object");
@@ -352,17 +338,6 @@ static void _post_initialize_opengl_backend (void)  // initialisation necessitan
 		cVersion,
 		cVendor,
 		cRenderer);
-
-	// we need a context to use glGetString, this is why we did it now
-	if (! s_bForceOpenGL && _is_blacklisted (cVersion, cVendor, cRenderer))
-	{
-		cd_warning ("%s 'cairo-dock -o'\n"
-			" OpenGL Version: %s\n OpenGL Vendor: %s\n OpenGL Renderer: %s",
-			"The OpenGL backend will be deactivated. Note that you can force "
-			"this OpenGL backend by launching the dock with this command:",
-			cVersion, cVendor, cRenderer);
-		gldi_gl_backend_deactivate ();
-	}
 }
 
 void gldi_gl_container_init (GldiContainer *pContainer)
