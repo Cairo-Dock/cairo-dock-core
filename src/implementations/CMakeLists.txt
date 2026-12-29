@@ -52,6 +52,14 @@ if(WaylandScanner_FOUND)
 		BASENAME "wayfire-shell")
 	ecm_add_wayland_client_protocol(
 		impl_SRCS
+		PROTOCOL "proto/ext-image-capture-source-v1.xml"
+		BASENAME "ext-image-capture-source")
+	ecm_add_wayland_client_protocol(
+		impl_SRCS
+		PROTOCOL "proto/ext-image-copy-capture-v1.xml"
+		BASENAME "ext-image-copy-capture")
+	ecm_add_wayland_client_protocol(
+		impl_SRCS
 		PROTOCOL "proto/plasma-window-management.xml"
 		BASENAME "plasma-window-management")
 	ecm_add_wayland_client_protocol(
