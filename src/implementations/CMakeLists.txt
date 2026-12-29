@@ -44,6 +44,7 @@ if(WaylandScanner_FOUND)
 		cairo-dock-plasma-window-manager.c   cairo-dock-plasma-window-manager.h
 		cairo-dock-plasma-virtual-desktop.c  cairo-dock-plasma-virtual-desktop.h
 		cairo-dock-ext-workspaces.c          cairo-dock-ext-workspaces.h
+		cairo-dock-image-capture.c           cairo-dock-image-capture.h
 	)
 
 	ecm_add_wayland_client_protocol(
