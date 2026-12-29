@@ -27,6 +27,7 @@
 #include "cairo-dock-windows-manager-priv.h"
 #include "cairo-dock-wayland-manager-priv.h"
 #include "cairo-dock-foreign-toplevel.h"
+#include "cairo-dock-image-capture.h"
 #include "wayland-wlr-foreign-toplevel-management-client-protocol.h" // zwlr_foreign_toplevel_handle_v1_destroy
 
 #ifdef HAVE_JSON
@@ -82,7 +83,10 @@ static GldiObjectManager myWayfireWindowObjectMgr;
 struct _GldiWfWindowActor {
 	GldiWaylandWindowActor wactor;
 	
-	uint32_t view_id; // IPC ID of this view -- note: a valid view ID is > 0 (Wayfire IPC IDs start from 0, but it will always be assigned to wf::compositor_core_t)
+	// IPC ID of this view -- note: a valid view ID is > 0
+	// (Wayfire IPC IDs start from 0, but it will always be assigned to wf::compositor_core_t)
+	// -1 means no ID available (but we already checked)
+	uint32_t view_id;
 	uint32_t output_id; // IPC ID of the output associated with this view
 	
 	gboolean bAbove; // whether this view is always on top
@@ -531,12 +535,10 @@ static gboolean _wf_on_window_created (G_GNUC_UNUSED gpointer data, GldiWindowAc
 	cd_return_val_if_fail (IS_WAYFIRE_WINDOW_ACTOR (actor), GLDI_NOTIFICATION_LET_PASS);
 	
 	GldiWfWindowActor *wfactor = (GldiWfWindowActor*)actor;
-	if (!wfactor->wactor.cClassExtra) return GLDI_NOTIFICATION_LET_PASS;
-	if (wfactor->view_id)
-	{
-		cd_warning ("View already seen!");
-		return GLDI_NOTIFICATION_LET_PASS;
-	}
+	if (wfactor->view_id != 0) return GLDI_NOTIFICATION_LET_PASS;
+	
+	wfactor->view_id = (uint32_t)-1; // set to unknown by default
+	if (!wfactor->wactor.cClassExtra) return GLDI_NOTIFICATION_LET_PASS; // no additional info
 	
 	const char *tmp = strstr (wfactor->wactor.cClassExtra, "wf-ipc-");
 	if (tmp)
@@ -603,7 +605,8 @@ static gboolean _wf_on_window_class_changed (G_GNUC_UNUSED gpointer ptr, GldiWin
 	GldiWfWindowActor *wfactor = (GldiWfWindowActor*)actor;
 	uint32_t old_id = wfactor->view_id;
 	gboolean bAbove, bPropsChecked;
-	if (old_id)
+	if (old_id == 0) cd_warning ("Class changed for previously unseen view");
+	else if (old_id != (uint32_t)-1)
 	{
 		bAbove = wfactor->bAbove;
 		bPropsChecked = wfactor->bPropsChecked;
@@ -612,7 +615,7 @@ static gboolean _wf_on_window_class_changed (G_GNUC_UNUSED gpointer ptr, GldiWin
 	_wf_on_window_destroyed (NULL, actor);
 	_wf_on_window_created (NULL, actor);
 	
-	if (old_id && (wfactor->view_id != 0))
+	if (old_id != (uint32_t)-1 && (wfactor->view_id != (uint32_t)-1))
 	{
 		if (old_id == wfactor->view_id)
 		{
@@ -1162,7 +1165,7 @@ static gboolean _dock_is_same_output (const GldiWindowActor *actor, const CairoD
 }
 
 /***********************************************************************
- * parse incoming messages, init
+ * parse incoming IPC messages
  ***********************************************************************/
 
 static gboolean _socket_cb (G_GNUC_UNUSED GIOChannel *pSource, GIOCondition cond, G_GNUC_UNUSED gpointer data)
@@ -1323,6 +1326,124 @@ static gboolean _socket_cb (G_GNUC_UNUSED GIOChannel *pSource, GIOCondition cond
 }
 
 
+/***********************************************************************
+ * minimal ext-toplevel interface for getting thumbnails
+ ***********************************************************************/
+typedef struct ext_foreign_toplevel_handle_v1 ext_handle;
+static GHashTable *s_pExtMap = NULL; // key: IPC ID, value: ext_handle*
+
+static void _gldi_toplevel_appid_cb (void *data, ext_handle *handle, const char *app_id)
+{
+	// remove based on the previous ID (if any)
+	uint32_t id = GPOINTER_TO_UINT (data);
+	if (id) g_hash_table_remove (s_pExtMap, GUINT_TO_POINTER (id));
+	
+	// try to parse if we have a new ID
+	id = 0;
+	// skip the real app-id (just in case an app would supply wf-ipc-1234 or similar)
+	const char *tmp = strchr (app_id, ' ');
+	// find if an IPC ID is present
+	tmp = tmp ? strstr (tmp, "wf-ipc-") : NULL;
+	if (tmp)
+	{
+		tmp += 7; // strlen ("wf-ipc-")
+		if (*tmp)
+		{
+			const char *end = NULL;
+			errno = 0;
+			id = (uint32_t)strtoul (tmp, (char**)&end, 10);
+			if (errno == 0 && end != tmp && id)
+			{
+				// valid new ID
+				g_hash_table_insert (s_pExtMap, GUINT_TO_POINTER (id), handle);
+			}
+			else id = 0; // so that we display the warning below (strtoul() can return ULONG_MAX as well on failure)
+		}
+		
+		if (!id) cd_warning ("Cannot parse Wayfire IPC ID from app-id: %s", app_id);
+	}
+	
+	// save the newly parsed ID
+	ext_foreign_toplevel_handle_v1_set_user_data (handle, GUINT_TO_POINTER (id));
+}
+
+static void _dummy_str (G_GNUC_UNUSED void* data, G_GNUC_UNUSED ext_handle* handle, G_GNUC_UNUSED const char* dummy)
+{
+	/* don't care */
+}
+
+static void _gldi_toplevel_closed_cb (void *data, ext_handle *handle)
+{
+	const uint32_t id = GPOINTER_TO_UINT (data);
+	if (id) g_hash_table_remove (s_pExtMap, GUINT_TO_POINTER (id));
+	
+	ext_foreign_toplevel_handle_v1_destroy (handle);
+}
+
+static void _gldi_toplevel_done_cb (G_GNUC_UNUSED void *data, G_GNUC_UNUSED ext_handle *handle)
+{
+	/* don't care (already parsed ID in _gldi_toplevel_appid_cb()) */
+}
+
+
+static struct ext_foreign_toplevel_handle_v1_listener gldi_toplevel_handle_interface = {
+    .closed       = _gldi_toplevel_closed_cb,
+    .done         = _gldi_toplevel_done_cb,
+    .title        = _dummy_str,
+    .app_id       = _gldi_toplevel_appid_cb,
+    .identifier   = _dummy_str
+};
+
+static void _new_toplevel (G_GNUC_UNUSED void *data, G_GNUC_UNUSED struct ext_foreign_toplevel_list_v1 *manager,
+	ext_handle *handle)
+{
+	ext_foreign_toplevel_handle_v1_add_listener (handle, &gldi_toplevel_handle_interface, GUINT_TO_POINTER (0));
+	if (!s_pExtMap)
+	{
+		// not interested anymore (could not initialize image capture)
+		// note: still need to create the listener above as the compositor might have sent events already
+		ext_foreign_toplevel_handle_v1_destroy (handle);
+	}
+}
+
+/* sent when toplevel management is no longer available -- maybe unload this module? */
+static void _toplevel_manager_finished ( G_GNUC_UNUSED void *data, struct ext_foreign_toplevel_list_v1 *manager)
+{
+	if (s_pExtMap) cd_warning ("Toplevel list exited, thumbnails will not be available anymore!");
+    ext_foreign_toplevel_list_v1_destroy (manager);
+}
+
+static struct ext_foreign_toplevel_list_v1_listener ext_toplevel_list_interface = {
+	.toplevel = _new_toplevel,
+	.finished = _toplevel_manager_finished
+};
+
+static void _get_thumbnail_surface (GldiWindowActor *actor, gboolean bPreferOpenGL,
+	GCancellable *pCancel, GldiWindowThumbnailCallback pCB, gpointer user_data)
+{
+	GldiWfWindowActor *wactor = (GldiWfWindowActor*)actor;
+	// it is possible that we have not seen this view before if this function is called when
+	// the application manager first creates its icon (it receives the WINDOW_CREATED signal first)
+	if (wactor->view_id == 0) _wf_on_window_created (NULL, actor);
+	if (wactor->view_id == (uint32_t)-1) cd_warning ("No IPC ID for window");
+	else
+	{
+		ext_handle *handle = g_hash_table_lookup (s_pExtMap, GUINT_TO_POINTER (wactor->view_id));
+		if (!handle) cd_warning ("No ext-toplevel for window with ID: %u", wactor->view_id); // TODO: can this happen for newly created views?
+		else
+		{
+			cairo_dock_image_capture_get_thumbnail_surface (actor, handle, bPreferOpenGL, pCancel, pCB, user_data);
+			return;
+		}
+	}
+	
+	pCB (actor, NULL, user_data);
+}
+
+/***********************************************************************
+ * init
+ ***********************************************************************/
+
 static void _init_appid_tracking (void);
 
 gboolean cd_init_wayfire_backend (struct wl_registry *registry) {
@@ -1473,6 +1594,27 @@ gboolean cd_init_wayfire_backend (struct wl_registry *registry) {
 				wmb.is_same_output = _dock_is_same_output;
 				wmb.flags = GINT_TO_POINTER (GLDI_WM_HAVE_WINDOW_GEOMETRY | GLDI_WM_HAVE_WORKSPACES | GLDI_WM_INDEPENDENT_OUTPUTS);
 				wmb.name = "Wayfire / wlr";
+				
+				// additional support for the ext-foreign-toplevel interface, used for getting window thumbnails
+				const GldiWaylandProtocolInfo *info = gldi_wayland_get_global (ext_foreign_toplevel_list_v1_interface.name);
+				if (!info) return FALSE;
+				uint32_t list_version = info->version;
+				if (list_version > (uint32_t)ext_foreign_toplevel_list_v1_interface.version)
+					list_version = ext_foreign_toplevel_list_v1_interface.version;
+				struct ext_foreign_toplevel_list_v1 *toplevel_list =
+					wl_registry_bind (registry, info->id, &ext_foreign_toplevel_list_v1_interface, list_version);
+				if (!toplevel_list)
+					cd_warning ("cannot bind ext_foreign_toplevel_list, window thumbnails will not be avaialble!");
+				else
+				{
+					ext_foreign_toplevel_list_v1_add_listener (toplevel_list, &ext_toplevel_list_interface, NULL);
+					if (cairo_dock_image_capture_try_init (registry))
+					{
+						s_pExtMap = g_hash_table_new (NULL, NULL);
+						wmb.get_thumbnail_surface = _get_thumbnail_surface;
+					}
+					else ext_foreign_toplevel_list_v1_stop (toplevel_list); // still will receive new toplevels, need to ignore them
+				}
 				
 				gldi_windows_manager_register_backend (&wmb);
 				gldi_wayland_wm_init (NULL, &myWayfireWindowObjectMgr);
