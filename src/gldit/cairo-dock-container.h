@@ -167,6 +167,8 @@ struct _GldiContainer {
 	void *pMoveToRect;
 	/// a wl_egl_window (needed on Wayland + EGL)
 	void *eglwindow;
+	/// additional data for the OpenGL backend if needed -- currently only used to store a flag by the EGL backend on Wayland
+	void *pGLData;
 	
 	gpointer reserved[2];
 };
