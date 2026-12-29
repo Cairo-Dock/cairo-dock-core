@@ -259,6 +259,17 @@ static gboolean _initialize_opengl_backend (gboolean bForceOpenGL)
 	
 	s_bNativePixmap = _check_client_egl_extension ("EGL_KHR_image_pixmap");
 	
+	// make it current and perform some first-time initialization
+	if (!eglMakeCurrent (s_eglDisplay, 0, 0, s_eglContext))
+	{
+		cd_warning ("Cannot make our EGL context current without surfaces, OpenGL will not be available");
+		eglDestroyContext (s_eglDisplay, s_eglContext);
+		s_eglContext = NULL;
+		s_eglDisplay = NULL;
+		return FALSE;
+	}
+	gldi_gl_init_opengl_context ();
+	
 	return TRUE;
 }
 
@@ -278,15 +289,33 @@ static void _stop (void)
 static gboolean _container_make_current (GldiContainer *pContainer)
 {
 	EGLSurface surface = pContainer->eglSurface;
+	cd_debug ("surface: %p, context: %p", surface, pContainer->glContext);
 	if (!surface) return FALSE; // should not happen
+	
 	EGLBoolean ret = eglMakeCurrent (s_eglDisplay, surface, surface, pContainer->glContext);
-	if (ret) glDrawBuffer(GL_BACK); // see e.g. https://github.com/NVIDIA/egl-wayland/issues/48
+	if (!ret) return ret;
+	
+	if (s_eglWayland && !GPOINTER_TO_INT (pContainer->reserved[0]))
+	{
+		// This is the first time we are rendering to this surface, we
+		// need to set a zero swapinterval to avoid deadlock if the surface
+		// is closed at the wrong time (only needed on Wayland) and also to
+		// not halve our framerate (since GTK is already throttling rendering
+		// via frame callback and a nonzero swap interval would do the same
+		// thing).
+		eglSwapInterval (s_eglDisplay, 0);
+		pContainer->reserved[0] = GINT_TO_POINTER (1);
+	}
+	
+	glDrawBuffer (GL_BACK); // see e.g. https://github.com/NVIDIA/egl-wayland/issues/48
 	return ret;
 }
 
 static gboolean _offscreen_make_current (void)
 {
+	cd_debug ("context: %p", s_eglContext);
 	if (!s_eglContext) return FALSE;
+	
 	// this should succeed as we tested for EGL_KHR_surfaceless_context above
 	EGLBoolean ret = eglMakeCurrent (s_eglDisplay, 0, 0, s_eglContext);
 	if (ret) glDrawBuffer(GL_BACK); // see e.g. https://github.com/NVIDIA/egl-wayland/issues/48
@@ -296,6 +325,7 @@ static gboolean _offscreen_make_current (void)
 static void _container_end_draw (GldiContainer *pContainer)
 {
 	EGLSurface surface = pContainer->eglSurface;
+	cd_debug ("surface: %p, context: %p", surface, pContainer->glContext);
 	if (!surface) return;
 	eglSwapBuffers (s_eglDisplay, surface);
 }
@@ -329,23 +359,16 @@ static void _init_surface (GtkWidget *pWidget, GldiContainer *pContainer)
 		// Note: for subdocks, GDK "forgets" to set the proper buffer scale, resulting in
 		// surfaces scaled by the compositor, so we need to do this here manually. This is
 		// likely related to gtk_widget_set_double_buffered() (and custom OpenGL rendering)
-		// not being supported on by GDK on Wayland
+		// not being supported by GDK on Wayland
 		wl_surface_set_buffer_scale(wls, scale);
 		
 		// possible debug output -- needs wayland-egl-backend.h
 		// g_print ("surface: %p, window: %p, window->priv: %p, window->destroy_callback: %p\n", pContainer->eglSurface, wlw, wlw->driver_private, wlw->destroy_window_callback);
+		
+		// mark that we have not yet set the swap interval to zero (see above in _container_make_current () why this is necessary)
+		pContainer->reserved[0] = GINT_TO_POINTER (0);
 	}
 #endif
-	
-	// make the container current to perform additional initialization
-	if (!_container_make_current (pContainer))
-	{
-		cd_warning ("Cannot make container current!");
-		return;
-	}
-	// set a zero swapinterval to avoid deadlock if the surface is closed at the wrong time (only needed on Wayland)
-	if (s_eglWayland) eglSwapInterval (dpy, 0);
-	gldi_gl_init_opengl_context ();
 }
 
 static void _destroy_surface (GtkWidget* pWidget, GldiContainer *pContainer) {
@@ -449,6 +472,9 @@ static void _egl_window_resize_wayland (GldiContainer* pContainer, int iWidth, i
 {
 	if (pContainer->eglwindow)
 	{
+		cd_debug ("context: %p, current context: %p\n\tsize: %dx%d",
+			pContainer->glContext, eglGetCurrentContext(), iWidth, iHeight);
+		
 		GdkWindow* gdkwindow = gldi_container_get_gdk_window (pContainer);
 		gint scale = gdk_window_get_scale_factor (gdkwindow);
 		wl_egl_window_resize ((struct wl_egl_window*)pContainer->eglwindow, iWidth * scale, iHeight * scale, 0, 0);
@@ -493,7 +519,7 @@ static GLuint _egl_texture_from_pixmap (G_GNUC_UNUSED Window Xid, Pixmap iBackin
 void gldi_register_egl_backend (void)
 {
 	// this fills out s_eglX11 and e_eglWayland values used in
-	// _initialize_opengl_backend() and _container_init
+	// _initialize_opengl_backend() and _container_init ()
 	_check_backend ();
 	GldiGLManagerBackend gmb;
 	memset (&gmb, 0, sizeof (GldiGLManagerBackend));

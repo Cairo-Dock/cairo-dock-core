@@ -2538,7 +2538,7 @@ void gldi_dock_init_internals (CairoDock *pDock)
 			G_CALLBACK (_on_dock_unmap),
 			pDock);
 	
-	if (!pDock->iRefCount) gtk_widget_show_all (pDock->container.pWidget);
+	if (!gldi_container_use_new_positioning_code ()) gtk_widget_show_all (pDock->container.pWidget);
 }
 
 
@@ -2574,9 +2574,13 @@ CairoDock *gldi_subdock_new (const gchar *cDockName, const gchar *cRendererName,
 
 static gboolean _move_resize_dock (CairoDock *pDock)
 {
+	gboolean bSizeChanged = (pDock->iMaxDockHeight != pDock->container.iHeight ||
+		pDock->iMaxDockWidth != pDock->container.iWidth);
+	
 	gldi_container_move_resize_dock (pDock);
 	pDock->iSidMoveResize = 0;
-	if (gldi_container_is_wayland_backend () && gtk_widget_get_mapped (pDock->container.pWidget))
+	if (gldi_container_is_wayland_backend () && gtk_widget_get_mapped (pDock->container.pWidget) &&
+		!bSizeChanged)
 	{
 		/// On Wayland, the compositor is not required to send a configure
 		/// event if the position of a view changes but not its size:
@@ -2606,7 +2610,9 @@ void cairo_dock_move_resize_dock (CairoDock *pDock)
 	//g_print ("*********%s (current : %dx%d, %d;%d)\n", __func__, pDock->container.iWidth, pDock->container.iHeight, pDock->container.iWindowPositionX, pDock->container.iWindowPositionY);
 	if (pDock->iSidMoveResize == 0)
 	{
-		pDock->iSidMoveResize = g_idle_add ((GSourceFunc)_move_resize_dock, pDock);
+		if (!gtk_widget_get_mapped (pDock->container.pWidget) && gldi_container_use_new_positioning_code ())
+			_move_resize_dock (pDock); // do immediately, so that the dock will show up in the correct position
+		else pDock->iSidMoveResize = g_idle_add ((GSourceFunc)_move_resize_dock, pDock);
 	}
 	return ;
 }
