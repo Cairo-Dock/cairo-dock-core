@@ -8,6 +8,8 @@ The purpose of this document is to collect future release notes during developme
 Main changes:
 
  - Support tracking window positions on Wayfire (in the Switcher applet).
+ - Thumbnails for minimized windows on Wayland (requires the ext-image-copy-capture and
+   ext-foreign-toplevel-list protocols; currently works on Wayfire and Cosmic).
 
 Breaking changes, known issues:
 
