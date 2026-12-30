@@ -38,6 +38,7 @@
 #include <X11/Xutil.h>
 #include <X11/extensions/Xcomposite.h>
 #include <X11/XKBlib.h>  // we should check for XkbQueryExtension...
+#include <cairo/cairo-xlib.h>  // cairo_xlib_surface_get_width / _height
 
 #include "cairo-dock-utils.h"
 #include "cairo-dock-log.h"
@@ -138,6 +139,7 @@ struct _GldiXWindowActor {
 	Window Xid;
 	gint iLastCheckTime;
 	Pixmap iBackingPixmap;
+	guint uSidUpdatePixmap; // idle event source for updating iBackingPixmap
 	Window XTransientFor;
 	guint iDemandsAttention;  // a mask of XAttentionFlag
 	gboolean bIgnored;
@@ -262,6 +264,7 @@ static void _delete_actor (GldiXWindowActor *actor)
 	}
 	else
 	{
+		actor->actor.bDisplayed = FALSE; // in case we have a thumbnail request
 		gldi_object_unref (GLDI_OBJECT(actor));
 	}
 }
@@ -314,10 +317,19 @@ static void _update_backing_pixmap (GldiXWindowActor *actor)
 	{
 		if (actor->iBackingPixmap != 0) XFreePixmap (s_XDisplay, actor->iBackingPixmap);
 		else XCompositeRedirectWindow (s_XDisplay, actor->Xid, CompositeRedirectAutomatic); // first time, need to set up redirect
+		XSync (s_XDisplay, False);
 		actor->iBackingPixmap = XCompositeNameWindowPixmap (s_XDisplay, actor->Xid);
 		cd_debug ("new backing pixmap : %d", actor->iBackingPixmap);
 	}
 #endif
+}
+
+static gboolean _update_backing_pixmap_idle (gpointer ptr)
+{
+	GldiXWindowActor *actor = (GldiXWindowActor*)ptr;
+	if (!actor->actor.bIsHidden) _update_backing_pixmap (actor); // if the window became hidden in the meantime, there is no point
+	actor->uSidUpdatePixmap = 0;
+	return G_SOURCE_REMOVE;
 }
 
 static gboolean _remove_old_applis (Window *Xid, GldiXWindowActor *actor, gpointer iTimePtr)
@@ -659,8 +671,17 @@ static gboolean _cairo_dock_unstack_Xevents (G_GNUC_UNUSED gpointer data)
 					actor->bIsHidden     = bIsHidden;
 					actor->bIsMaximized  = bIsMaximized;
 					actor->bIsFullScreen = bIsFullScreen;
-					if (bHiddenChanged && ! bIsHidden)  // the window is now mapped => BackingPixmap is available.
-						_update_backing_pixmap (xactor);
+					
+#ifdef HAVE_XEXTEND
+					if (bHiddenChanged && ! bIsHidden)
+					{
+						/* The window is now mapped => BackingPixmap is available.
+						 * Note: doing this "too soon" can result in the contents being stale, so we
+						 * do the update from idle and also explicitly call XSync on it. */
+						if (!xactor->uSidUpdatePixmap)
+							xactor->uSidUpdatePixmap = g_idle_add (_update_backing_pixmap_idle, xactor);
+					}
+#endif
 					
 					// notify everybody
 					if (bDemandsAttention)
@@ -813,13 +834,16 @@ static gboolean _cairo_dock_unstack_Xevents (G_GNUC_UNUSED gpointer data)
 				actor->iViewPortX = x / gldi_desktop_get_width() + g_desktopGeometry.iCurrentViewportX;
 				actor->iViewPortY = y / gldi_desktop_get_height() + g_desktopGeometry.iCurrentViewportY;
 				
+#ifdef HAVE_XEXTEND
 				if (w != xactor->iWidthOrig || h != xactor->iHeightOrig)  // size has changed
 				{
 					xactor->iWidthOrig = w;
 					xactor->iHeightOrig = h;
-					_update_backing_pixmap (xactor);
+					if (!xactor->uSidUpdatePixmap)
+						xactor->uSidUpdatePixmap = g_idle_add (_update_backing_pixmap_idle, xactor);
 				}
-				
+#endif
+
 				// notify everybody
 				gldi_object_notify (&myWindowObjectMgr, NOTIFICATION_WINDOW_SIZE_POSITION_CHANGED, actor);
 			}
@@ -1051,22 +1075,86 @@ static cairo_surface_t* _get_icon_surface (GldiWindowActor *actor, int iWidth, i
 	return cairo_dock_create_surface_from_xwindow (xactor->Xid, iWidth, iHeight);
 }
 
-static cairo_surface_t* _get_thumbnail_surface (GldiWindowActor *actor, int iWidth, int iHeight)
+
+
+
+typedef struct _CDGetThumbnailData {
+	GldiWindowActor *actor;
+	gboolean bPreferOpenGL;
+	GCancellable *pCancel;
+	GldiWindowThumbnailCallback pCB;
+	gpointer user_data;
+} CDGetThumbnailData;
+
+static gboolean _get_thumbnail_surface_idle (gpointer user_data)
 {
-	GldiXWindowActor *xactor = (GldiXWindowActor *)actor;
-	return cairo_dock_create_surface_from_xpixmap (xactor->Xid, xactor->iBackingPixmap, iWidth, iHeight, TRUE);
+	CDGetThumbnailData *pData = (CDGetThumbnailData*)user_data;
+	GldiXWindowActor *xactor = (GldiXWindowActor *)pData->actor;
+	
+	gboolean bCancel = FALSE;
+	if (pData->pCancel)
+	{
+		bCancel = g_cancellable_is_cancelled (pData->pCancel);
+		g_object_unref (pData->pCancel);
+	}
+	if (!bCancel && !pData->actor->bDisplayed) bCancel = TRUE; // window was already closed
+	if (!bCancel && !xactor->iBackingPixmap) bCancel = TRUE; // no window pixmap, cannot get it
+	if (bCancel) pData->pCB (pData->actor, NULL, user_data); // no result, already canceled
+	else
+	{
+		CairoDockImageBuffer image = {0};
+		
+		if (pData->bPreferOpenGL && xactor->iHeightOrig > 0 && xactor->iWidthOrig > 0)
+		{
+			image.iTexture = gldi_gl_texture_from_pixmap (xactor->Xid, xactor->iBackingPixmap);
+			if (image.iTexture)
+			{
+				image.iTexWidth = xactor->iWidthOrig;
+				image.iTexHeight = xactor->iHeightOrig;
+			}
+		}
+		
+		if (!image.iTexture)
+		{
+			// cairo surface requested or OpenGL did not work
+			XWindowAttributes attr;
+			XGetWindowAttributes (s_XDisplay, xactor->Xid, &attr);
+			image.pSurface = cairo_dock_wrap_xpixmap_cairo (xactor->iBackingPixmap, attr.visual);
+			if (image.pSurface)
+			{
+				image.iWidth = cairo_xlib_surface_get_width (image.pSurface);
+				image.iHeight = cairo_xlib_surface_get_height (image.pSurface);
+			}
+			else bCancel = TRUE; // did not work
+		}
+		
+		if (bCancel) pData->pCB (pData->actor, NULL, user_data); // no result, error
+		else
+		{
+			pData->pCB (pData->actor, &image, user_data);
+			cairo_dock_unload_image_buffer (&image); // free the result in case the callee did not take it
+		}
+	}
+	
+	gldi_object_unref (GLDI_OBJECT (pData->actor));
+	g_free (pData);
+	return G_SOURCE_REMOVE;
 }
 
-static GLuint _get_texture (GldiWindowActor *actor, int *pWidth, int *pHeight)
+static void _get_thumbnail_surface (GldiWindowActor *actor, gboolean bPreferOpenGL,
+	GCancellable *pCancel, GldiWindowThumbnailCallback pCB, gpointer user_data)
 {
-	GldiXWindowActor *xactor = (GldiXWindowActor *)actor;
-	if (xactor->iHeightOrig > 0 && xactor->iWidthOrig > 0 && xactor->iBackingPixmap)
-	{
-		*pWidth = xactor->iWidthOrig;
-		*pHeight = xactor->iHeightOrig;
-		return gldi_gl_texture_from_pixmap (xactor->Xid, xactor->iBackingPixmap);
-	}
-	return 0;
+	CDGetThumbnailData *pData = g_new0 (CDGetThumbnailData, 1);
+	pData->actor = actor;
+	pData->bPreferOpenGL = bPreferOpenGL;
+	pData->pCancel = pCancel;
+	pData->pCB = pCB;
+	pData->user_data = user_data;
+	
+	if (pCancel) g_object_ref (pCancel);
+	gldi_object_ref (GLDI_OBJECT (actor));
+	
+	g_idle_add (_get_thumbnail_surface_idle, pData);
 }
 
 static GldiWindowActor *_get_transient_for (GldiWindowActor *actor)
@@ -1769,7 +1857,6 @@ static void init (void)
 	wmb.set_window_border = _set_window_border;
 	wmb.get_icon_surface = _get_icon_surface;
 	wmb.get_thumbnail_surface = _get_thumbnail_surface;
-	wmb.get_texture = _get_texture;
 	wmb.get_transient_for = _get_transient_for;
 	wmb.is_above_or_below = _is_above_or_below;
 	wmb.set_sticky = _set_sticky;
@@ -1843,8 +1930,10 @@ static void init_object (GldiObject *obj, gpointer attr)
 	actor->windowGeometry.width = iWidthExtent / cairo_dock_X_display_scale;
 	actor->windowGeometry.height = iHeightExtent / cairo_dock_X_display_scale;
 	
+#ifdef HAVE_XEXTEND
 	xactor->iWidthOrig = iWidthExtent;
 	xactor->iHeightOrig = iHeightExtent;
+#endif
 	
 	actor->iAge = s_iNumWindow;
 	if (s_iNumWindow == INT_MAX) s_iNumWindow = 1;
@@ -1856,7 +1945,9 @@ static void init_object (GldiObject *obj, gpointer attr)
 	if (myTaskbarParam.bShowAppli && myTaskbarParam.iMinimizedWindowRenderType == 1 && cairo_dock_xcomposite_is_available ())
 	{
 		XCompositeRedirectWindow (s_XDisplay, Xid, CompositeRedirectAutomatic);  // redirect the window content to the backing pixmap (the WM may or may not already do this).
+		//!! TODO: should we XSync here as well? (similarly to when a window is unminimized) Does not seem to be necessary though...
 		xactor->iBackingPixmap = XCompositeNameWindowPixmap (s_XDisplay, Xid);
+		cd_debug ("new window, backing pixmap: %d", xactor->iBackingPixmap);
 	}
 	#endif
 	
@@ -1889,6 +1980,8 @@ static void reset_object (GldiObject *obj)
 		XFreePixmap (s_XDisplay, actor->iBackingPixmap);
 		XCompositeUnredirectWindow (s_XDisplay, actor->Xid, CompositeRedirectAutomatic);
 	}
+	
+	if (actor->uSidUpdatePixmap) g_source_remove (actor->uSidUpdatePixmap);
 	#endif
 }
 

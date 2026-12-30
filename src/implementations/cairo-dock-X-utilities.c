@@ -1293,7 +1293,7 @@ Window cairo_dock_get_active_xwindow (void)
 }
 
 
-static cairo_surface_t *_wrap_xpixmap_cairo (Pixmap Xid, Visual *pVis)
+cairo_surface_t *cairo_dock_wrap_xpixmap_cairo (Pixmap Xid, Visual *pVis)
 {
 	//\__________________ On recupere la taille telle qu'elle est actuellement sur le serveur X.
 	Window root;  // inutile.
@@ -1410,8 +1410,8 @@ cairo_surface_t *cairo_dock_create_surface_from_xwindow (Window Xid, int iWidth,
 				XGetWindowAttributes (s_XDisplay, Xid, &attr);
 				Pixmap XPixmapID = pWMHints->icon_pixmap;
 				Pixmap XPixmapMaskID = pWMHints->icon_mask;
-				cairo_surface_t *icon_surface = _wrap_xpixmap_cairo (XPixmapID, attr.visual);
-				cairo_surface_t *mask_surface = _wrap_xpixmap_cairo (XPixmapMaskID, attr.visual);
+				cairo_surface_t *icon_surface = cairo_dock_wrap_xpixmap_cairo (XPixmapID, attr.visual);
+				cairo_surface_t *mask_surface = cairo_dock_wrap_xpixmap_cairo (XPixmapMaskID, attr.visual);
 				pNewSurface = (icon_surface && mask_surface) ? _create_blank_surface (iWidth, iHeight) : NULL;
 								
 				if (pNewSurface)
@@ -1467,7 +1467,7 @@ cairo_surface_t *cairo_dock_create_surface_from_xpixmap (Window XidWin, Pixmap X
 	XWindowAttributes attr;
 	if (XidWin) XGetWindowAttributes (s_XDisplay, XidWin, &attr);
 		
-	cairo_surface_t *surface = _wrap_xpixmap_cairo (Xid, XidWin ? attr.visual : NULL);
+	cairo_surface_t *surface = cairo_dock_wrap_xpixmap_cairo (Xid, XidWin ? attr.visual : NULL);
 	if (!surface) return NULL; // warning already shown
 	
 	// copy to a cairo surface

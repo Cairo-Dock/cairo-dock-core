@@ -31,6 +31,14 @@ typedef enum {
 	GLDI_WM_INDEPENDENT_OUTPUTS = 16 // each output has an independent coordinate system; the backend must provide the is_same_output() function
 	} GldiWMBackendFlags;
 
+/** Callback function for getting the thumbnail of a window
+*@param actor The window actor whose thumbnail was generated.
+*@param pImage An image buffer containing the window contents or NULL if an error occured (including cancellation).
+*			The caller will free it after this function returns, so set the members to NULL if keeping the image.
+*@param user_data User data pointer.
+*/
+typedef void (*GldiWindowThumbnailCallback) (GldiWindowActor* actor, CairoDockImageBuffer *pImage, gpointer user_data);
+
 /// Definition of the Windows Manager backend.
 struct _GldiWindowManagerBackend {
 	GldiWindowActor* (*get_active_window) (void);
@@ -46,8 +54,8 @@ struct _GldiWindowManagerBackend {
 	void (*set_thumbnail_area) (GldiWindowActor *actor, GldiContainer* pContainer, int x, int y, int w, int h);
 	void (*set_window_border) (GldiWindowActor *actor, gboolean bWithBorder);
 	cairo_surface_t* (*get_icon_surface) (GldiWindowActor *actor, int iWidth, int iHeight);
-	cairo_surface_t* (*get_thumbnail_surface) (GldiWindowActor *actor, int iWidth, int iHeight);
-	GLuint (*get_texture) (GldiWindowActor *actor, int *iWidth, int *iHeight);
+	void (*get_thumbnail_surface) (GldiWindowActor *actor, gboolean bPreferOpenGL,
+		GCancellable *pCancel, GldiWindowThumbnailCallback pCB, gpointer user_data);
 	GldiWindowActor* (*get_transient_for) (GldiWindowActor *actor);
 	void (*is_above_or_below) (GldiWindowActor *actor, gboolean *bIsAbove, gboolean *bIsBelow);
 	void (*set_sticky) (GldiWindowActor *actor, gboolean bSticky);
@@ -82,24 +90,32 @@ void gldi_window_set_thumbnail_area (GldiWindowActor *actor, GldiContainer* pCon
 
 cairo_surface_t* gldi_window_get_icon_surface (GldiWindowActor *actor, int iWidth, int iHeight);
 
-/** Get the contents of a window as a cairo surface (if available).
+/** Get the contents of a window as a cairo surface or OpenGL texture (if available).
 *@param actor the window to snapshot
-*@param iWidth desired width of the surface
-*@param iHeight desired height of the surface
-*@return a cairo surface with the window contents or NULL if unavailable.
-* Note: the content is scaled to fit in the desired size (without distortion).
+*@param bPreferOpenGL whether to try to get the surface as an OpenGL texture if possible
+*@param pCancel GCancellable to cancel the operation
+*@param pCB callback function that will be called when the surface is ready
+*@param user_data additional user data to pass to pCB
+*
+* Getting the window's surface will happen asynchronously and pCB will be called when it is ready.
+* Use pCancel to cancel the operation in the meantime if needed (e.g. if the thumbnail is not needed
+* anymore). The callback will always be called, even if the functionality is not available, an error
+* occurs or the operation was cancelled; in these cases the pImage parameter passed to it will be
+* NULL. Note that pCB might be called immediately (i.e. before this function returns) or later.
+* 
+* An extra reference will be held on actor until after the callback returns. If the window is closed in
+* the meantime, the operation will fail. The caller can check this based on the value of actor->bDisplayed.
+* 
+* The bPreferOpenGL parameter determines whether to try to get the window contents as a texture.
+* Currently, this will only succeed if the display server supports it directly (i.e. no attempt will be
+* made to upload an image we got in main RAM to the GPU); if not, the results will still be returned as
+* a Cairo surface and the caller can use e.g. cairo_dock_image_buffer_update_texture() as needed.
+* 
+* The thumbnail image will be provided in its native size; the caller should take care to scale it as
+* needed in the callback.
 */
-cairo_surface_t* gldi_window_get_thumbnail_surface (GldiWindowActor *actor, int iWidth, int iHeight);
-
-/** Get the contents of a window as an OpenGL texture.
-*@param actor the window to snapshot
-*@param pWidth return location for the width of the resulting texture
-*@param pHeight return location for the height of the resulting texture
-*@return a newly created OpenGL texture with the window contents or 0 if unavailable.
-* Note: the content is returned in its original size (stored in pWidth and pHeight).
-* The caller should scale it as appropriate when using it.
-*/
-GLuint gldi_window_get_texture (GldiWindowActor *actor, int *pWidth, int *pHeight);
+void gldi_window_get_thumbnail_surface (GldiWindowActor *actor, gboolean bPreferOpenGL,
+	GCancellable *pCancel, GldiWindowThumbnailCallback pCB, gpointer user_data);
 
 GldiWindowActor* gldi_window_get_transient_for (GldiWindowActor *actor);
 

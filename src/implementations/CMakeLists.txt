@@ -44,12 +44,21 @@ if(WaylandScanner_FOUND)
 		cairo-dock-plasma-window-manager.c   cairo-dock-plasma-window-manager.h
 		cairo-dock-plasma-virtual-desktop.c  cairo-dock-plasma-virtual-desktop.h
 		cairo-dock-ext-workspaces.c          cairo-dock-ext-workspaces.h
+		cairo-dock-image-capture.c           cairo-dock-image-capture.h
 	)
 
 	ecm_add_wayland_client_protocol(
 		impl_SRCS
 		PROTOCOL "proto/wayfire-shell-unstable-v2.xml"
 		BASENAME "wayfire-shell")
+	ecm_add_wayland_client_protocol(
+		impl_SRCS
+		PROTOCOL "proto/ext-image-capture-source-v1.xml"
+		BASENAME "ext-image-capture-source")
+	ecm_add_wayland_client_protocol(
+		impl_SRCS
+		PROTOCOL "proto/ext-image-copy-capture-v1.xml"
+		BASENAME "ext-image-copy-capture")
 	ecm_add_wayland_client_protocol(
 		impl_SRCS
 		PROTOCOL "proto/plasma-window-management.xml"

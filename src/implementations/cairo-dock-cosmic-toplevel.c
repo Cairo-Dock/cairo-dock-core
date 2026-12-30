@@ -46,6 +46,7 @@
 #include "cairo-dock-wayland-wm.h"
 #include "cairo-dock-wayland-manager.h"
 #include "cairo-dock-ext-workspaces.h"
+#include "cairo-dock-image-capture.h"
 
 #include <stdio.h>
 
@@ -220,6 +221,12 @@ static void _get_supported_actions (gboolean *bCanFullscreen, gboolean *bCanStic
 	if (bCanKill) *bCanKill = FALSE;
 }
 
+static void _get_thumbnail_surface (GldiWindowActor *actor, gboolean bPreferOpenGL,
+	GCancellable *pCancel, GldiWindowThumbnailCallback pCB, gpointer user_data)
+{
+	GldiWaylandWindowActor *wactor = (GldiWaylandWindowActor*)actor;
+	cairo_dock_image_capture_get_thumbnail_surface (actor, wactor->handle, bPreferOpenGL, pCancel, pCB, user_data);
+}
 
 /**********************************************************************
  * callbacks -- toplevel info                                         */
@@ -881,7 +888,8 @@ gboolean gldi_cosmic_toplevel_try_init (struct wl_registry *registry)
 	wmb.set_thumbnail_area = _set_thumbnail_area;
 	// wmb.set_window_border = _set_window_border;
 	// wmb.get_icon_surface = _get_icon_surface;
-	// wmb.get_thumbnail_surface = _get_thumbnail_surface;
+	if (cairo_dock_image_capture_try_init (registry))
+		wmb.get_thumbnail_surface = _get_thumbnail_surface;
 	// wmb.get_texture = _get_texture;
 	wmb.get_transient_for = _get_transient_for;
 	// wmb.is_above_or_below = _is_above_or_below;
