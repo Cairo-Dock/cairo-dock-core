@@ -1597,23 +1597,25 @@ gboolean cd_init_wayfire_backend (struct wl_registry *registry) {
 				
 				// additional support for the ext-foreign-toplevel interface, used for getting window thumbnails
 				const GldiWaylandProtocolInfo *info = gldi_wayland_get_global (ext_foreign_toplevel_list_v1_interface.name);
-				if (!info) return FALSE;
-				uint32_t list_version = info->version;
-				if (list_version > (uint32_t)ext_foreign_toplevel_list_v1_interface.version)
-					list_version = ext_foreign_toplevel_list_v1_interface.version;
-				struct ext_foreign_toplevel_list_v1 *toplevel_list =
-					wl_registry_bind (registry, info->id, &ext_foreign_toplevel_list_v1_interface, list_version);
-				if (!toplevel_list)
-					cd_warning ("cannot bind ext_foreign_toplevel_list, window thumbnails will not be avaialble!");
-				else
+				if (info)
 				{
-					ext_foreign_toplevel_list_v1_add_listener (toplevel_list, &ext_toplevel_list_interface, NULL);
-					if (cairo_dock_image_capture_try_init (registry))
+					uint32_t list_version = info->version;
+					if (list_version > (uint32_t)ext_foreign_toplevel_list_v1_interface.version)
+						list_version = ext_foreign_toplevel_list_v1_interface.version;
+					struct ext_foreign_toplevel_list_v1 *toplevel_list =
+						wl_registry_bind (registry, info->id, &ext_foreign_toplevel_list_v1_interface, list_version);
+					if (!toplevel_list)
+						cd_warning ("cannot bind ext_foreign_toplevel_list, window thumbnails will not be avaialble!");
+					else
 					{
-						s_pExtMap = g_hash_table_new (NULL, NULL);
-						wmb.get_thumbnail_surface = _get_thumbnail_surface;
+						ext_foreign_toplevel_list_v1_add_listener (toplevel_list, &ext_toplevel_list_interface, NULL);
+						if (cairo_dock_image_capture_try_init (registry))
+						{
+							s_pExtMap = g_hash_table_new (NULL, NULL);
+							wmb.get_thumbnail_surface = _get_thumbnail_surface;
+						}
+						else ext_foreign_toplevel_list_v1_stop (toplevel_list); // still will receive new toplevels, need to ignore them
 					}
-					else ext_foreign_toplevel_list_v1_stop (toplevel_list); // still will receive new toplevels, need to ignore them
 				}
 				
 				gldi_windows_manager_register_backend (&wmb);
